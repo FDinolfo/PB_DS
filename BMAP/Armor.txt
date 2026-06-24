@@ -1,0 +1,9 @@
+//Armor Bonus
+brightmap sprite B0N2A0 { map "Brightmaps/ITEMS/BON2A0.png" }
+brightmap sprite B0N2B0 { map "Brightmaps/ITEMS/BON2B0.png" }
+brightmap sprite B0N2C0 { map "Brightmaps/ITEMS/BON2C0.png" }
+brightmap sprite B0N2D0 { map "Brightmaps/ITEMS/BON2D0.png" }
+brightmap sprite B0N2E0 { map "Brightmaps/ITEMS/BON2E0.png" }
+brightmap sprite B0N2F0 { map "Brightmaps/ITEMS/BON2F0.png" }
+brightmap sprite B0N2G0 { map "Brightmaps/ITEMS/BON2G0.png" }
+brightmap sprite B0N2H0 { map "Brightmaps/ITEMS/BON2H0.png" }

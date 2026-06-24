@@ -1,0 +1,25 @@
+//Backpack
+brightmap sprite BP4KA0 { map "Brightmaps/ITEMS/BPAKA.png" }
+
+//Cell
+brightmap sprite CEL1A0 { map "Brightmaps/ITEMS/CELLA.png" }
+brightmap sprite CEL1B0 { map "Brightmaps/ITEMS/CELLB.png" }
+brightmap sprite CEL1C0 { map "Brightmaps/ITEMS/CELLC.png" }
+brightmap sprite CEL1D0 { map "Brightmaps/ITEMS/CELLD.png" }
+brightmap sprite CEL1E0 { map "Brightmaps/ITEMS/CELLE.png" }
+
+//Cell Pack
+brightmap sprite YELPA0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPB0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPC0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPD0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPE0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPF0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPG0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPH0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPI0 { map "Brightmaps/ITEMS/YELPA.png" }
+brightmap sprite YELPJ0 { map "Brightmaps/ITEMS/YELPA.png" }
+
+//Mines
+brightmap sprite LM1NB0 { map "Brightmaps/WEAPONS/LM1NB.png" }
+
