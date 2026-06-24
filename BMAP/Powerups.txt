@@ -1,3 +1,0 @@
-brightmap sprite PV1SA0 { map "Brightmaps/ITEMS/PVISA.png" }
-brightmap sprite PST1A0 { map "Brightmaps/ITEMS/PSTRA0.png" }
-brightmap sprite SU1TA0 { map "Brightmaps/ITEMS/SUITA0.png" }
