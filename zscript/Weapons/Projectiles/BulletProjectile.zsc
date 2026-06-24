@@ -184,7 +184,7 @@ class PB_Projectile : FastProjectile abstract
 		if(BlockingLine) BlockingLine.Activate(target, 0, SPAC_Impact);
 	}
 	
-	virtual bool PenetrateWall(Vector3 frac)
+	virtual bool PenetrateWall__(Vector3 frac)
 	{
 		if(!GetCVar("pb_wallpenetration") || Speed <= 0 || Mass <= 0 || penetrationCount == 0) 
 			return false;
@@ -213,6 +213,73 @@ class PB_Projectile : FastProjectile abstract
 				Pitch = -Pitch;
 				return false;
 			} else {
+				double dist = Level.Vec3Diff( backTraceData.HitLocation, lastP ).length();
+				if(dist < depth)
+				{
+					//console.printf ("Found an exit at %.5f units", dist);
+					Vector3 offset = unit * (radius * 2);
+					setOrigin(backTraceData.HitLocation + offset, false);
+					Angle += 180;
+					Pitch = -Pitch;
+					
+					noActivation = 1;
+					penetrationCount--;
+					truedamage *= .8;
+					Speed *= .8;
+					Mass *= .8;
+					return true;
+				} else {
+					//console.printf ("Exit distance greater than depth");
+					setOrigin(lastP, false);
+					Angle += 180;
+					Pitch = -Pitch;
+					return false;
+				}
+			}
+		}
+		return false;
+	}
+
+	virtual bool PenetrateWall(Vector3 frac)
+	{
+		if(!GetCVar("pb_wallpenetration") || Speed <= 0 || Mass <= 0 || penetrationCount == 0) 
+			return false;
+		
+		Vector3 lastP = pos;
+		double depth = (0.5 * (Mass * 0.075) * (Speed * 2)) * 0.05;
+						//(0.5 * (Mass * 0.001) * (Speed ** 2)) * 0.005;
+		//console.printf ("Depth: %.4f", depth);
+		Vector3 unit = frac/frac.length();
+		Vector3 penDest = lastP+unit*depth;
+		if(Level.IsPointInLevel(penDest))
+		{
+			//console.printf ("Penetrating wall");
+			setOrigin(penDest, false);
+			
+			Angle -= 180;
+			Pitch = -Pitch;
+
+			FLineTraceData backTraceData;
+			bool hit = LineTrace(Angle, depth + 1, Pitch, flags: TRF_ABSOFFSET| TRF_THRUACTORS, data: backTraceData);
+			if(!hit)
+			{
+				//console.printf ("No exit found");
+				setOrigin(lastP, false);
+				Angle += 180;
+				Pitch = -Pitch;
+				return false;
+			} else if (hit) {
+				// Respect Block Everything lines
+				if (backTraceData.HitLine && (backTraceData.HitLine.flags & Line.ML_BLOCKEVERYTHING) != 0)
+				{
+					// This linedef has ML_BLOCKEVERYTHING set — do not allow penetration
+					console.Printf("This line blocks everything");
+					setOrigin(lastP, false);
+					Angle += 180;
+					Pitch = -Pitch;
+					return false;
+				}
+
 				double dist = Level.Vec3Diff( backTraceData.HitLocation, lastP ).length();
 				if(dist < depth)
 				{
