@@ -41,14 +41,14 @@ class PB_Footsteps : Actor
 
 		double isCrouched = toFollow.GetCrouchFactor();
 		
-		//2) Only play footsteps when on ground, and if the player is moving fast enough.
-		if ((playerVel2D > 0.1) && (toFollow.pos.z - toFollow.floorz <= 0)) {			
+		//2) Only play footsteps when on ground, not waist-deep or more in water, and if the player is moving fast enough.
+		if ((playerVel2D > 0.1) && (toFollow.pos.z - toFollow.floorz <= 0) && toFollow.waterlevel < 2) {		
 			
 			sound stepsound;			
 			//current floor texture for the player:
 			name floortex = name(Texman.GetName(toFollow.floorpic));
 			//no sound if steppin on sky
-			if (floorpic == skyflatnum)
+			if (toFollow.floorpic == skyflatnum)
 				stepsound = "none";
 			else
 				stepsound = PB_Materialsys.GetFootstepFromTexName(TexMan.GetName(toFollow.floorpic));
