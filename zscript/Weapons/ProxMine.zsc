@@ -24,7 +24,7 @@ Class PB_ThrownProxMine : Actor
             bBOUNCEONWALLS = false;
             bBOUNCEONCEILINGS = false;
             bBOUNCEONFLOORS = false;
-			Clamp(vel.z -= 0.5, -15, 15);
+            vel.z = Clamp(vel.z - 0.5, -15, 15);
         }
     }
 
@@ -43,6 +43,7 @@ Class PB_ThrownProxMine : Actor
         +BOUNCEONCEILINGS;
         +BOUNCEONFLOORS;
         +BOUNCEAUTOOFF;
+        +EXPLODEONWATER; // Without this, the engine destroys the mine outright on liquid TERRAIN flats, skipping Death (and the ground mine spawn).
         BounceFactor 0.1;
         BounceCount 2;
         Gravity 0.97;
