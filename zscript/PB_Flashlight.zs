@@ -32,7 +32,6 @@ class PB_FPP_Light : Spotlight
 	
 	Vector3 offset;
 	color baseColor, fCol;
-	bool thisIsLight2;
 	
 	const spIntensity = sp2Intensity;
 	const spInnerAngle = 0.0;
@@ -50,7 +49,6 @@ class PB_FPP_Light : Spotlight
 	{
 		toFollow = p;
 		toInfo = p.player;
-		thisIsLight2 = second; //ignore monster alerting on the second light for optimization purposes
 		
 		if(second)
 			baseColor = beamColor;
@@ -82,41 +80,6 @@ class PB_FPP_Light : Spotlight
         	
         	SetOrigin(toFollow.pos + (RotateVector((offset.x, offset.y * cos(toFollow.Pitch)), toFollow.angle - 90.0), toFollow.player.viewheight + offset.z + (offset.y * -sin(toFollow.Pitch))), true);
         }
-        
-        //BD:BE monster alerting stuff, this was a nightmare to implement
-        //Credits to Blackmore1014 for this
-        if(!thisIsLight2 && level.time >= 5 * TICRATE && gametic % 15 == 0 && SpotOuterAngle > 0)
-        {
-		    double cosBeamAngle = cos(SpotOuterAngle);
-			double distanceToWake = args[3] / sqrt(1.0 - cosBeamAngle);
-		    
-		    // look for monsters around you and alert them depending on beam width.
-			vector3 vectorBeamDirection = (cos(self.angle), sin(self.angle), sin(-self.pitch)).unit();
-						
-			BlockThingsIterator it = BlockThingsIterator.Create(self, distanceToWake);
-			
-			while(it.Next())
-			{
-					Actor mo = it.thing;
-					
-					//only consider monsters, not yet alerted:
-					if(mo && mo.bIsMonster)
-					{
-						Vector3 vectorToMonster = self.Vec3To(mo).unit();
-						
-					//dot product is cos of angle between the vectors.
-					double cosAngleMonsterBeam = vectorToMonster dot vectorBeamDirection;
-						
-					//also check real sight
-					if((cosAngleMonsterBeam >= cosBeamAngle) && (self.distance3DSquared(mo) <= distanceToWake **2) && self.CheckSight(mo))
-					{
-						//mark as last heard to ping them
-						//no need to do: self.toFollow.SoundAlert(mo, false,1.0);
-						mo.lastheard = self.toFollow;
-					}
-				}
-			}
-		}
 	}
 }
 
