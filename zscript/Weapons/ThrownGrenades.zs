@@ -120,7 +120,6 @@ class PB_ThrownGrenade : Actor
 		Death:
 			GRND G 1 { 
 				A_SetRoll(0);
-				A_Explode(1, 128, XF_EXPLICITDAMAGETYPE, true, 128, 0, 0, NULL, 'Avoid');
 			}
 		DeathLoop:
 			GRND G 1;
