@@ -202,6 +202,44 @@ Class PB_Imp1 : PB_Monster// Replaces DoomImp
 		ExecutionHandler();
 	}
 	
+	Actor trackedChaseTarget;
+	int sightCheckDelay;
+
+	void A_ImpChase(statelabel missile, statelabel melee, int flags)
+	{
+		if (target && target.health > 0 && !IsFriend(target))
+		{
+			// Sight check only every 4th tic to save cost; each Imp keeps
+			// its own countdown, so the checks are spread across tics.
+			// A new target still refreshes immediately below.
+			bool targetVisible = false;
+			if (--sightCheckDelay <= 0)
+			{
+				sightCheckDelay = 4;
+				targetVisible = CheckSight(target);
+			}
+			if (target != trackedChaseTarget || targetVisible)
+			{
+				EnemyLastSighted = Level.MapTime;
+				if (OnPatrol)
+				{
+					OnPatrol = false;
+					Wandering = false;
+					patrolTimer = 0;
+					A_TakeInventory("Wandering", 75);
+				}
+			}
+			trackedChaseTarget = target;
+		}
+		else
+		{
+			trackedChaseTarget = null;
+		}
+
+		A_SmartChase(missile, melee, flags);
+	}
+
+
 	States
 	{
 		Execution:
@@ -217,23 +255,23 @@ Class PB_Imp1 : PB_Monster// Replaces DoomImp
 			TROS AB 10 A_LookEx();
 			Loop;
 		See:
-			TROO A 1 A_SmartChase("Missile", "Melee", 0);
-			TROO AA 1 A_SmartChase(null, null, CHF_DONTTURN);
-			TROO A 1 A_SmartChase("Missile", "Melee", 0);
-			TROO AA 1 A_SmartChase(null, null, CHF_DONTTURN);
-			TROO B 1 A_SmartChase("Missile", "Melee", 0);
-			TROO BB 1 A_SmartChase(null, null, CHF_DONTTURN);
-			TROO B 1 A_SmartChase("Missile", "Melee", 0);
-			TROO BB 1 A_SmartChase(null, null, CHF_DONTTURN);
+			TROO A 1 A_ImpChase("Missile", "Melee", 0);
+			TROO AA 1 A_ImpChase(null, null, CHF_DONTTURN);
+			TROO A 1 A_ImpChase("Missile", "Melee", 0);
+			TROO AA 1 A_ImpChase(null, null, CHF_DONTTURN);
+			TROO B 1 A_ImpChase("Missile", "Melee", 0);
+			TROO BB 1 A_ImpChase(null, null, CHF_DONTTURN);
+			TROO B 1 A_ImpChase("Missile", "Melee", 0);
+			TROO BB 1 A_ImpChase(null, null, CHF_DONTTURN);
 			TNT1 A 0 A_StartSound("flesh/step");
-			TROO C 1 A_SmartChase("Missile", "Melee", 0);
-			TROO CC 1 A_SmartChase(null, null, CHF_DONTTURN);
-			TROO C 1 A_SmartChase("Missile", "Melee", 0);
-			TROO CC 1 A_SmartChase(null, null, CHF_DONTTURN);
-			TROO D 1 A_SmartChase("Missile", "Melee", 0);
-			TROO DD 1 A_SmartChase(null, null, CHF_DONTTURN);
-			TROO D 1 A_SmartChase("Missile", "Melee", 0);
-			TROO DD 1 A_SmartChase(null, null, CHF_DONTTURN);
+			TROO C 1 A_ImpChase("Missile", "Melee", 0);
+			TROO CC 1 A_ImpChase(null, null, CHF_DONTTURN);
+			TROO C 1 A_ImpChase("Missile", "Melee", 0);
+			TROO CC 1 A_ImpChase(null, null, CHF_DONTTURN);
+			TROO D 1 A_ImpChase("Missile", "Melee", 0);
+			TROO DD 1 A_ImpChase(null, null, CHF_DONTTURN);
+			TROO D 1 A_ImpChase("Missile", "Melee", 0);
+			TROO DD 1 A_ImpChase(null, null, CHF_DONTTURN);
 			TNT1 A 0 A_StartSound("flesh/step");
 			Loop;
 		
