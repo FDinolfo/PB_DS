@@ -2677,6 +2677,7 @@ action int getReadyFlags(int weapflags, bool noReload)
 	const RedRail_Fire = 1;
 	const railpartstep = 20;
 	const railpartstepaim = 15;
+	const maxRailVisualSamples = 160;
 	
 	Action Void PB_VisualRailRed(int BeamType = RedRail_Aim,int power = 0)
 	{
@@ -2695,14 +2696,16 @@ action int getReadyFlags(int weapflags, bool noReload)
 		
 		int q = int(dis / (BeamType ? railpartstep : railpartstepaim)) + 1; //+ 1 to ensure its always more than 0, since distance cant be negative but can be 0
 		
+		// Spread out samples on long sightlines to bound the cost of drawing a beam.
+		int visualStride = max(1, (q + maxRailVisualSamples - 1) / maxRailVisualSamples);
 		double alfa = BeamType ? 1.0 : frandom(0.2,0.3);
 		for(int i = 0; i < q; i++)
 		{
 			spos += (dr * (BeamType ? railpartstep : railpartstepaim));
-			if(i > 0) //skip the first iteration, so it doesnt spawn a particle blocking the view
+			if(i > 0 && i % visualStride == 0) //skip the first iteration, so it doesnt spawn a particle blocking the view
 				PB_DrawRailFx1(spos,BeamType,alfa,power);
 			
-			if(Beamtype && (i % 4 == 0) && power >= 60) //appear the shockwave every 4 iterations if its not an aiming beam and its fullpower
+			if(Beamtype && (i % (4 * visualStride) == 0) && power >= 60)
 				PB_SpawnRailShockWave(spos,1,i/4);
 		}
 	}
@@ -2773,15 +2776,17 @@ action int getReadyFlags(int weapflags, bool noReload)
 		
 		int q = int(dis / railpartstep) + 1; //+ 1 to ensure its always more than 0, since distance cant be negative but can be 0
 		
+		int visualStride = max(1, (q + maxRailVisualSamples - 1) / maxRailVisualSamples);
 		for(int i = 0; i < q; i++)
 		{
 			spos += (dr * railpartstep);
-			if(i > 0)
+			if(i > 0 && i % visualStride == 0)
 				PB_DrawRailFxBlue(spos);
 			
 			if(i % 4 == 0)
 			{
-				PB_SpawnRailShockWave(spos,0,i/4);
+				if (i % (4 * visualStride) == 0)
+					PB_SpawnRailShockWave(spos,0,i/4);
 				//this is the most simple way i can think to do this, but i guess a blockthingsiterator with a small radiuscheck that deals the damage every 10 steps (or so) could work too
 				//not sure if that would be better performance-wise than spawning actors, but bti wouldnt have to go through (post)beginplay, WorldThingSpawned and other functions like that
 				//anyway this is a quick fix, may write a more fancy solution later

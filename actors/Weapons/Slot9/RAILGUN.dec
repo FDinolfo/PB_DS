@@ -49,9 +49,6 @@ actor PowerRailgunCoolDown : PowerupGiver{
 	Inventory.MaxAmount 0
 	Powerup.Type "PowerRailCoolDown"
 }
-actor PowerRailCoolDown : PowerUp{
-	Powerup.Duration 41
-}
 // --------------------------------------------------------------------------
 //
 // Railgun
@@ -880,7 +877,6 @@ ACTOR PB_Railgun : PB_Weapon
 					PB_IncrementHeat(6);
 					A_StartSound("weapons/railgun/laser_huge", 5, CHANF_OVERLAP);
 					A_FireCustomMissile("RailgunLaserBlast1", 0, 0, 0, 0);
-					PB_VisualRailRed(1,CountInv("RailgunLaserCharge")); // 0 for the aim beam, 1 for the firing beam
 					//A_RailAttack(0,0,0,"None","None",RGF_SILENT|RGF_FULLBRIGHT|RGF_NOPIERCING,0,"ChargedMicrowavePuff",0,0,8192,0,15,1.0,"GaussTrailUber",-5); //to spawn the trail
 					//A_RailAttack(0,0,0,"None","None",RGF_SILENT|RGF_FULLBRIGHT|RGF_NOPIERCING,0,"ChargedMicrowavePuff",0,0,8192,0,64,1.0,"SP_GaussTrailUberSiegeAOE",-5); //to spawn the trail
 					A_RailAttack(7*(5*CountInv("RailgunLaserCharge")), 0, 0, None,None, RGF_SILENT, 0, "ChargedMicrowavePuff",0,0,0,0,5,1.0,none, 0, 0, 2);
@@ -1129,7 +1125,6 @@ ACTOR PB_Railgun : PB_Weapon
 				if(CountInv("RailgunLaserCharge") == 60) {
 					A_StartSound("weapons/railgun/laser_huge", 5, CHANF_OVERLAP);
 					A_FireCustomMissile("RailgunLaserBlast1", 0, 0, 0, 0);
-					PB_VisualRailRed(1,CountInv("RailgunLaserCharge"));
 					//A_RailAttack(0,0,0,"None","None",RGF_SILENT|RGF_FULLBRIGHT|RGF_NOPIERCING,0,"ChargedMicrowavePuff",0,0,8192,0,15,1.0,"GaussTrailUber",-5); //to spawn the trail
 					A_RailAttack(7*(5*CountInv("RailgunLaserCharge")), 0, 0, None,None, RGF_SILENT, 0, "ChargedMicrowavePuff",0,0,0,0,5,1.0,none, 0, 0, 0);
 				}

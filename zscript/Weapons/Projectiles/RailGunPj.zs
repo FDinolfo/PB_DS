@@ -1,3 +1,21 @@
+class PowerRailCoolDown : Powerup
+{
+	const CooldownTics = 41;
+
+	Default
+	{
+		Powerup.Duration CooldownTics;
+	}
+
+	override void Tick()
+	{
+		// Discard excess time from old saves or powerup duration modifiers.
+		EffectTics = min(EffectTics, CooldownTics);
+		Super.Tick();
+	}
+}
+
+
 Class RailgunLaserBlast1 : FastProjectile
 {
 	default
