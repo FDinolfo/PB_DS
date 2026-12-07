@@ -17,6 +17,7 @@ actor PB_Phantasm : PB_LSoul //replaces LostSoul
 	PainChance "Kick", 255
 	PainChance "Avoid", 255
 	Monster
+	-COUNTKILL
 	Damagetype GreenFire
 	+FLOAT
 	+NOGRAVITY

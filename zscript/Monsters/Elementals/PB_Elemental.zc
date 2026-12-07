@@ -83,20 +83,44 @@ Class PB_Elemental : PB_Monster{
 		if( otherActor && LostSouls.Find(otherActor) != LostSouls.Size() ){return false;}
 		return super.CanCollideWith(other, passive);
 	}
-	void PB_DeploySouls(int amount = 3, int maxAmount = maxLSOrbiting, string LSToDeploy = ""){
-		//deployedSouls += amount;soul_orbit_radius = 0;
-		if(!(LSToDeploy.Length() > 0)){LSToDeploy = LSType.GetClassName();}
-		//soul_orbit_radius = 0;
-		for(int i = 0; i < amount && GetDeployedSouls() < maxAmount; i++){
-			actor a; bool b;
-			[b, a] = A_SpawnItemEx(LSToDeploy,5,0,orbitheightoffset,0,0,0,0,SXF_NOCHECKPOSITION|SXF_SETMASTER);
-			let deployedSoul = PB_LSoul(a);
-			if(deployedSoul){
-				LostSouls.push(deployedSoul);
-				deployedSoul.bFRIENDLY = bFRIENDLY;
+	bool PlaceOrbitingSoul(PB_LSoul soul, Vector3 offset, bool testCurrent = false)
+	{
+		// Orbiting souls can overlap actors, but must fit between walls, floors and ceilings.
+		bool wasThruActors = soul.bThruActors;
+		soul.bThruActors = true;
+		bool fits;
+		if (testCurrent)
+			fits = soul.Warp(soul, 0, 0, 0, 0, WARPF_TESTONLY);
+		else
+			fits = Warp(soul, offset.x, offset.y, offset.z, 0, WARPF_MOVEPTR | WARPF_INTERPOLATE);
+		soul.bThruActors = wasThruActors;
+		return fits;
+	}
+
+	void PB_DeploySouls(int amount = 3, int maxAmount = maxLSOrbiting, string LSToDeploy = "")
+	{
+		if (LSToDeploy.Length() == 0)
+			LSToDeploy = LSType.GetClassName();
+
+		for (int i = 0; i < amount && GetDeployedSouls() < maxAmount; i++)
+		{
+			Actor spawned;
+			bool success;
+			[success, spawned] = A_SpawnItemEx(LSToDeploy, 5, 0, orbitheightoffset, 0, 0, 0, 0, SXF_NOCHECKPOSITION | SXF_SETMASTER);
+			if (!success || !spawned)
+				continue;
+
+			let soul = PB_LSoul(spawned);
+			if (!soul || !PlaceOrbitingSoul(soul, (0, 0, 0), true))
+			{
+				spawned.ClearCounters();
+				spawned.Destroy();
+				continue;
 			}
+
+			LostSouls.Push(soul);
+			soul.bFriendly = bFriendly;
 		}
-		
 	}
 	/*
 	override void Die(Actor source, Actor inflictor, int dmgflags, Name MeansOfDeath){
@@ -245,27 +269,40 @@ Class PB_Elemental : PB_Monster{
 		PB_PainShootSkull(spawntype, angle + 180);
 		PB_PainShootSkull(spawntype, angle + 270);
 		*/
-		if(LostSouls.Size() > 0){
-			for(int i = 0; i < LostSouls.Size(); i++){
-				if( LostSouls[i] && LostSouls[i].health > 0 ){
-					if(target && LostSouls.Size() > 0){
-						LostSouls[i].target = target;
-						if(LostSouls[i].ResolveState("Missile")){
-							LostSouls[i].SetState(LostSouls[i].ResolveState("Missile"));
-						}
-					}
-					LostSouls[i].master = null;
-					LostSouls[i] = null;
-				}
+		for (int i = 0; i < LostSouls.Size(); i++)
+		{
+			let soul = LostSouls[i];
+			if (!soul || soul.health <= 0)
+				continue;
+
+			soul.master = null;
+			if (!PlaceOrbitingSoul(soul, (0, 0, 0), true))
+			{
+				soul.ClearCounters();
+				soul.Destroy();
+				continue;
+			}
+
+			if (target)
+			{
+				soul.target = target;
+				let missileState = soul.ResolveState("Missile");
+				if (missileState)
+					soul.SetState(missileState);
 			}
 		}
+		LostSouls.Clear();
 	}
 
 	override void Tick(){
 		if(orbitSpeed == 0){orbitSpeed = 1;}//GetDefaultByType(self.GetClass()).orbitSpeed;}
 		if(orbitFactor == 0){orbitFactor = 7.5;}//GetDefaultByType(self.GetClass()).orbitFactor;}
 		Super.Tick();
-		LostSouls.ShrinkToFit();
+		for (int i = int(LostSouls.Size()) - 1; i >= 0; i--)
+		{
+			if (!LostSouls[i])
+				LostSouls.Delete(i);
+		}
 		int circularAngleX = 0;
 		int circularAngleY = 0;
 		int circularAngleZ = 0;
@@ -349,37 +386,32 @@ Class PB_Elemental : PB_Monster{
 				}
 				*/
 				
-				if(i%3 == 0){
-					Warp(LostSouls[i],
-						orbitforwardoffset //+ (LostSouls[i].soulOrbitRadius*sin(user_ang1*orbitFactor+circularAngleX)) //+ (LostSouls[i].soulOrbitRadius * ( cos(user_ang1*orbitFactor+circularAngleX) * sin(user_ang1*orbitFactor+circularAngleX) * 1.0 ) )//+ LostSouls[i].soulOrbitRadius*atan(user_ang1*orbitFactor+circularAngleX) //
-						,
-						orbitsideoffset + (LostSouls[i].soulOrbitRadius*sin(user_ang1*orbitFactor+circularAngleX))
-						,
-						orbitheightoffset + (LostSouls[i].soulOrbitRadius*cos(user_ang1*orbitFactor+circularAngleX))
-						,
-						0,WARPF_MOVEPTR|WARPF_NOCHECKPOSITION|WARPF_INTERPOLATE);
+
+				let soul = LostSouls[i];
+				double orbitRadius = soul.soulOrbitRadius;
+				Vector3 offset = (orbitforwardoffset, orbitsideoffset, orbitheightoffset);
+				if (i % 3 == 0)
+				{
+					offset.y += orbitRadius * sin(user_ang1 * orbitFactor + circularAngleX);
+					offset.z += orbitRadius * cos(user_ang1 * orbitFactor + circularAngleX);
 				}
-				if(i%3 == 1){
-					Warp(LostSouls[i],
-						orbitforwardoffset + (LostSouls[i].soulOrbitRadius*sin(user_ang1*orbitFactor+circularAngleY))
-						,
-						orbitsideoffset //+ (LostSouls[i].soulOrbitRadius*sin(user_ang1*orbitFactor+circularAngleX)) //+ (LostSouls[i].soulOrbitRadius * ( cos(user_ang1*orbitFactor+circularAngleY) * sin(user_ang1*orbitFactor+circularAngleY) * 1.0 ) )//+ LostSouls[i].soulOrbitRadius*atan(user_ang1*orbitFactor+circularAngleY) //
-						,
-						orbitheightoffset + (LostSouls[i].soulOrbitRadius*cos(user_ang1*orbitFactor+circularAngleY))
-						,
-						0,WARPF_MOVEPTR|WARPF_NOCHECKPOSITION|WARPF_INTERPOLATE);
+				else if (i % 3 == 1)
+				{
+					offset.x += orbitRadius * sin(user_ang1 * orbitFactor + circularAngleY);
+					offset.z += orbitRadius * cos(user_ang1 * orbitFactor + circularAngleY);
 				}
-				if(i%3 == 2){
-					Warp(LostSouls[i],
-						orbitforwardoffset + (LostSouls[i].soulOrbitRadius*sin(user_ang1*orbitFactor+circularAngleZ))
-						,
-						orbitsideoffset + (LostSouls[i].soulOrbitRadius*cos(user_ang1*orbitFactor+circularAngleZ))
-						,
-						orbitheightoffset //+ (LostSouls[i].soulOrbitRadius*sin(user_ang1*orbitFactor+circularAngleX)) //+ (LostSouls[i].soulOrbitRadius * ( cos(user_ang1*orbitFactor+circularAngleZ) * sin(user_ang1*orbitFactor+circularAngleZ) * 1.0 ) )//+ (LostSouls[i].soulOrbitRadius*atan(user_ang1*orbitFactor+circularAngleZ)) //
-						,
-						0,WARPF_MOVEPTR|WARPF_NOCHECKPOSITION|WARPF_INTERPOLATE);
+				else
+				{
+					offset.x += orbitRadius * sin(user_ang1 * orbitFactor + circularAngleZ);
+					offset.y += orbitRadius * cos(user_ang1 * orbitFactor + circularAngleZ);
 				}
-				
+
+				// A blocked orbit step leaves the soul at its last valid position.
+				if (!PlaceOrbitingSoul(soul, offset) && !PlaceOrbitingSoul(soul, (0, 0, 0), true))
+				{
+					soul.ClearCounters();
+					soul.Destroy();
+				}
 			}
 			user_ang1 += orbitSpeed;
 			//if(user_ang1%360 == 0){user_ang1 = 0;}
