@@ -142,7 +142,6 @@ ACTOR PB_Knight : HellKnight //Replaces HellKnight
 	Goto Rage	
 	See2:
 		TNT1 A 0
-		TNT1 A 0 A_TakeInventory("EnemyMemory", 15)
 		TNT1 A 0 A_JumpIfInventory("Curbstomp_Marine", 1, "CurbstompMarine")
 	    TNT1 A 0 A_JumpIfInTargetInventory("TargetIsACyberdemon", 1, "CheckRetreat")
 		TNT1 A 0 A_JumpIfInTargetInventory("TargetIsAMastermind", 1, "CheckRetreat")
@@ -154,8 +153,6 @@ ACTOR PB_Knight : HellKnight //Replaces HellKnight
 	SeeContinue:
 		
 		//TNT1 A 0 A_SpawnItemEx("FootSep", 0, 0, 20, 0, 0)
-		TNT1 A 0 A_JumpIfInventory("EnemyMemory", 20, "ForgetTarget")
-		TNT1 A 0 A_GiveInventory("EnemyMemory", 1)
 		TNT1 A 0 
 		BOS2 AA 2 A_Chase
 		TNT1 A 0 
@@ -252,13 +249,6 @@ ACTOR PB_Knight : HellKnight //Replaces HellKnight
 		
 		
 		
-	ForgetTarget:
-	TNT1 A 0 A_ClearTarget
-	TNT1 A 0 A_TakeInventory("EnemyMemory", 25)
-	TNT1 A 0 A_GiveInventory("LookingForPlayer", 1)
-	Goto LookingForPlayer
-	
-	
 	SeeNeverSeen:
         //TNT1 A 0 A_SpawnItemEx("FootSep", 0, 0, 20, 0, 0)
 		
