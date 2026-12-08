@@ -196,6 +196,7 @@ server int pb_NoArachnotron2 = 0;
 server int pb_NoArachnophyte = 0;
 
 //Hell Knight Variants
+server int pb_NoKnightCharge = 0; // was read by ACS "ChargingHellknight" but never declared
 server int pb_NoCyberKnight = 0;
 server int pb_NoCyberPaladin = 0;
 

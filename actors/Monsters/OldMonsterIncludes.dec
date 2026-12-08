@@ -8,7 +8,7 @@
 #include "actors/Monsters/T2-Pinkies/DEMONS.dec"
 #include "actors/Monsters/T2-Pinkies/VOIDSPECTRE.dec"
 #include "actors/Monsters/T2-Pinkies/SPECTRE.dec"
-#include "actors/Monsters/T4-Nobles/KNIGHT.dec"
+//#include "actors/Monsters/T4-Nobles/KNIGHT.dec" // converted: zscript/Monsters/Knights/HellKnight.zc
 #include "actors/Monsters/T4-Nobles/BARON.dec"
 #include "actors/Monsters/T3-Floaters/LOSTSOUL.dec"
 #include "actors/Monsters/T3-Arachnos/Arachnotron.dec"
