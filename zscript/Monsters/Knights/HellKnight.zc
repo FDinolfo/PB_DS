@@ -20,6 +20,17 @@
 //    MissileChanceMult = 0.0625 (same as the Baron); -FASTER and
 //    +DONTHURTSPECIES are engine dummy flags and are commented out.
 //  - DeadKnight (the corpse base class) lives in zscript/Monsters/Dead.zc.
+//
+// Fix pass (pass 2):
+//  - Stun, Siphon and Possession return to See2, not See. See replays the
+//    sighting roar, whose HealThing(200) healed the Knight on every siphon.
+//  - SeeNeverSeen re-checks sight each walk cycle (Goto See3) instead of looping.
+//  - CHARGE exits through CheckChargeExit(): target dead or gone, stopped,
+//    deflected off a wall (any angle, not only axis-aligned), or 8 loops.
+//  - Death.Arm, DeathBrutalized and Death.head no longer call A_Fall before
+//    A_NoBlocking, which rolled the item drops twice.
+//  - Plasma, disintegrate and incinerate remains can't be resurrected (noRaise).
+//  - PinnedHellKnightTorso checks both velocity axes for a stop, not only Y.
 //==============================================================================
 
 // A_SpawnProjectile flags used by every gore spawn here. CMF_BADPITCH keeps the
@@ -55,6 +66,36 @@ class KnightSlam : Actor
 
 class PB_Knight : PB_Monster
 {
+    const MAXCHARGELOOPS = 8;   // CHARGE loop is 16 tics; give up after ~3.7 s and throw a fireball instead
+    int chargeLoops;
+    bool noRaise;               // set by deaths that leave goo, bones or ash instead of a body
+
+    // Remains from plasma, disintegrate and incinerate deaths can't be resurrected.
+    override bool CanResurrect(Actor other, bool passive)
+    {
+        if (passive && noRaise)
+            return false;
+        return Super.CanResurrect(other, passive);
+    }
+
+    // Exit checks for CHARGE. The Decorate version exited only when vel.x or vel.y was exactly 0,
+    // which caught axis-aligned walls but kept charging while sliding along a diagonal wall,
+    // after the target died, or after a target that outran it.
+    state CheckChargeExit(bool endOfLoop)
+    {
+        if (!target || target.health <= 0)
+            return ResolveState("SeeContinue");
+
+        double spd = vel.xy.Length();
+        if (spd < 1.0)                                                   // stopped dead
+            return ResolveState("JustMissile");
+        if (absangle(VectorAngle(vel.x, vel.y), angle) > 60)            // deflected along a wall or obstacle
+            return ResolveState("JustMissile");
+        if (endOfLoop && ++chargeLoops >= MAXCHARGELOOPS)               // charging too long
+            return ResolveState("JustMissile");
+        return null;
+    }
+
     Default
     {
         //$Title Hell Knight
@@ -278,7 +319,7 @@ class PB_Knight : PB_Monster
             BOS2 DD 2 A_Chase;
             TNT1 A 0;
             BOS2 DD 2 A_Chase;
-            Loop;
+            Goto See3; // was Loop: never re-checked sight, so an unseen Knight stayed silent until it attacked
         RAGE:
             TNT1 A 0;
             TNT1 A 0 A_CheckSight("See2");
@@ -339,6 +380,7 @@ class PB_Knight : PB_Monster
             Goto SeeContinue;
         MaybeCharge:
             TNT1 A 0 A_Jump(215, "JustMissile");
+            TNT1 A 0 { chargeLoops = 0; }
             Goto CHARGE;
         CHARGE:
             TNT1 A 0 A_Recoil (-4);
@@ -353,7 +395,7 @@ class PB_Knight : PB_Monster
             TNT1 A 0;
             TNT1 A 0 A_JumpIfCloser(250, "POUNCE");
             BSCG C 4 A_FaceTarget;
-            TNT1 A 0 A_JumpIf(vel.x == 0 || vel.y == 0, "JustMissile");
+            TNT1 A 0 { return CheckChargeExit(false); }
             TNT1 A 0 A_Recoil (-4);
             TNT1 A 0 A_StartSound("knight/step",5);
             TNT1 A 0;
@@ -361,7 +403,7 @@ class PB_Knight : PB_Monster
             TNT1 A 0 A_Recoil (-4);
             TNT1 A 0;
             TNT1 A 0 A_JumpIfCloser(250, "POUNCE");
-            TNT1 A 0 A_JumpIf(vel.x == 0 || vel.y == 0, "JustMissile");
+            TNT1 A 0 { return CheckChargeExit(true); }
             Loop;
         POUNCE:
             TNT1 A 0 A_Recoil (-8);
@@ -435,7 +477,7 @@ class PB_Knight : PB_Monster
             BOS2 H 3 A_Pain;
             "####" "#" 35 ACS_NamedExecuteAlways("Pos - Flicker effect");
             TNT1 A 0 A_UnSetInvulnerable;
-            Goto See;
+            Goto See2; // was See, which replays the sighting roar and its HealThing(200)
         Pain.Stun:
             TNT1 A 0;
             TNT1 A 0 A_SpawnItemEx ("StunElectrocute", random (-4, 4), random (-4, 4),  random (16, 32), 0, 0);
@@ -450,7 +492,7 @@ class PB_Knight : PB_Monster
             BOS2 H 1 A_Pain;
             BOS2 HHHHHHHHHH 3 A_SpawnItemEx ("StunElectrocute", random (-12, 12), random (-12, 12),  random (16, 52), 0, 0);
             BOS2 H 1 A_Pain;
-            Goto See;
+            Goto See2; // was See (roar + HealThing(200))
         Pain.Siphon:
             TNT1 AAA 0 A_SpawnItemEx ("RedLightning_Small", random (-12, 12), random (-12, 12), random (16, 52), 0, 0);
             BOS2 H 1 {
@@ -459,11 +501,11 @@ class PB_Knight : PB_Monster
             }
             BOS2 H 5 A_FaceTarget;
             TNT1 A 0 A_Pain;
-            Goto See;
+            Goto See2; // was See: siphoning the Knight healed it 200 through the roar
         Pain.Kick:
         Pain.ExtremePunches:
             TNT1 A 0;
-            TNT1 A 0 { MissileChanceMult = 0.0625; } // was +MISSILEMORE (1/2) and +MISSILEEVENMORE (1/8), deprecated since 4.13
+            TNT1 A 0 { MissileChanceMult = 0.0625; } // was +MISSILEMORE (1/2) and +MISSILEEVENMORE (1/8), deprecated since 4.13. Permanent by design: a kicked Knight stays angry.
             TNT1 A 0;
             TNT1 A 0 A_JumpIfInventory("Curbstomp_Marine", 1, "CurbstompMarine");
             TNT1 A 0 A_JumpIfInventory("StopKickingMyBalls", 1, "MissileInRage");
@@ -480,7 +522,7 @@ class PB_Knight : PB_Monster
             TNT1 A 0 { bNOPAIN = false; }
             Goto Missile;
         Death.Disintegrate:
-            TNT1 A 0;
+            TNT1 A 0 { noRaise = true; }
             TNT1 A 0 A_BossDeath;
             TNT1 A 0 A_Scream;
             TNT1 A 0 A_NoBlocking;
@@ -657,16 +699,14 @@ class PB_Knight : PB_Monster
         Death.Arm:
             TNT1 A 0 A_SpawnProjectile("XDeathHellKnightArm", 55, 0, random (0, 360), PB_GOREAIM, random (0, 160));
             TNT1 A 0 A_SpawnProjectile("PB_MuchBlood", 55, 0, random (0, 360), PB_GOREAIM, random (0, 160));
-            TNT1 A 0 A_Fall;
-            TNT1 A 0 A_NoBlocking;
+            TNT1 A 0 A_NoBlocking; // A_Fall before this rolled the drops twice
             TNT1 A 0 A_SpawnItem("DyingHellKnight1");
             Stop;
         DeathBrutalized:
             TNT1 A 0 A_SpawnProjectile("XDeathHellKnightArm", 55, 0, random (0, 360), PB_GOREAIM, random (0, 160));
             TNT1 AAA 0 A_SpawnProjectile("PB_XDeath1", 48, 0, random (150, 210), PB_GOREAIM, random (0, 40));
             TNT1 A 0 A_SpawnProjectile("PB_MuchBlood", 55, 0, random (0, 360), PB_GOREAIM, random (0, 160));
-            TNT1 A 0 A_Fall;
-            TNT1 A 0 A_NoBlocking;
+            TNT1 A 0 A_NoBlocking; // A_Fall before this rolled the drops twice
             TNT1 A 0 A_SpawnItem("BrutalizedHellKnight1");
             Stop;
         XDeath:
@@ -749,8 +789,7 @@ class PB_Knight : PB_Monster
             TNT1 A 0 A_Jump(98, "Death.HeadExplode");
             TNT1 A 0 A_StartSound("MinorHeadshot", 0);
             TNT1 A 0 A_SpawnItem("HellKnightHeadExplodeHalf", 0, 62);
-            TNT1 A 0 A_Fall;
-            TNT1 A 0 A_NoBlocking;
+            TNT1 A 0 A_NoBlocking; // A_Fall before this rolled the drops twice
             TNT1 A 0 A_SpawnItem("DyingHellKnightHeadShot");
             Stop;
         Death.HeadExplode:
@@ -801,7 +840,7 @@ class PB_Knight : PB_Monster
         Death.SuperPlasma:
         Death.Plasma:
         Death.Plasma2:
-            TNT1 A 0;
+            TNT1 A 0 { noRaise = true; }
             TNT1 A 0 A_BossDeath;
             TNT1 A 0 A_Scream;
             TNT1 A 0 A_NoBlocking;
@@ -857,7 +896,7 @@ class PB_Knight : PB_Monster
             BOS2 NMLKJI  8;
             Goto SeeContinue;
         Death.Incinerate:
-            TNT1 A 0;
+            TNT1 A 0 { noRaise = true; }
             TNT1 A 0 A_BossDeath;
             TNT1 A 0 A_Stop;
             TNT1 A 0 A_StartSound("MELT");
@@ -1301,7 +1340,7 @@ class PinnedHellKnightTorso : Actor
         Spawn:
             TNT1 A 0 A_FaceTarget;
             BTO1 E 4 A_SpawnProjectile("PB_FlyingBloodTrail", 0, 0, random (0, 360), PB_GOREAIM, random (0, 360));
-            TNT1 A 0 A_JumpIf((vel.y == 0), "PinToWall");
+            TNT1 A 0 A_JumpIf(vel.xy == (0, 0), "PinToWall"); // was vel.y only: pinned in mid-air when thrown along the X axis
             TNT1 A 0 A_CheckFloor("HitTheFloor");
             Loop;
         Death:
