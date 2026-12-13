@@ -278,18 +278,6 @@ class PB_EventHandler : EventHandler
 				//prevents duplicate flashlights for hub-world maps
 			}
 		}
-		for(int i=0;i<MAXPLAYERS;i++)
-		{
-			if(playeringame[i])
-			{
-				PlayerPawn p=players[i].mo;
-				PB_FPP_Holder holder=PB_FPP_Holder(p.FindInventory("PB_FPP_Holder"));
-				if(holder)
-				{
-					holder.FixState();
-				}
-			}
-		}
 		PB_FPP_Holder holder=null;
 		for(let it=ThinkerIterator.Create("PB_FPP_Holder");holder=PB_FPP_Holder(it.next());)
 		{
