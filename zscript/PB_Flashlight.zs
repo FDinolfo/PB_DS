@@ -120,8 +120,8 @@ class PB_FPP_Holder : Inventory
 	
 	const flashlightChargeMax = 100.0;
 	
-	//100 / 1.1111 = 90 seconds, not exact but you can't tell
-	const flashlightDrainTime = 1.1111 / float(ticrate); 
+	//100 / 0.8333 = 120 seconds, not exact but you can't tell
+	const flashlightDrainTime = 0.8333 / float(ticrate); 
 	
 	//100 / 25.0 = 4 seconds
 	const flashlightChargeTime = 25.0 / float(ticrate);
