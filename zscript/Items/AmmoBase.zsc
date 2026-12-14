@@ -2,6 +2,11 @@ class PB_Ammo : Ammo
 {
 	int cap,ca,res; name ammotype,s; string p;
 	property ammotype : ammotype;
+
+	// Demon Energy drops stay at full brightness, then fade out: 30 seconds in total.
+	const DTECH_HOLDTICS = 25 * TICRATE;
+	const DTECH_FADETICS = 5 * TICRATE;
+	int dtechTics;
 	
 	mixin PB_BetterPickupSound;
 	
@@ -65,7 +70,7 @@ class PB_Ammo : Ammo
 			case 'cell' : s = "CELL"; SetStateLabel("SpawnCell"); break;
 			case 'cellpack' : s = "YELP"; SetStateLabel("SpawnCellPack"); break;
 			case 'fuel': s = "GSLN"; break;
-			case 'dtech': s = "DB61"; SetStateLabel("SpawnDTech"); break;
+			case 'dtech': s = "DB61"; dtechTics = 0; alpha = default.alpha; SetStateLabel("SpawnDTech"); break;
 			case 'permadtech': s = "DB61"; SetStateLabel("SpawnPermaDTech"); break;
 			case 'leechnade': s = "FLSP"; SetStateLabel("SpawnLeechNade"); break;
 			case 'nade': s = "PGRN"; SetStateLabel("SpawnNade"); break;
@@ -74,6 +79,12 @@ class PB_Ammo : Ammo
 			case 'ql': s = "FATB"; SetStateLabel("SpawnQL"); break;
 		}
 		sprite = GetSpriteIndex(s);
+	}
+
+	void PB_DTechLifespan()
+	{
+		dtechTics += tics;
+		if(dtechTics > DTECH_HOLDTICS) A_FadeOut(double(tics) / DTECH_FADETICS, FTF_REMOVE | FTF_CLAMP);
 	}
 
 	States
@@ -89,6 +100,8 @@ class PB_Ammo : Ammo
 		YELP ABCDEFGHIJ 2;
 		loop;
 	SpawnDTech:
+		DB61 ABCDEFGH 2 bright PB_DTechLifespan();
+		loop;
 	SpawnLeechNade:
 		DB61 ABCDEFGH 2 bright A_FadeOut(.01 * (0.085 / Scale.X), FTF_REMOVE | FTF_CLAMP );
 		loop;

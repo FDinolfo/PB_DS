@@ -428,28 +428,52 @@ pulselight DemonEnergyLight
 	interval 0.05
 }
 
-object Demonpickup
+object PB_DTech
 {
-	frame MDHPA { light DemonEnergyLight }
-	frame MDHPB { light DemonEnergyLight }
-	frame MDHPC { light DemonEnergyLight }
-	frame MDHPD { light DemonEnergyLight }
-	frame MDHPE { light DemonEnergyLight }
-	frame MDHPF { light DemonEnergyLight }
-	frame MDHPG { light DemonEnergyLight }
-	frame MDHPH { light DemonEnergyLight }
+	frame DB61A { light DemonEnergyLight }
+	frame DB61B { light DemonEnergyLight }
+	frame DB61C { light DemonEnergyLight }
+	frame DB61D { light DemonEnergyLight }
+	frame DB61E { light DemonEnergyLight }
+	frame DB61F { light DemonEnergyLight }
+	frame DB61G { light DemonEnergyLight }
+	frame DB61H { light DemonEnergyLight }
 }
 
-object Demonpickup2
+object PB_DTechLarge
 {
-	frame MDHPA { light DemonEnergyLight }
-	frame MDHPB { light DemonEnergyLight }
-	frame MDHPC { light DemonEnergyLight }
-	frame MDHPD { light DemonEnergyLight }
-	frame MDHPE { light DemonEnergyLight }
-	frame MDHPF { light DemonEnergyLight }
-	frame MDHPG { light DemonEnergyLight }
-	frame MDHPH { light DemonEnergyLight }
+	frame DB61A { light DemonEnergyLight }
+	frame DB61B { light DemonEnergyLight }
+	frame DB61C { light DemonEnergyLight }
+	frame DB61D { light DemonEnergyLight }
+	frame DB61E { light DemonEnergyLight }
+	frame DB61F { light DemonEnergyLight }
+	frame DB61G { light DemonEnergyLight }
+	frame DB61H { light DemonEnergyLight }
+}
+
+object PB_PermaDTech
+{
+	frame DB61A { light DemonEnergyLight }
+	frame DB61B { light DemonEnergyLight }
+	frame DB61C { light DemonEnergyLight }
+	frame DB61D { light DemonEnergyLight }
+	frame DB61E { light DemonEnergyLight }
+	frame DB61F { light DemonEnergyLight }
+	frame DB61G { light DemonEnergyLight }
+	frame DB61H { light DemonEnergyLight }
+}
+
+object PB_PermaDTechLarge
+{
+	frame DB61A { light DemonEnergyLight }
+	frame DB61B { light DemonEnergyLight }
+	frame DB61C { light DemonEnergyLight }
+	frame DB61D { light DemonEnergyLight }
+	frame DB61E { light DemonEnergyLight }
+	frame DB61F { light DemonEnergyLight }
+	frame DB61G { light DemonEnergyLight }
+	frame DB61H { light DemonEnergyLight }
 }
 
 /*
