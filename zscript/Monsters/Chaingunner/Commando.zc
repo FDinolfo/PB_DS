@@ -113,21 +113,6 @@ Class PB_Chaingunguy : PB_Monster
 		TrackTicker = 0;
 	}
 	
-	override void Tick()
-	{
-		Super.Tick();
-		
-		// Update recognition if crouching
-		if(IsInState(Self,"Crouching"))
-			self.Height = 44;
-		else
-			self.Height = 56;
-		
-		//Handle Hitbox system
-		//HitboxerHandler();
-		
-	}
-		
 	States
 	{
 		Execution:

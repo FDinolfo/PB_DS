@@ -11,7 +11,7 @@ Class PB_Cacodemon : PB_Monster
 	override void Tick()
 	{
 		Super.Tick();
-		if(isFrozen())
+		if(isFrozen() || bDormant)
 			return;
 		A_SetFloatSpeed(self.Speed / 2);
 		if(self.health > 0)

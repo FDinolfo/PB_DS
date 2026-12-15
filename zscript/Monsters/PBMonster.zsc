@@ -455,7 +455,6 @@ class PB_Monster : Actor abstract
 		
 	}
 
-
 	// Returns the shortest difference between two angles.
 	double deltaAngle(double a, double b)
 	{
@@ -465,108 +464,13 @@ class PB_Monster : Actor abstract
 		return diff;
 	}
 
-/* Disabling this since function is merged into SmartChase
-	void A_CustomChase(bool UseASmartChase = false)
-	{
-		if (target)
-		{
-			double dx = target.pos.x - self.pos.x;
-			double dy = target.pos.y - self.pos.y;
-			double dz = target.pos.z - self.pos.z;
-			double targetDistance = sqrt(dx * dx + dy * dy + dz * dz);
-
-			double corpseDistance = 999999;
-
-			if (lastSeenCorpse)
-			{
-				double cx = lastSeenCorpse.pos.x - self.pos.x;
-				double cy = lastSeenCorpse.pos.y - self.pos.y;
-				double cz = lastSeenCorpse.pos.z - self.pos.z;
-				corpseDistance = sqrt(cx * cx + cy * cy + cz * cz);
-			}
-
-			if (CheckSight(target))
-			{
-				suppress = true;
-				suppressCount = 0;
-				suppressCount2 = 0;
-				if (UseASmartChase) A_SmartChase(); else A_Chase();
-//				A_Chase();
-
-				if (lastSeenCorpse)
-				{
-					lastSeenCorpse.Destroy();
-					lastSeenCorpse = null;
-				}
-			}
-			else
-			{
-				vector3 delayedPosition = targetHistory[(historyIndex + 1) % 20];
-
-				if (!lastSeenCorpse)
-				{
-					lastSeenCorpse = Spawn("EmptyTarget", (delayedPosition.x, delayedPosition.y, delayedPosition.z + 8), ALLOW_REPLACE);
-				}
-
-				if (corpseDistance < 300)
-				{
-					suppress = false;
-					if (UseASmartChase) A_SmartChase(); else A_Chase();
-			//		A_Chase();
-					return;
-				}
-
-				if (suppress)
-				{
-					
-					if (suppressCount < suppressLimit)
-					{
-						if (ShouldDoSuppressiveFire())
-							{
-								SetStateLabel("SuppressiveFire");
-								return;
-							}
-						else
-							if (UseASmartChase) A_SmartChase(); else A_Chase();
-					}
-					
-					else if (suppressCount >= suppressLimit && suppressCount2 < suppressLimit2)
-					{
-						if (ShouldDoSuppressiveFire())
-							{
-								SetStateLabel("SuppressiveFire2");
-								return;
-							}
-						else
-							if (UseASmartChase) A_SmartChase(); else A_Chase();
-					}
-					
-					else
-					{
-					//	Console.Printf("\cgSuppressiveFire limit reached!");
-						suppress = false;
-					}
-					
-					
-				}
-				
-				if (UseASmartChase) A_SmartChase(); else A_Chase();
-			//	A_Chase();
-			}
-		}
-		else
-		{
-			if (UseASmartChase) A_SmartChase(); else A_Chase();
-		//	A_Chase();
-		}
-	}
-*/
-
 	override void Tick()
 	{
 		Super.Tick();
+		if (bDormant) return;
+
 		//HitboxerHandler();
-		ExecutionHandler();
+		//ExecutionHandler();
 		
 		if (target && CheckSight(target)) 
 		{

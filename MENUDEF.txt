@@ -27,6 +27,7 @@ OptionString "PB_MonsterOverride"
 	//Sergeants
 	"PB_ShotgunGuy", "Shotgun Sergeant"
 	"PB_ShotgunGuyHelmet", "Helmet Shotgun Sergeant"
+	"PB_PyroSergeant", "Pyro Sergeant"
 	"ASGGuy", "Automatic Shotgun Sergeant"
 	"PB_ZSpecOps", "Submachinegun Sergeant"
 	"PB_RiotShieldGuy", "Riot Shield Sergeant"
@@ -36,13 +37,12 @@ OptionString "PB_MonsterOverride"
 	"PB_SuicideBomber", "Suicide Bomber Sergeant"
 	
 	//Chaingunners
-	"PB_RifleCommando", "Rifle Commando"
 	"PB_Commando", "Minigun Commando"
 	"PB_HelmetCommando", "Helmeted Minigun Commando"
 	"PB_NailgunMajor", "Nailgun Commando"
 	
 	//Imps
-	"PB_Imp", "Basic Imp"
+	"PB_Imp1", "Basic Imp"
 	"DNImpVariant1", "Horned Imp"
 	"DNImpVariant2", "Hornless Imp"
 	"DNImpVariant3", "Half-Horned Imp"
@@ -55,17 +55,18 @@ OptionString "PB_MonsterOverride"
 	//Pinky
 	"PB_Demon", "Pinky"
 	"PB_MeanDemon", "Mean Pinky"
+	"PB_MechDemon", "Mech Demon"
 	"PB_Spectre", "Spectre Pinky"
 	"PB_VoidSpectre", "Void Spectre Pinky"
 	
 	//Arachnotrons
-	"PB_Arachnotron", "Arachnotron"
+	"PB_Arachnotron1", "Arachnotron"
 	"PB_Arachnophyte", "Arachnophyte"
 	"PB_EliteArachnotron", "Elite Arachnotron"
 	"PB_InfernalArachnotron", "Infernal Arachnotron"
 	
 	//Mancubus
-	"PB_Mancubus", "Mancubus"
+	"PB_Mancubus1", "Mancubus"
 	"PB_Daedabus", "Daedabus"
 	"PB_Volcabus", "Volcabus"
 	
@@ -94,7 +95,7 @@ OptionString "PB_MonsterOverride"
 	"PB_CyberPaladin", "Cyber Paladin"
 	
 	//Barons
-	"PB_Baron", "Baron of Hell"
+	"PB_Baron1", "Baron of Hell"
 	"PB_Belphegor", "Belphegor"
 	"PB_CyberBaron", "Cyber Baron"
 	"PB_Infernus", "Infernus"
@@ -107,7 +108,7 @@ OptionString "PB_MonsterOverride"
 	"PB_Mastermind", "Spider Mastermind"
 	"PB_Juggernaut", "Juggernaut Mancubus"
 	"PB_Demolisher", "Demolisher Mastermind"
-	"PB_Cyberdemon", "Cyberdemon"
+	"PB_Cyberdemon1", "Cyberdemon"
 	"PB_Annihilator", "Annihilator"
 	
 	//Special
@@ -695,8 +696,8 @@ OptionMenu "MonsterSpawns"
 	StaticText " "
 	Option "T1 - Buff Baron", "pb_NoBuffBaron", "OffOn"
 	Option "T2 - Cyber Baron", "pb_NoCyberBaron", "OffOn"
-	Option "T3 - Belphegor", "pb_NoBelphegor", "OffOn"
-	Option "T4 - Infernus", "pb_NoInfernus", "OffOn"
+	Option "T3 - Infernus", "pb_NoInfernus", "OffOn"
+	Option "T4 - Belphegor", "pb_NoBelphegor", "OffOn"
 	StaticText " "
 	StaticText "---------------Mancubus Variants---------------", gold
 	StaticText " "
@@ -729,8 +730,6 @@ OptionMenu "MonsterSpawns"
 	StaticText "---------------Special Monster Overrides---------------", gold
 	StaticText " "
 	Option "Nazi Override", "pb_nazi_override", "PB_MonsterOverride"
-	StaticText " "
-	Option "Dog Override", "pb_dog_override", "PB_MonsterOverride"
 	StaticText " "
 }
 

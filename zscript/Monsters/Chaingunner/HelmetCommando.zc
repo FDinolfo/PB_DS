@@ -117,31 +117,6 @@ Class PB_MinigunGuy : PB_Monster
 		BurstCount = 0;
 	}
 	
-	override void Tick()
-	{
-		Super.Tick();
-		
-		// Update recognition if crouching
-		if(IsInState(Self,"Crouching"))
-			self.Height = 44;
-		else
-			self.Height = 56;
-		/*
-		if(IsInState(Self,"Attack1Loop"))
-			self.Height = 44;
-		else
-			self.Height = 56;
-			
-		if(IsInState(Self,"Attack2Loop"))
-			self.Height = 44;
-		else
-			self.Height = 56;
-		*/
-		//Handle Hitbox system
-		//HitboxerHandler();
-		
-	}
-		
 	States
 	{
 		Execution:

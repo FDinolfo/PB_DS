@@ -101,6 +101,7 @@ class pb_ExecutionHandler : EventHandler
 	private ui
 	bool actorCanBeExecuted(Actor monster) 
 	{
+    if (monster.bDormant) return false;
 		int targetMaxHealth = monster.spawnHealth();
 		int targetCurrentHealth = monster.health;
 		

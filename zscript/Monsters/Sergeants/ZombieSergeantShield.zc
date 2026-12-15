@@ -42,6 +42,8 @@ Class PB_RiotShieldGuy : PB_ShotgunGuy
 	override void Tick()
 	{
 		Super.Tick();
+		// Dormant: nothing to update. Dead: keep the engine's lower death height.
+		if (bDormant || health <= 0) return;
 		
 		// Update recognition if crouching
 		if(IsInState (Self, "MissileContinue") || IsInState (Self,"DeployShield"))

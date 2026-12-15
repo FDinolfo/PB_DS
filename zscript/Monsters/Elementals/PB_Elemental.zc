@@ -295,9 +295,10 @@ Class PB_Elemental : PB_Monster{
 	}
 
 	override void Tick(){
+		Super.Tick();
+		if (bDormant) return;
 		if(orbitSpeed == 0){orbitSpeed = 1;}//GetDefaultByType(self.GetClass()).orbitSpeed;}
 		if(orbitFactor == 0){orbitFactor = 7.5;}//GetDefaultByType(self.GetClass()).orbitFactor;}
-		Super.Tick();
 		for (int i = int(LostSouls.Size()) - 1; i >= 0; i--)
 		{
 			if (!LostSouls[i])

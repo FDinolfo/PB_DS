@@ -112,7 +112,7 @@ Class PB_BaronSpawner_T4 : PB_MonsterSpawner
 				return;
 		}
 		if(pb_NoBelphegor && toSpawn == "PB_Belphegor")
-			toSpawn = "PB_Archvile";
+			toSpawn = "PB_Infernus";
 			
 		if(pb_NoInfernus && toSpawn == "PB_Infernus")
 			toSpawn = "PB_CyberBaron";

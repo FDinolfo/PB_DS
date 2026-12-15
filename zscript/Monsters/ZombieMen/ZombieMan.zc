@@ -102,6 +102,8 @@ Class PB_ZombieMan : PB_Monster
 	override void Tick()
 	{
 		Super.Tick();
+		// Dormant: nothing to update. Dead: keep the engine's lower death height.
+		if (bDormant || health <= 0) return;
 		
 		// Update recognition if crouching
 		if(IsInState(Self,"Crouching"))

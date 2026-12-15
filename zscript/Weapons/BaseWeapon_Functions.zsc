@@ -1657,7 +1657,8 @@ extend class PB_WeaponBase
 	}
 	
 	action bool actorCanBeExecuted(Actor monster) {
-		
+
+		if (monster.bDormant) return false;
 		int targetMaxHealth = monster.spawnHealth();
 		int targetCurrentHealth = monster.health;
 		

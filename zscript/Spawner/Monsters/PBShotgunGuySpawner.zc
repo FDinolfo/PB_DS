@@ -51,7 +51,7 @@ Class PB_ShotGuySpawner_T1 : PB_MonsterSpawner
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
 		if(pb_sergeant_override != "Disabled") {
-				toSpawn = pb_zombieman_override;
+				toSpawn = pb_sergeant_override;
 				return;
 		}
 		if(pb_NoHelmetSergeant && toSpawn == "PB_ShotgunGuyHelmet")

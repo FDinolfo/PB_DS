@@ -153,6 +153,7 @@ Class PB_Imp1 : PB_Monster// Replaces DoomImp
 	override void Tick()
 	{
 		Super.Tick();
+		if (bDormant) return;
 		
 		//if( !IsInState (Self,"Spawn")) || !IsInState (Self,"Stand")) || !IsInState (Self,"Stand")) || !IsInState (Self,"Pain.Melee")))
 		//{ Does nothing ?????
@@ -187,19 +188,16 @@ Class PB_Imp1 : PB_Monster// Replaces DoomImp
 			bDONTTHRUST = false;
 		}
 		
-		// Update recognition if crouching
-		if(crawlingOnFloor) {
-			self.Height = 28;
-		}
-		else {
-			self.Height = 56;
+		// Update recognition if crouching. Dead: keep the engine's lower death height.
+		if(health > 0) {
+			self.Height = crawlingOnFloor ? 28 : 56;
 		}
 		
 		//Handle Hitbox system
 		//HitboxerHandler();
 		
 		//Handle Execution system
-		ExecutionHandler();
+		//ExecutionHandler();
 	}
 	
 	Actor trackedChaseTarget;
