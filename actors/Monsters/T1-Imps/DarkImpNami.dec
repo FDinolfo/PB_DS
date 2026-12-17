@@ -1163,6 +1163,7 @@ actor DarkSeeker
     Speed 13
     Damage 4
 	DamageType Plasma
+	ReactionTime 131
     +SEEKERMISSILE
     PROJECTILE
     RENDERSTYLE ADD
@@ -1175,13 +1176,13 @@ actor DarkSeeker
     {
     Spawn:
 		TNT1 A 0 A_Playsound("DarkImpFireLoop", 1, 1)
-		Fly:
+	Fly:
 		TNT1 A 0 A_SpawnItem("BlueFlare",0,0)
 		TNT1 A 0 A_SpawnProjectile("BluePlasmaFireSmall", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
         PBAL D 2 Bright A_SeekerMissile (2,5)
 		TNT1 A 0 A_SpawnProjectile("BluePlasmaFireSmall", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
 		TNT1 A 0 A_SpawnItem("BlueFlare",0,0)
-        PBAL E 2 Bright
+        PBAL E 2 Bright A_Countdown
 		TNT1 A 0 A_SpawnProjectile("BluePlasmaFireSmall", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
 		TNT1 A 0 A_SpawnItem("BlueFlare",0,0)
         Loop
