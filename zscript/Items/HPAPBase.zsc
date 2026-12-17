@@ -35,41 +35,65 @@ class PB_Armor : BasicArmorPickup abstract
 		Inventory.MaxAmount 0;
 	}
 
-    // compare the "functional percentage" (how much damage the armor can actually take) to the one of the new armor
-    // prevents wasting a perfectly good armor pickup
-    override bool TryPickup(in out actor toucher)
-    {
-        if(!toucher || !toucher.Player) return Super.TryPickup(toucher);
+	// Seamless armor stacking: a pickup adds its points to the armor you already have
+	// instead of replacing it, so there is never a reason to refuse it or press Use.
+	// - Protection is the higher of the current and the new percentage, so it never drops.
+	//   This also keeps DSRD's Armor Enhancer (DS_ArmorBuff) at 100% across pickups.
+	// - Points are capped at the higher of the two armors' normal amounts (200 when Blue is
+	//   involved), but armor already above that cap from bonuses is never reduced.
+	// - The pickup stays on the floor if it would raise neither points nor protection.
+	override bool Use(bool pickup)
+	{
+		let armor = BasicArmor(Owner.FindInventory("BasicArmor", true));
+		if (!armor || armor.Amount <= 0)
+			return Super.Use(pickup); // No armor yet: behave like a normal armor pickup.
 
-        let curArmor = BasicArmor(toucher.FindInventory("BasicArmor"));
-        if(curArmor)
-        {
-            int newDefense = SaveAmount * (self.SavePercent / 100.f);
-            int curDefense = toucher.CountInv("BasicArmor") * curArmor.SavePercent;
+		int give = GetSaveAmount(); // Already scaled by the skill's armor factor.
+		double newPercent = clamp(SavePercent, 0, 100) / 100;
 
-            int defenseDelta = newDefense - curDefense;
-            int amountDelta = SaveAmount - toucher.CountInv("BasicArmor");
-            
-            if((defenseDelta < 0) || (amountDelta < (SaveAmount * 0.2))) // armor is less defensive or 80% over it's full capacity
-            {
-                if(!PB_HelpNotificationsHandler.CheckTipEvent(1 << 5, CVar.GetCvar("pb_helpflags", toucher.Player)))
-                {
-                    Array<String> pbTipsBuf;
-                    pbTipsBuf.Push("You have attempted to pick up armor you don't need.");
-                    pbTipsBuf.Push("When your armor\'s effectiveness is lower than that of the new armor, it will be picked up automatically.");
-                    pbTipsBuf.Push("Else, you can press the USE key to pick it up manually.");
-                    PB_HelpNotificationsHandler.PB_SendTipArray(pbTipsBuf, "pb_helpflags", 1 << 5);
-                }
+		// The class of the armor being worn gives its normal amount and its base protection.
+		// Armor built from bonuses only has no normal amount.
+		int curNormal = 0;
+		double curBasePercent = armor.SavePercent * 100;
+		class<BasicArmorPickup> curPickup = armor.ArmorType;
+		class<BasicArmorBonus> curBonus = armor.ArmorType;
+		if (curPickup)
+		{
+			let def = GetDefaultByType(curPickup);
+			curNormal = def.bIgnoreSkill ? def.SaveAmount : int(def.SaveAmount * G_SkillPropertyFloat(SKILLP_ArmorFactor));
+			curBasePercent = def.SavePercent;
+		}
+		else if (curBonus)
+		{
+			curBasePercent = GetDefaultByType(curBonus).SavePercent;
+		}
 
-                if(toucher.Player.cmd.buttons & BT_USE) 
-                    return Super.TryPickup(toucher);
+		int cap = max(give, curNormal) + armor.BonusCount; // BonusCount mirrors the engine's own pickup cap.
+		if (armor.MaxAllowedAmount > 0)
+			cap = min(cap, armor.MaxAllowedAmount);
 
-                return false;
-            }
-        }
+		int newAmount = max(armor.Amount, min(armor.Amount + give, cap));
+		double newSavePercent = max(armor.SavePercent, newPercent);
 
-        return Super.TryPickup(toucher);
-    }
+		if (newAmount <= armor.Amount && newSavePercent <= armor.SavePercent)
+			return false; // Nothing to gain: leave it on the floor.
+
+		armor.Amount = newAmount;
+		armor.SavePercent = newSavePercent;
+		armor.MaxAmount = max(armor.MaxAmount, cap);
+
+		// Take on this pickup's identity (HUD icon, absorb limits, damage factors)
+		// only when it is a better armor type than the one being worn.
+		if (SavePercent > curBasePercent)
+		{
+			armor.Icon = Icon;
+			armor.MaxAbsorb = MaxAbsorb;
+			armor.MaxFullAbsorb = MaxFullAbsorb;
+			armor.ArmorType = GetClassName();
+			armor.ActualSaveAmount = give;
+		}
+		return true;
+	}
 }
 
 class PB_Armor2 : BasicArmorBonus abstract
