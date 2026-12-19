@@ -122,9 +122,10 @@ class PlayerPawnBase : PlayerPawn
 	double	vely;
 	double	velz;
 	weapon	ReselectWeapon;
-	
-	
-	
+	int		LedgeClimbTics; //Tics since the current climb started, 0 when not climbing
+
+	const LEDGECLIMBTIMEOUT = 40; //A normal climb holds the player for about 15 tics
+
 	//////////////////
 	
 	//View Bobbing
@@ -234,7 +235,8 @@ class PlayerPawnBase : PlayerPawn
         else if(coyoteTime > 0) coyoteTime--;
 
         // Stick player to ground when going down stairs
-        if (wasOnGround && !player.onGround && pos.z - GetZAt() < maxDropOffHeight && vel.z <= 0)
+        // Not during a ledge climb: it starts with zero velocity, and being put back on the floor leaves it stuck there
+        if (wasOnGround && !LedgeClimbTics && !player.onGround && pos.z - GetZAt() < maxDropOffHeight && vel.z <= 0)
         {
             //player.viewHeight += (pos.z - GetZAt());
             //player.deltaViewHeight -= (pos.z - GetZAt()) / 8;
@@ -244,6 +246,8 @@ class PlayerPawnBase : PlayerPawn
 			SetOrigin(Vec2OffsetZ(0,0,floorz),true);
             player.onGround = true;
         }
+
+		if(CheckNotPredicting()) { LedgeClimbFailsafe(); }
 
         // I'm not sure how this is done in PlayerPawn
         // Put player back in idle state after moving
@@ -2086,7 +2090,9 @@ class PlayerPawnBase : PlayerPawn
 		
 		velz = 8;
 		LedgeCheck = True;
-		
+		LedgeTime = 0;
+		LedgeClimbTics = 1;
+
 		if(vel.length() < 5)
 		{
 			GiveInventory("Grabbing_A_Ledge", 1);
@@ -2114,13 +2120,40 @@ class PlayerPawnBase : PlayerPawn
 	void LedgeReach()
 	{
 		LedgeTime++;
-		if(LedgeTime >= 30)
+		if(LedgeTime >= 30) { AbortLedgeClimb(); }
+	}
+
+	//Runs every tic. LedgeTime alone can't catch a stuck climb, because the idle animation clears LedgeCheck (ForceMoveUnlock) and that stops it counting
+	void LedgeClimbFailsafe()
+	{
+		if(!LedgeClimbTics) { return; }
+
+		//The climb has released the player, or an execution is holding them instead
+		if(!(player.cheats & CF_TOTALLYFROZEN) || frozenByExecution)
 		{
-			SetPlayerProperty(0,0,PROP_TOTALLYFROZEN);
-			LedgeGrabbed = LedgeTime = LedgeHeight = LedgeHeightMin = LedgeHeightMax = FrameTime = 0;
+			LedgeClimbTics = 0;
+			return;
+		}
+
+		LedgeClimbTics++;
+		if(LedgeClimbTics > LEDGECLIMBTIMEOUT) { AbortLedgeClimb(); }
+	}
+
+	//Give up on a climb: unfreeze the player and get the weapon out of its climbing states
+	void AbortLedgeClimb()
+	{
+		SetPlayerProperty(0,0,PROP_TOTALLYFROZEN);
+		LedgeCheck = LedgeGrabbed = False;
+		LedgeTime = LedgeHeight = LedgeHeightMin = LedgeHeightMax = FrameTime = LedgeClimbTics = 0;
+
+		//FinishClimb clears the remaining climb tokens and brings the weapon back up
+		if(health > 0 && player.ReadyWeapon)
+		{
+			State finish = player.ReadyWeapon.FindState("FinishClimb");
+			if(finish) { player.SetPSprite(PSP_WEAPON, finish); }
 		}
 	}
-	
+
 	void LedgeGrab()
 	{
 		if(Pos.Z >= LedgeHeight || !Vel.Length() || LedgeTime >= 35)
