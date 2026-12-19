@@ -135,6 +135,14 @@ class PB_PlayerPrawn : PlayerPawnBase
 
 	override int DamageMobj(actor inflictor,actor source,int damage,name mod,int flags,double angle)
 	{
+		// Match only residual flames. Intentional ground fires also derive from TinyBurningPiece.
+		if (inflictor && mod == 'Fire')
+		{
+			let flameClass = inflictor.GetClassName();
+			if (flameClass == 'TinyBurningPiece' || flameClass == 'DTechBurningPiece' || flameClass == 'DTechBurningPiece2')
+				return 0;
+		}
+
 		if(!inflictor&&!source&&(FloorSector.flags&Sector.SECF_ENDLEVEL))
 		{ level.ExitLevel(0,false); return 0; }
 		switch(mod)
