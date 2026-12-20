@@ -772,10 +772,6 @@ weapons/plasma/cellin CELLIN
 weapons/plasma/startup PLSMAST
 weapons/plasma/fancybutton PSMABTN
 RELOAD2 RELOAD2 //Sound taken from Insanity's Brutality
-SiphonActive SIPHON1
-$random SiphonGrowl { SIPHON2 SIPHON3 }
-SIPHON2 SIPHON2
-SIPHON3 SIPHON3
 $random weapons/plasmax { PEXPLO1 PEXPLO2 PEXPLO3 PEXPLO4}
 PEXPLO1 PEXPLO1
 PEXPLO2 PEXPLO2
@@ -968,10 +964,6 @@ $rolloff LightningHit  300 1600
 LGHUM		LGHUM
 LGFIR		LGFIR
 LGELEC		LGELEC
-weapons/StachanovCharge		STCHCHRG
-$random Weapons/StachanovAddFire { Weapons/StachanovFire1 Weapons/StachanovFire2 }
-Weapons/StachanovFire1		STCHFIR1
-Weapons/StachanovFire2		STCHFIR2
 Weapons/StachanovFly		STCHFLY
 weapons/StachanovHit		STCHHIT
 BFGRA1S BFGRA1S
@@ -981,14 +973,12 @@ BFGFIRE BFGFIRE
 GENREADY GENREADY
 
 //BFG 11K
-8FGGFIRE 8FGGFIRE
 8FGGSPIN 8FGGSPIN
 BMCHARG BMCHARG
 Weapons/BFSG/Charge 8FSGCHRG
 Weapons/BFSG/Fire 8FSGFIRE
 Weapons/BFGG/Up 8FGGSPIN
 Weapons/BFGG/Down 8FGGDOWN
-Weapons/BFGG/Fire 8FGGFIRE
 Weapons/BFGG/Explode 8FGGEXPL
 DSREPSTM DSREPSTM
 Leech/Fire	DSLEECH
@@ -1016,21 +1006,10 @@ $limit BHole/Explosion 0
 
 //Slot 0 - DEMONS WEAPONS AND NAZI WEAPONS
 // DEMON TECH RIFLE
-DTCHHUM DTCHHUM
-DTCHGUM DTCHGUM
 HRSteam HREXH
-HRPickup HRPCK
 HRFire HRFRE
-HRSwitch HRSWI
 HRFire2 BLASTR
 Shrink	DSSHRINK
-Shrinker  SHRINKR
-weapons/demontech/weaponspecial1 HRSWTC1
-weapons/demontech/weaponspecial2 HRSWTC2
-weapons/demontech/respect1 HRRSPT1
-weapons/demontech/respect2 HRRSPT2
-weapons/demontech/respect3 HRRSPT3
-weapons/demontech/respect4 HRRSPT4
 CNTCTBM CNTCTBM
 $random demonsoulpickup { soul_1 soul_2 soul_3 }
 soul_1 soul_1
@@ -1039,25 +1018,16 @@ soul_3 soul_3
 $volume demonsoulpickup 0.55
 
 HRCharge HRCHRG
-HRReady HRRDY
 
 //Spirit Seeker
-$random SpiritSeeker { lscloop1 lscloop2 lscloop3 }
-lscloop1 lscloop1
-lscloop2 lscloop2
-lscloop3 lscloop3
 
 //UNMAKER
-UNMSWTC UNMSWTC
 UNMFLY1 UNMFLY1
-UNMUP UNMUP
-UNMCHG2 UNMCHG2
 $random unmbal { UNMBAL1 UNMBAL2 }
 UNMBAL1 UNMBAL1
 UNMBAL2 UNMBAL2
 $rolloff unmbal 900 1300
 $random unmalt { UNMALT1 UNMALT2 UNMALT3 UNMALT4 UNMALT5 UNMALT6 }
-UNMSWT2 UNMSWT2
 UNMALT1 UNMALT1
 UNMALT2 UNMALT2
 UNMALT3 UNMALT3
@@ -1065,19 +1035,7 @@ UNMALT4 UNMALT4
 UNMALT5 UNMALT5
 UNMALT6 UNMALT6
 $rolloff unmalt 900 1300
-UNMRLS UNMRLS
-UNMPCK UNMPCK
-UNMSTA UNMSTA
-UNMLOP UNMLOP
-UNMSTO UNMSTO
-UNMIDL UNMIDL
-UNMCHG UNMCHG
 SZZLL SZZLL
-UNOCIDL UNOCIDL
-UNOCFIR UNOCFIR
-UNOCFIR2 UNOCFIR2
-UNOCBLL UNOCBLL
-UNOCLOP UNOCLOP
 
 //REVENANT GUN
 //Hellish Missile

@@ -769,19 +769,6 @@ Class StunGrenCard : equipmentCard
 	}
 }
 
-/*
-Class LeechCard : equipmentCard
-{
-	override void InfoFiller(out array<string> tags,out array<string> tokens,out array<string>img,out array<double>sx,out array<double>sy)
-	{
-		tags.push("Leech");
-		tokens.push("WW_LeechSelected");
-		img.push("graphics/pywheel/Equip_Leech.png");
-		sx.push(1.3);
-		sy.push(1.3);
-	}
-}
-*/
 
 class FragGrenCard : equipmentCard
 {

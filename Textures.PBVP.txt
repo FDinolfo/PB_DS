@@ -223,17 +223,7 @@ Sprite Optional "VRDAX0", 72, 28
 	Patch "RDABX0", 0, 0
 }
 
-Sprite Optional "VRPUA0", 123, 51
-{
-	Offset 61, 51
-	Patch "HRPUA0", 0, 0
-}
 
-Sprite Optional "VNHDA0", 55, 27
-{
-	Offset 27, 27
-	Patch "UNHDA0", 0, 0
-}
 
 Sprite Optional "VBKYA0", 55, 85
 {

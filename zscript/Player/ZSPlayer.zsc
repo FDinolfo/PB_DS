@@ -99,7 +99,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "LeftM2PlasmaAmmo",50;
 		Player.StartItem "MP40Ammo",32;
 		Player.StartItem "LeftMP40Ammo",32;
-// 		Player.StartItem "HellAmmo",60;
 		Player.StartItem "GrenadeRounds",7;
 		//Player.StartItem "PulseCannonAmmo",60;
 		Player.StartItem "DeagleAmmo",12;

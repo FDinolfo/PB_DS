@@ -36,7 +36,6 @@
 #include BMAP/BHG.txt
 //Slot 0
 #include "BMAP/Weapons/Slot 0/Flamethrower.bm"
-#include "BMAP/Weapons/Slot 0/DemonTech.txt"
 
 //Others
 #include BMAP/Throwables.txt

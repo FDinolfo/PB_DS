@@ -2511,7 +2511,6 @@ class PlayerPawnBase : PlayerPawn
 		  
 		 if(CountInv("PlayerHasBFGPermanent")==1){A_GiveInventory("PB_BFG9000",1);}
 		 if(CountInv("PlayerHasMG42Permanent")==1){A_GiveInventory("PB_MG42",1);}
-// 		 if(CountInv("PlayerHasUnmakerPermanent")==1){A_GiveInventory("PB_Unmaker",1);}
 		 //A_GiveInventory("PlayerHasCaughtup",1);
 		//}
 	   }

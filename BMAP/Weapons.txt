@@ -60,6 +60,3 @@ brightmap sprite RDABX0 { map "Brightmaps/WEAPONS/RDABX.png" }
 
 //Black Hole Generator
 brightmap sprite PRDCZ0 { map "Brightmaps/WEAPONS/PRDCZ.png" }
-
-//Demon Tech Rifle
-brightmap sprite HRPUA0 { map "Brightmaps/WEAPONS/HRPUA.png" }

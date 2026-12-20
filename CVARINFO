@@ -32,7 +32,6 @@ user float pb_exaggeratedrecoilmul = 0.2;
 user int pb_floorwallblooddrawdist = 800;
 server bool pb_keepweapons = false;
 server int PB_WeaponDrops = 1;
-server bool pb_dtechfire = true;
 server int pb_naillifetime = 5;
 //Weapon Keep CVars
 user bool PB_KeepPistol = true;
@@ -253,7 +252,6 @@ server bool DisablePB_Deagle = false;
 server bool DisablePB_LMG = false;
 server bool DisablePB_MinigunUpgrade = false;
 server bool DisablePB_M2Upgrade = false;
-// server bool DisablePB_Unmaker = false; //Why would you want this disabled???
 server bool DisablePB_FlamerUpgrade = false;	//not actually sure wich tier is this
 server bool DisablePB_Flamer = false;
 server int  DisablePB_MG42 = 0;	//0 can replace bfg, 1 only on wolfenstein maps, 2 or anything else is disabled

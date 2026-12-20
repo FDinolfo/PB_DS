@@ -132,7 +132,6 @@ GameInfo
 	"PB_FlameEventHandler",
 	"AntiSwitchDecals_Handler",
 	"PB_MPNameHandler"
-// 	"UnmakerStuff"
 	
 	NormForwardMove = 0x32, 0x32		//Walk speed is modulated through
 	NormSideMove = 0x32, 0x32			//CVar in the menu options

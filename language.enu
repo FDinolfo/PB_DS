@@ -406,13 +406,6 @@ PB_RAILGUN_LASER = "Firemode: \cgLaser";
 PB_BFG_PLASMA = "Firemode: \cdPlasma";
 PB_BFG_BLACKHOLE = "Firemode: \ctBlack Hole";
 
-//Demon-Tech Rifle
-PB_DTECH_INFERNO= "Firemode: \cgInferno";
-PB_DTECH_CAUSTIC = "Firemode: \cdCaustic";
-
-//Unmaker
-PB_UNMAKER_OVERCHARGE = "Firemode: \cxOvercharged";
-
 //Gameplay Settings
 PB_DISABLE_PRONE = "Disable Prone Attacks";
 PB_DISABLE_PRONE_DESC = "Prohibit sergeants from using their prone attacks";
@@ -421,7 +414,7 @@ PB_RECOIL_HORIZONTAL = "Horizontal Recoil";
 PB_RECOIL_VERTICAL = "Vertical Recoil";
 PB_RECOIL_DESC = "Adjust recoil. 1.0 is normal recoil. Set to 0 to disable or higher for higher recoil";
 PB_RECOIL_EXTRA = "Add Recoil to more Weapons";
-PB_RECOIL_EXTRA_DESC = "Adds recoil to the Rocket Launcher, Railgun Laser mode, BFG slot weapons, Flamethrower and Unmaker";
+PB_RECOIL_EXTRA_DESC = "Adds recoil to the Rocket Launcher, Railgun Laser mode, BFG slot weapons and Flamethrower";
 
 //No M1 Plasma Rifle cooldown
 PB_NO_M1PLASMACOOLDOWN = "No M1 Plasma Rifle cooldown";

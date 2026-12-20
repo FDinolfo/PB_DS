@@ -102,69 +102,6 @@ Class FireworkSFXType2 : FireworkSFXType1
 	}
 }
 
-Class FireworkSFXUnmaker : FireworkSFXType1
-{
-	default
-	{
-		gravity 1.0;
-	}
-	states
-	{
-		Spawn:
-			//TNT1 A 0 NODELAY SpawnFlareFx();
-			TNT1 A 0 SpawnDtechFlameFx(1);
-			TNT1 A 0 A_jumpif(waterlevel > 0,"null");
-			//TNT1 A 0 A_Spawnitem("ObeliskTrailSpark");
-			TNT1 A 1 SpawnDtechFlameFx();
-			TNT1 A 0 SpawnObeliskSpark();
-			loop;
-		Death:
-			TNT1 A 0 A_Spawnitem("DtechBurningPiece");
-			TNT1 A 1;
-			stop;
-	}
-	
-	void SpawnDtechFlameFx(bool first = false)
-	{
-		FSpawnParticleParams ULAMFX;
-		string tex = first ? "FRPRI0":"FRPRJ0";
-		ULAMFX.Texture = TexMan.CheckForTexture(tex);
-		ULAMFX.Style = STYLE_TRANSLUCENT;
-		ULAMFX.Color1 = "FFFFFF";
-		ULAMFX.Flags = SPF_FULLBRIGHT|SPF_ROLL;
-		ULAMFX.vel = (frandom(-0.3,0.3),frandom(-0.3,0.3),frandom(-0.3,0.3));
-		ULAMFX.StartRoll = 180;
-		ULAMFX.StartAlpha = 1.0;
-		//ULAMFX.FadeStep = 0.1;
-		ULAMFX.Size = random(36,40);
-		ULAMFX.SizeStep = -5;
-		ULAMFX.Lifetime = first ? 1 : 6; 
-		ULAMFX.Pos = pos;
-		Level.SpawnParticle(ULAMFX);
-	}
-	
-	void SpawnObeliskSpark()
-	{
-		FSpawnParticleParams PUFSPRK;
-		PUFSPRK.Texture = TexMan.CheckForTexture("YAE4A0");
-		PUFSPRK.Color1 = "FFFFFF";
-		PUFSPRK.Style = STYLE_Add;
-		PUFSPRK.Flags = SPF_ROLL|SPF_FULLBRIGHT;
-		PUFSPRK.Vel = (random(-3,3),random(-3,3),random(-3,3));
-		double accs = frandom(0.15,0.32);
-		PUFSPRK.accel = (PUFSPRK.Vel * -accs);
-		PUFSPRK.Startroll = randompick(0,90,180,270,360);
-		PUFSPRK.RollVel = 0;
-		PUFSPRK.StartAlpha = 1.0;
-		PUFSPRK.FadeStep = 0.075;
-		PUFSPRK.Size = random(8,14);
-		PUFSPRK.SizeStep = -0.5;
-		PUFSPRK.Lifetime = random(28,42); 
-		PUFSPRK.Pos = pos;
-		Level.SpawnParticle(PUFSPRK);
-	}
-	
-}
 
 
 

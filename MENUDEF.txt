@@ -373,7 +373,6 @@ OptionMenu "WeaponSpawns"
 	Option "LMG",				"DisablePB_LMG", "OffOn"
 	Option "Triple-Barreled Minigun Modification",				"DisablePB_MinigunUpgrade", "OffOn"
 	Option "M2 Lightning Gun Module",				"DisablePB_M2Upgrade", "OffOn"
-// 	Option "The Unmaker",				"DisablePB_Unmaker", "OffOn"
 	StaticText " "
 	StaticText "--------Important Notes--------", orange
 	StaticText "Disabling the base Autoshotgun also disables its drum magazine."
@@ -418,7 +417,6 @@ OptionMenu "GameplaySettings"
 	StaticText " "
 	StaticText " "
 	option "Wall Penetration ","pb_wallpenetration","EnabledOption"
-// 	option "Demon Tech fire ","pb_dtechfire","EnabledOption"
 	Slider "Nail stay time", "pb_naillifetime", 0, 60, 1, 0
 	option "Monster weapon drops ","PB_WeaponDrops","MonsterDrops"
 	Option "$PB_DUALSTYLE",	"SingleDualFire", "DualWieldOption"
@@ -745,7 +743,6 @@ OptionMenu "SpawnSettings"
 	StaticText "Plasma Weapons"
 	StaticText "Special Energy Weapons"
 	StaticText "Big Guns"
-// 	StaticText "Demonic Weapons"
 	StaticText "Secret Weapons"
 }
 

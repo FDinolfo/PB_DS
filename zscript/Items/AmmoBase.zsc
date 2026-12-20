@@ -72,7 +72,6 @@ class PB_Ammo : Ammo
 			case 'fuel': s = "GSLN"; break;
 			case 'dtech': s = "DB61"; dtechTics = 0; alpha = default.alpha; SetStateLabel("SpawnDTech"); break;
 			case 'permadtech': s = "DB61"; SetStateLabel("SpawnPermaDTech"); break;
-// 			case 'leechnade': s = "FLSP"; SetStateLabel("SpawnLeechNade"); break;
 			case 'nade': s = "PGRN"; SetStateLabel("SpawnNade"); break;
 			case 'nadestun': s = "STNG"; break;
 			case 'proxmine': s = "XPFP"; break;
@@ -102,11 +101,6 @@ class PB_Ammo : Ammo
 	SpawnDTech:
 		DB61 ABCDEFGH 2 bright PB_DTechLifespan();
 		loop;
-/*
-	SpawnLeechNade:
-		DB61 ABCDEFGH 2 bright A_FadeOut(.01 * (0.085 / Scale.X), FTF_REMOVE | FTF_CLAMP );
-		loop;
-*/
 	SpawnPermaDTech:
 		DB61 ABCDEFGH 2 bright;
 		loop;
