@@ -1,0 +1,16 @@
+// Use sample lumps directly to keep the other shotguns' gain and pitch independent.
+$random pb_ssg/single { pb_ssg/s1 pb_ssg/s2 pb_ssg/s3 }
+pb_ssg/s1 SHFIRE1
+pb_ssg/s2 SHFIRE2
+pb_ssg/s3 SHFIRE3
+$volume pb_ssg/single 0.6
+$pitchset pb_ssg/single 0.98 1.04
+$rolloff pb_ssg/single 400 2500
+
+$random pb_ssg/double { pb_ssg/d1 pb_ssg/d2 pb_ssg/d3 }
+pb_ssg/d1 SSHFIRE0
+pb_ssg/d2 SSHFIRE2
+pb_ssg/d3 SSHFIRE3
+$volume pb_ssg/double 0.85
+$pitchset pb_ssg/double 0.87 0.93
+$rolloff pb_ssg/double 400 2500

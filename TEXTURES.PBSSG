@@ -1,0 +1,11 @@
+// Keep both ignition cores on the same flash frame.
+Sprite "SDFTA0", 122, 100
+{
+    Offset -99, -32
+    Patch "SPRITES/WEAPONS/Slot 3/PumpShotgun/Fire/Flash/SH10A0.png", 0, 0
+    Patch "SPRITES/WEAPONS/Slot 3/PumpShotgun/Fire/Flash/SH10A0.png", 22, 0
+    {
+        FlipX
+        Style Add
+    }
+}
