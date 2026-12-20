@@ -43,12 +43,6 @@ brightmap sprite RKTLZ0 { map "Brightmaps/WEAPONS/RKTLZ.png" }
 //M1 Plasma Rifle
 brightmap sprite PLASA0 { map "Brightmaps/WEAPONS/PLASA.png" }
 
-//M2 Plasma Rifle
-brightmap sprite M2PRA0 { map "Brightmaps/WEAPONS/M2PRA.png" }
-
-//M2 Plasma Rifle Lightning upgrade
-brightmap sprite M2PRB0 { map "Brightmaps/WEAPONS/M2 Plasma/M2PRB.png" }
-
 //Freezer
 brightmap sprite FRPKA0 { map "Brightmaps/WEAPONS/FRPKA.png" }
 

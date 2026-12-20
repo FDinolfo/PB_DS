@@ -133,11 +133,6 @@ ACTOR DualPlasmaChecker: Inventory
 	Inventory.MaxAmount 4
 }
 
-ACTOR DualM2PlasmaChecker: Inventory
-{
-	Inventory.MaxAmount 4
-}
-
 Actor HasNotPickedUpSSG : Inventory //For the QSG weapon respect
 {
 	Inventory.MaxAmount 1

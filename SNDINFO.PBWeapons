@@ -720,31 +720,10 @@ grcsbounce5      CABRBNC5
 grcsbounce6      CABRBNC6
  
 //Slot 7 - PLASMA RIFLES
-//M2 PLASMAGUN
+//Stun grenade
 
 LGBOMB LGBOMB
-LGEnd1 LGEnd1
-LGEnd2 LGEnd2
-LGFire LGFire
-LGLoop LGLoop
-LGHUM1 LGHUM1
-PLSM2UP PLSM2UP
-PLSMLG1 PLSMLG1
-PLSMLG2 PLSMLG2
-PLSM2LP PLSM2LP
-PLSM2RL PLSM2RL
-$random m2plasma { PLSM21 PLSM22 }
-PLSM21 PLSM21
-PLSM22 PLSM22
-plamersh PLAMER
-plameren PLAMSTOP
-weapons/m2plasma/screenon M2SCRN
-weapons/m2plasma/screenup M2SCRN1
-weapons/m2plasma/reload M2RELD1
-STNBOMB STNBOMB
 STNBOEX STNBOEX
-PZPCHR2 PZPCHR2
-PZAPFLY PZAPFLY
 
 //Plasma
 PLSIDLE PLSIDLE
@@ -1319,7 +1298,6 @@ $pitchset weapons/rifle 0.95 1.05
 $pitchset weapons/rifle/sniperfire 0.95 1.05
 $pitchset 0SRFIRE 0.95 1.05
 $pitchset weapons/firegrenade 0.95 1.05
-$pitchset m2plasma 0.95 1.05
 $pitchset PLSM9 0.95 1.05
 
 $rolloff weapons/deagle/fire 400 2500
@@ -1346,7 +1324,6 @@ $rolloff weapons/rifle 400 2500
 $rolloff weapons/rifle/sniperfire 400 2500
 $rolloff 0SRFIRE 400 2500
 $rolloff weapons/firegrenade 400 2500
-$rolloff m2plasma 400 2500
 $rolloff PLSM9 400 2500
 $rolloff weapons/minigun/chaingunmode/fire 400 2500
 $rolloff weapons/minigunfire 400 2500

@@ -23,7 +23,6 @@ $volume weapons/rifle 0.6
 $volume weapons/rifle/sniperfire 0.5
 $volume 0SRFIRE 0.5
 $volume weapons/firegrenade 0.8
-$volume m2plasma 0.7
 $volume PLSM9 0.7
 $volume weapons/minigun/chaingunmode/fire 0.8
 $volume weapons/minigunfire 0.8

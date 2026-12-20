@@ -141,7 +141,6 @@ Weapons/FreezerReady FRRDY
 Weapons/FreezerFire FREFIRE
 Weapons/FreezerRecharge FRSRLD
 Weapons/CellEject CLEJECT
-Weapons/CellKickIn CLKICKIN
 Weapons/PistolDraw PSTDRAW
 Weapons/PistolHolster PSTHOLS
 Weapons/DeadMansClick DMANC

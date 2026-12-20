@@ -394,10 +394,6 @@ PB_CRYO_FLAK = "Secondary Firemode: \cvIce Flak";
 PB_FLAMER_FLAME = "Firemode: \ciFlame";
 PB_FLAMER_ACID = "Firemode: \cdNukage";
 
-//M2 Plasma
-PB_M2_PLASMA = "Firemode: \cvPlasma";
-PB_M2_LIGHTNING = "Firemode: \chLightning";
-
 //Railgun
 PB_RAILGUN_RAIL = "Firemode: \chRail";
 PB_RAILGUN_LASER = "Firemode: \cgLaser";

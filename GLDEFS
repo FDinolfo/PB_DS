@@ -8,7 +8,6 @@
 #include "BMAP/Minigun.txt"
 #include "BMAP/Nailgun.txt"
 #include "BMAP/LMG.txt"
-#include "BMAP/M2Plasma.txt"
 #include "BMAP/Railgun.txt"
 #include "BMAP/BHG.txt"
 #include "BMAP/Revolver.txt"
@@ -348,12 +347,6 @@ pulselight SiphonLight
 }
 
 //Lightning Gun
-pointlight M2PlasmaLight1
-{
-	color 0.0 0.8 1.0
-	size 96
-}
-
 flickerlight2 ElectrocutionLight
 {
 	color 0.0 0.8 1.0
@@ -676,11 +669,6 @@ pointlight PLASMABALLSMALL
 object PlasmaPuff
 {
 	frame PLSE { light PLASMABALL }
-}
-
-object HotPlasmaGas
-{
-	frame FIR5 { light PLASMABALL }
 }
 
 

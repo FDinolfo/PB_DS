@@ -2503,11 +2503,8 @@ class PlayerPawnBase : PlayerPawn
 		 if(CountInv("PlayerHasSGLPermanent")==1){A_GiveInventory("PB_SuperGL",1);}
 		
 		 if(CountInv("PlayerHasM1PlasmaPermanent")>0){A_GiveInventory("PB_M1Plasma",1);}
-		 if(CountInv("PlayerHasM2PlasmaPermanent")==1){A_GiveInventory("M2Plasma",1);}
-		 if(CountInv("PlayerHasM2PlasmaPermanent")>1){A_GiveInventory("M2Plasma",2);}
 		 if(CountInv("PlayerHasRGPermanent")==1){A_GiveInventory("PB_Railgun",1);}
 		 if(CountInv("PlayerHasCryoPermanent")==1){A_GiveInventory("PB_CryoRifle",1);}
-		 if(CountInv("PlayerHasM2UPermanent")==1){A_GiveInventory("PB_M2Upgrade",1);}
 		  
 		 if(CountInv("PlayerHasBFGPermanent")==1){A_GiveInventory("PB_BFG9000",1);}
 		 if(CountInv("PlayerHasMG42Permanent")==1){A_GiveInventory("PB_MG42",1);}

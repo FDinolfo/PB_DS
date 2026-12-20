@@ -1930,7 +1930,6 @@ extend class PB_WeaponBase
 			A_SetInventory("GrenadeLauncherSelected",0);
 			A_SetInventory("SGLSelected",0);
 			A_SetInventory("PlasmaGunSelected",0);
-			A_SetInventory("M2Selected",0);
 			A_SetInventory("CryoRifleSelected",0);
 			A_SetInventory("RailGunSelected",0);
 			A_SetInventory("BFGSelected",0);
@@ -2837,67 +2836,6 @@ action int getReadyFlags(int weapflags, bool noReload)
 		Level.SpawnParticle(BlueRailSmoke);
 		BlueRailSmoke.Pos = where - offsv;
 		Level.SpawnParticle(BlueRailSmoke);
-	}
-	
-	//
-	//Plasma M2 lightning mode
-	//
-	
-	const distlgtngun = 60;
-	Action Void PB_FireM2Lightning()
-	{
-		FLineTraceData t;
-		double vz = (height * 0.5 - floorclip + player.mo.AttackZOffset*player.crouchFactor) - 8; 
-		bool hit = linetrace(angle,8000,pitch,TRF_NOSKY,vz,data:t);
-		
-		vector3 spos = (pos.xy,pos.z + vz);
-		vector3 fpos = t.HitLocation;
-		fpos -= t.hitdir;
-		
-		vector3 dif = levellocals.Vec3diff(spos,fpos);
-		vector3 dr = dif.unit();
-		double dis = dif.length();
-		
-		int q = int(dis / distlgtngun) + 1; //+ 1 to ensure its always more than 0, since distance cant be negative but can be 0
-		
-		FSpawnParticleParams m2Lightpx;
-		int fm;
-		m2Lightpx.Color1 = "FFFFFF";
-		m2Lightpx.Style = STYLE_Add;
-		m2Lightpx.Flags = SPF_ROLL|SPF_FULLBRIGHT;
-		m2Lightpx.Vel = (0,0,0); 
-		m2Lightpx.RollVel = 0;
-		m2Lightpx.StartAlpha = 1.0;
-		
-		for(int i = 0; i < q; i++)
-		{
-			m2Lightpx.Size = random(20,30);
-			m2Lightpx.FadeStep = 0.02;
-			m2Lightpx.SizeStep = random(10,15);
-			m2Lightpx.Lifetime = random(5,8); 
-			m2Lightpx.Startroll = randompick(0,90,180,270,360);
-			
-			fm = random(6,9);
-			m2Lightpx.Texture = TexMan.CheckForTexture("DLI"..fm.."G0R0");
-			
-			spos += (dr * distlgtngun); //some offsets to the final position would make it look better, ig, for now its too similar to the bfg one
-			m2Lightpx.Pos = spos;
-		
-			if(i > 0)
-				Level.SpawnParticle(m2Lightpx);
-		}
-		
-		if(t.hitactor != null)
-			t.hitactor.damagemobj(self,self,2,'electric');
-		//LightningGunPuff
-		if(hit)
-		{
-			actor p = Spawn("LightningGunPuff",fpos);
-			if(p)
-				p.target = self;
-			
-		}
-		spawn("BlueFlare",fpos);
 	}
 	
 	

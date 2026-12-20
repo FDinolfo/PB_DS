@@ -175,18 +175,6 @@ Sprite Optional "VPLCA0", 51, 17
 	Patch "PLCUA0", 0, 0
 }
 
-Sprite Optional "V2PRA0", 108, 43
-{
-	Offset 54, 43
-	Patch "M2PRA0", 0, 0
-}
-
-Sprite Optional "V2PRB0", 109, 43
-{
-	Offset 54, 43
-	Patch "M2PRB0", 0, 0
-}
-
 Sprite Optional "VRCGA0", 149, 54
 {
 	Offset 74, 54

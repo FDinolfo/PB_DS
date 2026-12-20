@@ -27,7 +27,6 @@
 #include "BMAP/Weapons/Slot 6/SuperGrenadeLauncher.txt"
 #include "BMAP/Weapons/Slot 6/RocketLauncher.txt"
 //Slot 7
-#include BMAP/M2Plasma.txt
 #include BMAP/Plasma.txt
 //Slot 8
 #include BMAP/Railgun.txt

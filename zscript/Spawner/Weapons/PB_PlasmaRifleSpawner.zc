@@ -51,12 +51,7 @@ class PB_PlasSpawnerT2 : PB_WeaponSpawner
 {
 	Default
 	{
-		DropItem 'PB_M2Plasma', 255, 1;
-	}
-	override void HandleSpawnExeptions(in out name toSpawn)
-	{
-		if(DisablePB_M2Plasma && toSpawn == "PB_M2Plasma")
-			toSpawn = "PB_M1Plasma";
+		DropItem 'PB_M1Plasma', 255, 1;
 	}
 }
 
@@ -72,8 +67,6 @@ class PB_PlasSpawnerT3 : PB_WeaponSpawner
 		if(DisablePB_Railgun && toSpawn == "PB_Railgun")
 			toSpawn = "PB_CryoRifle";
 		if(DisablePB_CryoRifle && toSpawn == "PB_CryoRifle")
-			toSpawn = "PB_M2Plasma";
-		if(DisablePB_M2Plasma && toSpawn == "PB_M2Plasma")
 			toSpawn = "PB_M1Plasma";
 	}
 }
@@ -82,14 +75,10 @@ class PB_PlasSpawnerT4 : PB_WeaponSpawner
 {
 	Default
 	{
-		DropItem 'PB_M2Upgrade', 255, 1;
-	}
-	override void HandleSpawnExeptions(in out name toSpawn)
-	{
-		if(DisablePB_M2Upgrade && toSpawn == "PB_M2Upgrade")
-			toSpawn = "PB_M2Plasma";
-			
-		if(DisablePB_M2Plasma && toSpawn == "PB_M2Plasma")
-			toSpawn = "PB_M1Plasma";
+		DropItem 'PB_M1Plasma', 255, 1;
 	}
 }
+
+// The M2 Plasma Rifle is gone. Its old name and editor number give an M1, so older maps still work.
+// The two names with ACS spawn IDs are in DROPABLES.dec.
+class PB_M2Plasma : PB_PlasSpawnerT1 {}

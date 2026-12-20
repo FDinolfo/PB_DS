@@ -980,7 +980,7 @@ ACTOR PB_Autoshotgun : PB_Weapon{
 					Return A_DoPBWeaponAction(WRF_NOFIRE);
 					}
 			ASMD G 1 {
-					if (CountInv("AutoShotgunAmmo") == 24 ) {A_SetWeaponSprite("M210");}
+					if (CountInv("AutoShotgunAmmo") == 24 ) {A_SetWeaponSprite("AS24");}
 					if (CountInv("AutoShotgunAmmo") == 23 ) {A_SetWeaponSprite("AS23");}
 					if (CountInv("AutoShotgunAmmo") == 22 ) {A_SetWeaponSprite("AS22");}
 					if (CountInv("AutoShotgunAmmo") == 3 )	{A_SetWeaponSprite("AS03");}

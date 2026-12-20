@@ -68,9 +68,6 @@ ACTOR SGLSelected: PB_WeaponSelected
 ACTOR PlasmaGunSelected: PB_WeaponSelected
 {}
 
-ACTOR M2Selected: PB_WeaponSelected
-{}
-
 ACTOR RailGunSelected: PB_WeaponSelected
 {}
 
