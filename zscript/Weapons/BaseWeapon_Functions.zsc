@@ -1937,7 +1937,7 @@ extend class PB_WeaponBase
 			A_SetInventory("BFGBeamSelected",0);
 			A_SetInventory("BHCSelected",0);
 			A_SetInventory("RevenantLauncherSelected",0);
-			A_SetInventory("UnmakerSelected",0);
+// 			A_SetInventory("UnmakerSelected",0);
 			A_SetInventory("FlameCannonSelected",0);
 			A_SetInventory("HellRifleSelected",0);
 			A_SetInventory("LandMineSelected",0);
@@ -2308,7 +2308,7 @@ action int getReadyFlags(int weapflags, bool noReload)
 		bool canLoadAmmo = invoker.ammotype2 && countinv(invoker.ammotype1) > 0 && countinv(invoker.ammotype2) < GetAmmoCapacity(invoker.ammotype2);
 		bool dualReloadCheck = dualWieldCheck && (canLoadAmmoLeft||canLoadAmmo);
 		bool ReloadCheck = !noReload && initialWRF_ALLOWRELOAD && (canLoadAmmo || dualReloadCheck);
-		if( !(invoker is "PB_Unmaker") && ReloadCheck ){weapFlags |= WRF_ALLOWRELOAD;}
+		if (ReloadCheck) {weapFlags |= WRF_ALLOWRELOAD;}
 		static const string PBWeapEmptyToken[] = 
 		{
 			"PB_PistolWasEmpty","DMRWasEmpty","UACSMGWasEmpty"
@@ -2901,6 +2901,7 @@ action int getReadyFlags(int weapflags, bool noReload)
 		spawn("BlueFlare",fpos);
 	}
 	
+/*
 	//
 	//Unmaker beam
 	//
@@ -2968,6 +2969,7 @@ action int getReadyFlags(int weapflags, bool noReload)
 				GiveInventory("UnmakerOverchargeCounter",1);
 		}
 	}
+*/
 	
 	//[AD] Use when all weapons converted to ZS
 	/*

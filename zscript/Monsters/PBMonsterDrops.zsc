@@ -202,11 +202,19 @@ Class PB_CultistDrop : PB_MonsterDropBase
 {
 	default
 	{
-		PB_MonsterDropBase.weaponDrop "PB_Demontech";
+// 		PB_MonsterDropBase.weaponDrop "PB_Demontech";
 		PB_MonsterDropBase.upgradeDrop "";
 		PB_MonsterDropBase.ammoDrop "PB_DTech";
 		PB_MonsterDropBase.weaponCvar "";
 		PB_MonsterDropBase.UpgradeCvar "";
+	}
+
+	override void PostBeginPlay()
+	{
+		// Keep the existing ammo-only mode. A retired rifle drop should leave nothing.
+		if (PB_WeaponDrops == 1 || PB_WeaponDrops == 2)
+			ammoDrop = "";
+		Super.PostBeginPlay();
 	}
 }
 

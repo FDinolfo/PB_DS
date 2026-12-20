@@ -66,6 +66,7 @@ class PB_PermaDTechLarge : PB_DTechLarge
 	}
 }
 
+/*
 // Leech Grenade and Token
 Class HasLeech : Inventory
 {
@@ -93,3 +94,21 @@ Class PB_LeechGrenadeAmmo : PB_Ammo
 		return Super.TryPickup(toucher);
 	}
 }
+*/
+
+// Keep old editor numbers and named spawns valid without creating inventory.
+class PB_RetiredDemonicPickup : Actor
+{
+	Default { +NOINTERACTION }
+	States
+	{
+	Spawn:
+		TNT1 A 0;
+		Stop;
+	}
+}
+class PB_DemonTech : PB_RetiredDemonicPickup {}
+class PB_Unmaker : PB_RetiredDemonicPickup {}
+class UnmakerSpawner : PB_RetiredDemonicPickup {}
+class PB_LeechGrenadeAmmo : PB_RetiredDemonicPickup {}
+class LeechGrenade : PB_RetiredDemonicPickup {}

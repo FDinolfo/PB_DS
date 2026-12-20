@@ -769,6 +769,7 @@ Class StunGrenCard : equipmentCard
 	}
 }
 
+/*
 Class LeechCard : equipmentCard
 {
 	override void InfoFiller(out array<string> tags,out array<string> tokens,out array<string>img,out array<double>sx,out array<double>sy)
@@ -780,6 +781,7 @@ Class LeechCard : equipmentCard
 		sy.push(1.3);
 	}
 }
+*/
 
 class FragGrenCard : equipmentCard
 {

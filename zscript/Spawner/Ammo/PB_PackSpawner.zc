@@ -118,7 +118,7 @@ Class UpgradeSpawner : Actor
 		Spawn:
 			TNT1 A 0;
 			TNT1 A 0 A_jumpif(pb_NoUpgrades,"Null");
-			TNT1 A 0 A_Jump(256, "SpawnFlamerUpgrade", "SpawnLMG", "SpawnQuadSSG", "SpawnPB_AutoshotgunUpgrade", "SpawnPB_MinigunUpgrade", "SpawnDragonBreathUpgrade", "SpawnPB_UnmakerUpgrade", "SpawnM2Upgrade", "SpawnDeagle", "SpawnPB_HDMRUpgrade","SpawnSMG");
+			TNT1 A 0 A_Jump(256, "SpawnFlamerUpgrade", "SpawnLMG", "SpawnQuadSSG", "SpawnPB_AutoshotgunUpgrade", "SpawnPB_MinigunUpgrade", "SpawnDragonBreathUpgrade", "SpawnM2Upgrade", "SpawnDeagle", "SpawnPB_HDMRUpgrade","SpawnSMG");
 			
 		SpawnFlamerUpgrade:
 			TNT1 A 0 A_jumpif(DisablePB_FlamerUpgrade,"SpawnLMG");

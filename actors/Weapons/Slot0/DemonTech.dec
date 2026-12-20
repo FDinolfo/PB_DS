@@ -8,6 +8,7 @@ ACTOR HasIncendiaryWeapon : Inventory
 Inventory.MaxAmount 1
 }
 
+/*
 Actor CausticCharge : Inventory
 {
 inventory.maxamount 20
@@ -664,6 +665,7 @@ ACTOR PB_Demontech : PB_Weapon
 		Stop
 	}
 }
+*/
 
 Actor Hellbullet: FastProjectile
 {
@@ -782,6 +784,7 @@ ACTOR DemonSoulHeal: CustomInventory //23167
 	}
 }
 
+/*
 // Demon Power Pickups ---------------------------------------------------------------
 
 // lesser ammo item
@@ -856,6 +859,7 @@ actor DemonPowerAddedEffectLarge : DemonPowerAddedEffect
 {
 	scale 0.3 
 }
+*/
 
 Actor RedTracerSmall
 {
@@ -1319,3 +1323,6 @@ ACTOR SpawnPossessionWarpers : CustomInventory
 	Stop
   }
 }
+
+// Keep the original ACS spawn number on an inert actor.
+Actor TossedHellRifle : PB_RetiredDemonicPickup { SpawnID 9900 }

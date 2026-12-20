@@ -43,7 +43,7 @@ Class PlayerHasM2UPermanent : Inventory {default{inventory.maxamount 1;+inventor
 //BFG Spawner
 Class PlayerHasBFGPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasMG42Permanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
-Class PlayerHasUnmakerPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
+// Class PlayerHasUnmakerPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 
 Class PB_SpawnerBase : Actor
 {
