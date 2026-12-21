@@ -1,0 +1,36 @@
+// Only the minigun uses this clock. A burst includes the recoil frames between
+// rounds, even when the trigger has already been released.
+class PB_MinigunBase : PB_Weapon abstract
+{
+	private bool firingBurst;
+
+	action void PB_MinigunShotHeat()
+	{
+		invoker.firingBurst = true;
+		A_GiveInventory("OverHeating", 1);
+	}
+
+	action void PB_EndMinigunBurst()
+	{
+		invoker.firingBurst = false;
+	}
+
+	override void Tick()
+	{
+		Super.Tick();
+		if (!Owner || !Owner.player) return;
+		if (Owner.player.ReadyWeapon != self) firingBurst = false;
+		if (!firingBurst && Owner.CountInv("OverHeating"))
+			Owner.TakeInventory("OverHeating", 1);
+	}
+
+	// Long rotation animations need to re-sample the glow as heat falls.
+	action void PB_RefreshMinigunGlow(bool spinning)
+	{
+		if (spinning) A_Overlay(9, "AltFireGlow");
+		else A_Overlay(9, "PostGlow");
+		A_OverlayFlags(9, PSPF_RENDERSTYLE, true);
+		A_OverlayRenderStyle(9, STYLE_Add);
+	}
+}
+
