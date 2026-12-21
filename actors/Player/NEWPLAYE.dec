@@ -13,12 +13,6 @@ Actor LabGuyToken3 : Inventory
 {inventory.maxamount 1}
 Actor SKQuadShotgunZombie : Inventory
 {inventory.maxamount 1}
-Actor HellTrooperFatality1 : Inventory
-{inventory.maxamount 1}
-Actor HellTrooperFatality2 : Inventory
-{inventory.maxamount 1}
-Actor HellTrooperFatality3 : Inventory
-{inventory.maxamount 1}
 ACTOR OtherFatsoFatality : Inventory
 {Inventory.MaxAmount 1}
 ACTOR OtherFatsoFatality2 : Inventory
@@ -73,11 +67,6 @@ ACTOR IceVileFatality: Inventory
 
 Actor SKLabguy : Inventory
 {inventory.maxamount 1}
-
-Actor SKHelltrooper : Inventory
-{inventory.maxamount 1}
-
-
 
 Actor PlasmaZombieFatality : Inventory
 {

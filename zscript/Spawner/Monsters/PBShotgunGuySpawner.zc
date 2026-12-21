@@ -8,6 +8,7 @@ Class PBShotgunGuySpawner : PB_SpawnerBase //replaces ShotgunGuy
 		{
 			case 'Disabled':
 			case 'PB_QSGZombie':
+			case 'PB_DemonTechZombie':
 			case 'Vanilla_QuadShotgunZombie':
 			case 'LilQuadShotgunZombie':
 			case 'FrozenQuadShotgunguy':

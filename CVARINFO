@@ -152,7 +152,7 @@ server int pb_NoZSpecOps = 0;
 // server int pb_NoQuadSergeant = 0;
 server int pb_NoRocketSergeant = 0;
 server int pb_NoPyroSergeant = 0;
-server int pb_NoDemonTechSoldier = 0;
+// server int pb_NoDemonTechSoldier = 0;
 server int pb_NoRiotShieldGuy = 0;
 
 //Commando
