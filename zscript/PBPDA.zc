@@ -539,7 +539,7 @@ class PB_PDAHandler : EventHandler
 		}
 		if (e.Name ~== "addbaseweapons")
 		{
-			weaponFoundName.push("PB_DMR");
+			weaponFoundName.push("PB_HDMR");
 			weaponFoundName.push("PB_Pistol");
 			weaponFoundName.push("PB_Fists");
 		}

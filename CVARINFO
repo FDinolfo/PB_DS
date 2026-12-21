@@ -238,7 +238,7 @@ server bool DisablePB_Carbine = false;
 server bool DisablePB_SuperGL = false;
 //Tier 3 weapons
 server bool DisablePB_SMG = false;
-server bool DisablePB_HDMRUpgrade = false;
+// server bool DisablePB_HDMRUpgrade = false;
 server bool DisablePB_Nailgun = false;
 server bool DisablePB_SGMagazine = false;
 // server bool DisablePB_QuadSG = false;

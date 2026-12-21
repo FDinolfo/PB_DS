@@ -63,12 +63,10 @@ class PB_MGSpawnerT2 : PB_WeaponSpawner
 	Default
 	{
 		DropItem 'PB_SMG', 255, 1;
-		DropItem 'PB_HDMRUpgrade', 255, 1;
+		DropItem 'PB_HDMR', 255, 1;
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(DisablePB_HDMRUpgrade && toSpawn == "PB_HDMRUpgrade")
-			toSpawn = "PB_SMG";
 		if(DisablePB_SMG && toSpawn == "PB_SMG")
 			toSpawn = "PB_Minigun";
 	}
@@ -80,14 +78,12 @@ class PB_MGSpawnerT3 : PB_WeaponSpawner
 	{
 		DropItem 'PB_Nailgun', 255, 1;
 		DropItem 'PB_SMG', 255, 1;
-		DropItem 'PB_HDMRUpgrade', 255, 1;
+		DropItem 'PB_HDMR', 255, 1;
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
 		if(DisablePB_Nailgun && toSpawn == "PB_Nailgun")
-			toSpawn = "PB_HDMRUpgrade";
-		if(DisablePB_HDMRUpgrade && toSpawn == "PB_HDMRUpgrade")
-			toSpawn = "PB_SMG";
+			toSpawn = "PB_HDMR";
 		if(DisablePB_SMG && toSpawn == "PB_SMG")
 			toSpawn = "PB_Minigun";
 	}

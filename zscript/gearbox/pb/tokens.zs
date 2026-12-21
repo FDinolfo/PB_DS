@@ -313,7 +313,7 @@ Class PB_RifleWheel : wheelinfocontainer
 {
 	override int GetSPCount(actor requester)
 	{
-		return 3;
+		return 2;
 	}
 	
 	override void GetSpecials(in out array <PB_SpecialWheel_Mode> spw, actor requester)
@@ -323,29 +323,6 @@ Class PB_RifleWheel : wheelinfocontainer
 			
 		vector2 iconScale = (0.55, 0.55);
 		
-		// Check Dual Wield Icons
-		if(requester.FindInventory("DualWieldingDMRs"))
-		{
-			PB_SpecialWheel_Mode rifle_single = new ("PB_SpecialWheel_Mode");
-			rifle_single.img = "graphics/pywheel/hdmr_single.png";
-			rifle_single.Alias = "Single DMR";
-			rifle_single.tokentogive = "SelectDualWieldDMRs";
-			rifle_single.scalex = iconscale.x;
-			rifle_single.scaley = iconscale.y;
-			
-			spw.Push(rifle_single);
-		}
-		else 
-		{
-			PB_SpecialWheel_Mode rifle_dual = new ("PB_SpecialWheel_Mode");
-			rifle_dual.img = "graphics/pywheel/hdmr_dual.png";
-			rifle_dual.Alias = "Akimbo DMRs";
-			rifle_dual.tokentogive = "SelectDualWieldDMRs";
-			rifle_dual.scalex = iconscale.x;
-			rifle_dual.scaley = iconscale.y;
-			
-			spw.Push(rifle_dual);
-		}
 
 		if(requester.FindInventory("HDMRGrenadeMode"))
 		{

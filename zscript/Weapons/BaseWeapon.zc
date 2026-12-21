@@ -882,3 +882,15 @@ class PB_SingleWeapon : PB_Weapon abstract
 		return Super.TryPickup(toucher);
 	}
 }
+
+// The existing rifle states use DMRUpgraded to select the heavy firing and animation paths.
+class PB_HDMRBase : PB_SingleWeapon abstract
+{
+	override void AttachToOwner(Actor other)
+	{
+		Super.AttachToOwner(other);
+		other.SetInventory("PlayerHasHDMRPermanent", 1);
+		other.SetInventory("DMRUpgraded", 1);
+		other.SetInventory("UnderBarrelGrenadeLoaded", 1);
+	}
+}

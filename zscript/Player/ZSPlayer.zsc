@@ -59,7 +59,7 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.WeaponSlot 1,"PB_Axe","PB_Chainsaw","PB_Fists";
 		Player.WeaponSlot 2,"PB_Pistol","PB_Revolver","PB_Deagle","PB_SMG";
 		Player.WeaponSlot 3,"PB_Shotgun","PB_AutoShotgun","PB_SSG";
-		Player.WeaponSlot 4,"PB_DMR","PB_Carbine","PB_ChexRifle","PB_LMG";
+		Player.WeaponSlot 4,"PB_HDMR","PB_Carbine","PB_ChexRifle","PB_LMG";
 		Player.WeaponSlot 5,"PB_Minigun","PB_Nailgun";
 		Player.WeaponSlot 6,"PB_SuperGL","PB_RocketLauncher";
 		Player.WeaponSlot 7,"PB_M1Plasma";
@@ -68,13 +68,12 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.WeaponSlot 0,"PB_BFG9000";
 
 		// Player.StartItem "PB_PDAWeaponContainer",1;
-		Player.StartItem "PB_DMR";
+		Player.StartItem "PB_HDMR";
 		Player.StartItem "PB_Pistol";
 		Player.StartItem "PB_Fists";
 		Player.StartItem "CarbineFullAuto";
 		Player.StartItem "PB_HighCalMag",90;
 		Player.StartItem "DMRAmmo",31;
-		Player.StartItem "LeftDMRAmmo",31;
 		Player.StartItem "PrimaryPistolAmmo",16;
 		Player.StartItem "SecondaryPistolAmmo",16;
 		Player.StartItem "PB_LowCalMag",60;
@@ -183,7 +182,7 @@ class PB_PlayerPrawn : PlayerPawnBase
 	static const string PB_ActUpgrades[] = {
 		"PB_Deagle", "PB_SMG", //slot 2
 		"PB_AutoshotgunUpgrade","PB_SGMagazine", //slot3
-		"PB_LMG","PB_HDMRUpgrade", //slot 4
+		"PB_LMG","PB_HDMR", //slot 4
 		"PB_Minigun","MinigunUpgraded"," PB_MinigunUpgrade", //slot 5 
 		"PB_Flamethrower", "PB_FlamethrowerUpgrade","FlamerUpgraded" //slot 9?
 	};

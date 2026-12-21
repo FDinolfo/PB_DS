@@ -1351,8 +1351,8 @@ class PB_Hud_ZS : BaseStatusBar
 				//handles other exceptions
 				switch(CPlayer.ReadyWeapon.GetClassName())
 				{
-					case 'PB_DMR':
-						if(CheckInventory("HDMRGrenadeMode") && !CheckInventory("DualWieldingDMRs"))
+					case 'PB_HDMR':
+						if(CheckInventory("HDMRGrenadeMode"))
 						{
 							leftAmmoAmount = "PB_RocketAmmo";
 

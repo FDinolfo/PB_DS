@@ -2490,7 +2490,7 @@ class PlayerPawnBase : PlayerPawn
 		 if(CountInv("PlayerHasMGPermanent")==1){A_GiveInventory("PB_Minigun",1);}
 		 if(CountInv("PlayerHasCarbinePermanent") > 0 && !FindInventory("PB_Carbine")){A_GiveInventory("PB_Carbine",1);}
 		 if(CountInv("PlayerHasNailGunPermanent")==1){A_GiveInventory("PB_Nailgun",1);}
-		 if(CountInv("PlayerHasHDMRPermanent")==1){A_GiveInventory("PB_HDMRUpgrade",1);}
+		 if(CountInv("PlayerHasHDMRPermanent")==1 && !FindInventory("PB_HDMR")){A_GiveInventory("PB_HDMR",1);}
 		 if(CountInv("PlayerHasSMGPermanent")==1){A_GiveInventory("PB_SMG",1);}
 		 if(CountInv("PlayerHasSMGPermanent")>1){A_GiveInventory("PB_SMG",2);}
 		 if(CountInv("PlayerHasMGUPermanent")==1){A_GiveInventory("PB_MinigunUpgrade",1);}
