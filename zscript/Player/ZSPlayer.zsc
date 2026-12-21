@@ -58,7 +58,7 @@ class PB_PlayerPrawn : PlayerPawnBase
 
 		Player.WeaponSlot 1,"PB_Axe","PB_Chainsaw","PB_Fists";
 		Player.WeaponSlot 2,"PB_Pistol","PB_Revolver","PB_Deagle","PB_SMG";
-		Player.WeaponSlot 3,"PB_Shotgun","PB_AutoShotgun","PB_SSG","PB_QuadSG";
+		Player.WeaponSlot 3,"PB_Shotgun","PB_AutoShotgun","PB_SSG";
 		Player.WeaponSlot 4,"PB_DMR","PB_Carbine","PB_ChexRifle","PB_LMG";
 		Player.WeaponSlot 5,"PB_Minigun","PB_Nailgun";
 		Player.WeaponSlot 6,"PB_SuperGL","PB_RocketLauncher";
@@ -85,7 +85,7 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "LeftRevolverAmmo",6;
 		Player.StartItem "SSGAmmoCounter",2;
 		Player.StartItem "HasNotPickedUpSSG",1;
-		Player.StartItem "QSSGAmmoCounter",4;
+// 		Player.StartItem "QSSGAmmoCounter",4;
 		Player.StartItem "PB_NailgunAmmo",120;
 		Player.StartItem "RocketRounds",6;
 		Player.StartItem "RailgunAmmo",60;
@@ -184,7 +184,7 @@ class PB_PlayerPrawn : PlayerPawnBase
 	//array to save all the upgrades
 	static const string PB_ActUpgrades[] = {
 		"PB_Deagle", "PB_SMG", //slot 2
-		"PB_AutoshotgunUpgrade","PB_QuadSGUpgrade","PB_SGMagazine", //slot3
+		"PB_AutoshotgunUpgrade","PB_SGMagazine", //slot3
 		"PB_LMG","PB_HDMRUpgrade", //slot 4
 		"PB_Minigun","MinigunUpgraded"," PB_MinigunUpgrade", //slot 5 
 		"PB_Flamethrower", "PB_FlamethrowerUpgrade","FlamerUpgraded" //slot 9?

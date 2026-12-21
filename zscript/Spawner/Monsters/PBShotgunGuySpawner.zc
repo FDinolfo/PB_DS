@@ -1,5 +1,26 @@
 Class PBShotgunGuySpawner : PB_SpawnerBase //replaces ShotgunGuy
 {
+	// Ignore retired override values saved in older configurations.
+	static bool HasSergeantOverride()
+	{
+		name choice = pb_sergeant_override;
+		switch (choice)
+		{
+			case 'Disabled':
+			case 'PB_QSGZombie':
+			case 'Vanilla_QuadShotgunZombie':
+			case 'LilQuadShotgunZombie':
+			case 'FrozenQuadShotgunguy':
+			case 'DyingHFQSZ':
+			case 'DyingHFQSZNoLeg':
+			case 'DyingHFQSZLegBlewedOff':
+			case 'HFQSZLastStand1':
+			case 'HFQSZLastStand2':
+				return false;
+		}
+		return true;
+	}
+
 	default
 	{
 		+LOOKALLAROUND;
@@ -50,7 +71,7 @@ Class PB_ShotGuySpawner_T1 : PB_MonsterSpawner
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_sergeant_override != "Disabled") {
+		if(PBShotgunGuySpawner.HasSergeantOverride()) {
 				toSpawn = pb_sergeant_override;
 				return;
 		}
@@ -70,7 +91,7 @@ Class PB_ShotGuySpawner_T2 : PB_MonsterSpawner
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_sergeant_override != "Disabled") {
+		if(PBShotgunGuySpawner.HasSergeantOverride()) {
 				toSpawn = pb_sergeant_override;
 				return;
 		}
@@ -95,16 +116,16 @@ Class PB_ShotGuySpawner_T3 : PB_MonsterSpawner
 		dropitem "PB_RiotShieldGuy",255,1;
 		dropitem "ASGGuy",255,1;
 		dropitem "PB_PyroSergeant",255,1;
-		dropitem "PB_QSGZombie",255,1;
+// 		dropitem "PB_QSGZombie",255,1;
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_sergeant_override != "Disabled") {
+		if(PBShotgunGuySpawner.HasSergeantOverride()) {
 				toSpawn = pb_sergeant_override;
 				return;
 		}
-		if(pb_NoQuadSergeant && toSpawn == "PB_QSGZombie")
-			toSpawn = "PB_RiotShieldGuy";
+// 		if(pb_NoQuadSergeant && toSpawn == "PB_QSGZombie")
+// 			toSpawn = "PB_RiotShieldGuy";
 		
 		if(pb_NoRiotShieldGuy && toSpawn == "PB_RiotShieldGuy")
 			toSpawn = "ASGGuy";
@@ -130,20 +151,21 @@ Class PB_ShotGuySpawner_T4 : PB_MonsterSpawner
 		dropitem "PB_RiotShieldGuy",255,1;
 		dropitem "ASGGuy",255,1;
 		dropitem "PB_PyroSergeant",255,1;
-		dropitem "PB_QSGZombie",255,1;
+// 		dropitem "PB_QSGZombie",255,1;
 		dropitem "PB_RocketZombie",255,1;
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_sergeant_override != "Disabled") {
+		if(PBShotgunGuySpawner.HasSergeantOverride()) {
 				toSpawn = pb_sergeant_override;
 				return;
 		}
 		if(pb_NoRocketSergeant && toSpawn == "PB_RocketZombie")
-			toSpawn = "PB_QSGZombie";
-		
-		if(pb_NoQuadSergeant && toSpawn == "PB_QSGZombie")
 			toSpawn = "PB_RiotShieldGuy";
+// 			toSpawn = "PB_QSGZombie";
+		
+// 		if(pb_NoQuadSergeant && toSpawn == "PB_QSGZombie")
+// 			toSpawn = "PB_RiotShieldGuy";
 		
 		if(pb_NoRiotShieldGuy && toSpawn == "PB_RiotShieldGuy")
 			toSpawn = "ASGGuy";

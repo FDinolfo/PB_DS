@@ -25,7 +25,7 @@ Class PBSSGSpawner : PB_SpawnerBase //replaces SuperShotgun
 			TNT1 A 0 A_SpawnItemEx("PB_SSGSpawnerT4",flags:SXF_TRANSFERSPECIAL|SXF_TRANSFERAMBUSHFLAG|SXF_TRANSFERPOINTERS|288,tid:tid);
 			Stop;
 		Tier3:
-		SpawnQSG:
+// 		SpawnQSG:
 			TNT1 A 0;
 			TNT1 A 0 A_SpawnItemEx("PB_SSGSpawnerT3",flags:SXF_TRANSFERSPECIAL|SXF_TRANSFERAMBUSHFLAG|SXF_TRANSFERPOINTERS|288,tid:tid);
 			Stop;
@@ -60,18 +60,20 @@ class PB_SSGSpawnerT2 : PB_WeaponSpawner
 	}
 }
 
-class PB_SSGSpawnerT3 : PB_WeaponSpawner
-{
-	Default
-	{
-		DropItem 'PB_QuadSG', 255, 1;
-	}
-	override void HandleSpawnExeptions(in out name toSpawn)
-	{
-		if(DisablePB_QuadSG && toSpawn == "PB_QuadSG")
-			toSpawn = "PB_SSG";
-	}
-}
+class PB_SSGSpawnerT3 : PB_SSGSpawnerT2 {} // Existing SSG-only fallback.
+// class PB_SSGSpawnerT3 : PB_WeaponSpawner
+// {
+// 	Default
+// 	{
+// 		DropItem 'PB_QuadSG', 255, 1;
+// 	}
+// 	override void HandleSpawnExeptions(in out name toSpawn)
+// 	{
+// 		if(DisablePB_QuadSG && toSpawn == "PB_QuadSG")
+// 			toSpawn = "PB_SSG";
+// 	}
+// }
+
 
 class PB_SSGSpawnerT4 : PB_WeaponSpawner
 {
@@ -82,9 +84,9 @@ class PB_SSGSpawnerT4 : PB_WeaponSpawner
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
 		if(DisablePB_AutoshotgunUpgrade && toSpawn == "PB_AutoshotgunUpgrade")
-			toSpawn = "PB_QuadSG";
-		
-		if(DisablePB_QuadSG && toSpawn == "PB_QuadSG")
+// 			toSpawn = "PB_QuadSG";
+// 		
+// 		if(DisablePB_QuadSG && toSpawn == "PB_QuadSG")
 			toSpawn = "PB_SSG";
 	}
 }

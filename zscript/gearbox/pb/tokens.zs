@@ -421,90 +421,68 @@ Class PB_RifleWheel : wheelinfocontainer
 	}
 }
 
-Class PB_QSGWheel : wheelinfocontainer
-{
-	override int GetSPCount(actor requester)
-	{
-		return 3;
-	}
-	
-	override void GetSpecials(in out array <PB_SpecialWheel_Mode> spw, actor requester)
-	{
-		if(!spw || !requester)
-			return;
-			
-		vector2 iconScale = (0.55, 0.55);
-			
-		if(requester.FindInventory("QuadAkimboMode")) 
-		{
-			PB_SpecialWheel_Mode qsg_undual = new ("PB_SpecialWheel_Mode");
-			qsg_undual.img = "graphics/pywheel/Quad_Single.png";
-			qsg_undual.Alias = "Single Quad Shotgun";
-			qsg_undual.tokentogive = "SelectDualWieldQuads";
-			qsg_undual.scalex = iconscale.x;
-			qsg_undual.scaley = iconscale.y;
-			
-			spw.Push(qsg_undual);
-		}
-		else 
-		{
-			PB_SpecialWheel_Mode qsg_dual = new ("PB_SpecialWheel_Mode");
-			qsg_dual.img = "graphics/pywheel/Quad_Dual.png";
-			qsg_dual.Alias = "Akimbo Quad Shotguns";
-			qsg_dual.tokentogive = "SelectDualWieldQuads";
-			qsg_dual.scalex = iconscale.x;
-			qsg_dual.scaley = iconscale.y;
-			
-			spw.Push(qsg_dual);
-		}
-					
-		if(requester.FindInventory("FullBlastMode")) 
-		{
-			PB_SpecialWheel_Mode qsg_halfnormal = new ("PB_SpecialWheel_Mode");
-			qsg_halfnormal.img = "graphics/pywheel/Quad_Half.png";
-			qsg_halfnormal.Alias = "Half Blast Mode";
-			qsg_halfnormal.tokentogive = "BlastToggle";
-			qsg_halfnormal.scalex = iconscale.x;
-			qsg_halfnormal.scaley = iconscale.y;
-			
-			spw.Push(qsg_halfnormal);
-		}
-		else 
-		{
-			PB_SpecialWheel_Mode qsg_fullnormal = new ("PB_SpecialWheel_Mode");
-			qsg_fullnormal.img = "graphics/pywheel/Quad_Full.png";
-			qsg_fullnormal.Alias = "Full Blast Mode";
-			qsg_fullnormal.tokentogive = "BlastToggle";
-			qsg_fullnormal.scalex = iconscale.x;
-			qsg_fullnormal.scaley = iconscale.y;
-			
-			spw.Push(qsg_fullnormal);
-		}
+// Class PB_QSGWheel : wheelinfocontainer
+// {
+// 	override int GetSPCount(actor requester)
+// 	{
+// 		return 2;
+// 	}
+// 	
+// 	override void GetSpecials(in out array <PB_SpecialWheel_Mode> spw, actor requester)
+// 	{
+// 		if(!spw || !requester)
+// 			return;
+// 			
+// 		vector2 iconScale = (0.55, 0.55);
+// 			
 
-		if(requester.FindInventory("BreathMode")) 
-		{
-			PB_SpecialWheel_Mode qsg_shell = new ("PB_SpecialWheel_Mode");
-			qsg_shell.img = "graphics/pywheel/Quad_Shells.png";
-			qsg_shell.Alias = "Buckshot Mode";
-			qsg_shell.tokentogive = "BreathToggle";
-			qsg_shell.scalex = iconscale.x;
-			qsg_shell.scaley = iconscale.y;
-			
-			spw.Push(qsg_shell);
-		}
-		else 
-		{
-			PB_SpecialWheel_Mode qsg_demon = new ("PB_SpecialWheel_Mode");
-			qsg_demon.img = "graphics/pywheel/Quad_Demonic.png";
-			qsg_demon.Alias = "Demonic Breath Mode";
-			qsg_demon.tokentogive = "BreathToggle";
-			qsg_demon.scalex = iconscale.x;
-			qsg_demon.scaley = iconscale.y;
-			
-			spw.Push(qsg_demon);
-		}
-	}
-}
+// 		if(requester.FindInventory("FullBlastMode")) 
+// 		{
+// 			PB_SpecialWheel_Mode qsg_halfnormal = new ("PB_SpecialWheel_Mode");
+// 			qsg_halfnormal.img = "graphics/pywheel/Quad_Half.png";
+// 			qsg_halfnormal.Alias = "Half Blast Mode";
+// 			qsg_halfnormal.tokentogive = "BlastToggle";
+// 			qsg_halfnormal.scalex = iconscale.x;
+// 			qsg_halfnormal.scaley = iconscale.y;
+// 			
+// 			spw.Push(qsg_halfnormal);
+// 		}
+// 		else 
+// 		{
+// 			PB_SpecialWheel_Mode qsg_fullnormal = new ("PB_SpecialWheel_Mode");
+// 			qsg_fullnormal.img = "graphics/pywheel/Quad_Full.png";
+// 			qsg_fullnormal.Alias = "Full Blast Mode";
+// 			qsg_fullnormal.tokentogive = "BlastToggle";
+// 			qsg_fullnormal.scalex = iconscale.x;
+// 			qsg_fullnormal.scaley = iconscale.y;
+// 			
+// 			spw.Push(qsg_fullnormal);
+// 		}
+
+// 		if(requester.FindInventory("BreathMode")) 
+// 		{
+// 			PB_SpecialWheel_Mode qsg_shell = new ("PB_SpecialWheel_Mode");
+// 			qsg_shell.img = "graphics/pywheel/Quad_Shells.png";
+// 			qsg_shell.Alias = "Buckshot Mode";
+// 			qsg_shell.tokentogive = "BreathToggle";
+// 			qsg_shell.scalex = iconscale.x;
+// 			qsg_shell.scaley = iconscale.y;
+// 			
+// 			spw.Push(qsg_shell);
+// 		}
+// 		else 
+// 		{
+// 			PB_SpecialWheel_Mode qsg_demon = new ("PB_SpecialWheel_Mode");
+// 			qsg_demon.img = "graphics/pywheel/Quad_Demonic.png";
+// 			qsg_demon.Alias = "Demonic Breath Mode";
+// 			qsg_demon.tokentogive = "BreathToggle";
+// 			qsg_demon.scalex = iconscale.x;
+// 			qsg_demon.scaley = iconscale.y;
+// 			
+// 			spw.Push(qsg_demon);
+// 		}
+// 	}
+// }
 
 Class PB_CryoRifleWheel : wheelinfocontainer
 {

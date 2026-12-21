@@ -5717,442 +5717,446 @@ ACTOR BrutalizedARZombieMan3: BrutalizedZombieMan3
 // -------------------
 // -------------------
 
-ACTOR DyingHFQSZ : SwitchableDecoration
-{
-	Game Doom
-	Radius 16
-	Height 45
-	Health 50
-		PainSound "grunt/pain"
-		PainChance 255
-	damagefactor "Blood", 0.0 damagefactor "BlueBlood", 0.0 damagefactor "GreenBlood", 0.0
-	damagefactor "Avoid", 0.0
-	damagefactor "Leg", 0.0
-	damagefactor "Kick", 6.0	
-		Mass 50
-	-SOLID
-	+SHOOTABLE
-	+FLOORCLIP
-	States
-	{
-	Death.Fatality:
-	Death.SuperPunch:
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 1
-		Goto Xdeath
-		
-	Death.fire:
-	Death.Flames:
-	Death.burn:
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
-		TNT1 A 0 A_Scream
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 1 A_SpawnItemEx("BurningZombieArmless",0,0,0,0,0,0,0,sxf_nocheckposition,0,0)
-		Stop
-		
-	Spawn:
-		TNT1 A 0
-		TNT1 A 0 A_SpawnItemEX("GrowingBloodPool", 0, 0, 0, 0, 0, 0, 0, SXF_USEBLOODCOLOR | SXF_SETTARGET | SXF_NOCHECKPOSITION)
-		TNT1 A 0 A_PlaySound("BURNZOM")
-		QPO6 A 10
-	Suffer:
+ACTOR DyingHFQSZ : PB_QSGZombie {}
+ACTOR DyingHFQSZNoLeg : DyingHFQSZ {}
+ACTOR DyingHFQSZLegBlewedOff : DyingHFQSZNoLeg {}
+// ACTOR DyingHFQSZ : SwitchableDecoration
+// {
+// 	Game Doom
+// 	Radius 16
+// 	Height 45
+// 	Health 50
+// 		PainSound "grunt/pain"
+// 		PainChance 255
+// 	damagefactor "Blood", 0.0 damagefactor "BlueBlood", 0.0 damagefactor "GreenBlood", 0.0
+// 	damagefactor "Avoid", 0.0
+// 	damagefactor "Leg", 0.0
+// 	damagefactor "Kick", 6.0	
+// 		Mass 50
+// 	-SOLID
+// 	+SHOOTABLE
+// 	+FLOORCLIP
+// 	States
+// 	{
+// 	Death.Fatality:
+// 	Death.SuperPunch:
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 1
+// 		Goto Xdeath
+// 		
+// 	Death.fire:
+// 	Death.Flames:
+// 	Death.burn:
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
+// 		TNT1 A 0 A_Scream
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 1 A_SpawnItemEx("BurningZombieArmless",0,0,0,0,0,0,0,sxf_nocheckposition,0,0)
+// 		Stop
+// 		
+// 	Spawn:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_SpawnItemEX("GrowingBloodPool", 0, 0, 0, 0, 0, 0, 0, SXF_USEBLOODCOLOR | SXF_SETTARGET | SXF_NOCHECKPOSITION)
+// 		TNT1 A 0 A_PlaySound("BURNZOM")
+// 		QPO6 A 10
+// 	Suffer:
 
-		TNT1 A 0 
-		QPO6 BBBBB 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 15, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
-		TNT1 A 0 
-		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 
+// 		QPO6 BBBBB 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 15, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
+// 		TNT1 A 0 
+// 		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
 
-		TNT1 A 0 
-		QPO6 CCCCC 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 15, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
-		TNT1 A 0 
-		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_Jump(12, "LastStand")  
-		TNT1 A 0 A_GiveInventory("DeathTimer1", 1)
-		TNT1 A 0 A_JumpIfInventory("DeathTimer1", 10, "GotoDeath")
-		Loop
-	GotoDeath:
-		TNT1 A 0
-		Goto Death
-		
-	Death.Cut:
-	Death.Cutless:
-	Death:
-		TNT1 A 0 A_StopSound(4)
-		QPO6 D 8
-		TNT1 A 0 A_PlaySound ("monsters/zombieman/death")
-		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoArm")
-		Stop
+// 		TNT1 A 0 
+// 		QPO6 CCCCC 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 15, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
+// 		TNT1 A 0 
+// 		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_Jump(12, "LastStand")  
+// 		TNT1 A 0 A_GiveInventory("DeathTimer1", 1)
+// 		TNT1 A 0 A_JumpIfInventory("DeathTimer1", 10, "GotoDeath")
+// 		Loop
+// 	GotoDeath:
+// 		TNT1 A 0
+// 		Goto Death
+// 		
+// 	Death.Cut:
+// 	Death.Cutless:
+// 	Death:
+// 		TNT1 A 0 A_StopSound(4)
+// 		QPO6 D 8
+// 		TNT1 A 0 A_PlaySound ("monsters/zombieman/death")
+// 		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoArm")
+// 		Stop
 
-	Death.Head:
-	Death.Decaptate:
-		TNT1 A 0
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 0 A_PlaySound("misc/xdeath4")
-		TNT1 AAAA 0 A_SpawnProjectile("PB_Brains1", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains4", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains5", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
-		TNT1 AAAAAAAAAAA 0 A_SpawnProjectile("BrainBlood", 37, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_NoBlocking
-		QZD4 A 10
-		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoHeadNoArm", 1)
-		Stop
+// 	Death.Head:
+// 	Death.Decaptate:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 0 A_PlaySound("misc/xdeath4")
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_Brains1", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains4", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains5", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
+// 		TNT1 AAAAAAAAAAA 0 A_SpawnProjectile("BrainBlood", 37, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_NoBlocking
+// 		QZD4 A 10
+// 		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoHeadNoArm", 1)
+// 		Stop
 
-	Death.Shotgun:
-		TNT1 A 0
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 0 A_SpawnProjectile("PB_MuchBlood2", 35, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_Scream
-		TNT1 A 0 ThrustThingZ(0,30,0,1)
-		TNT1 A 0 A_NoBlocking
-		QXXZ KL 15
-		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoArm")
-		Stop
-		 
-	Death.Plasma: Death.Plasma2:
-		TNT1 A 0
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 0 A_XScream
-		TNT1 A 0 A_NoBlocking
-		XBRN AA 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedArm", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedLeg", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedSkull", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedMeat2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
-		XBRN BB 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 A 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		XBRN CC 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 AAAAA 0 A_SpawnProjectile("PlasmaParticleX", 48, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
-		TNT1 AAA 0 A_SpawnProjectile("BigPlasmaParticleX", 42, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
-		TNT1 A 0
-		Stop		 
-		 
-	Xdeath:
-	Death.SuperPunch:
-	Death.Blast:
-	Death.SSG:
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus10Armor")
-		//TNT1 A 0 A_SpawnProjectile("MeatDeath", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_XDeath1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodMuchFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 46, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZHead", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_XScream
-		TNT1 A 0 A_NoBlocking
-		Stop	
-		
-		LastStand:
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 0 A_Pain
-		TNT1 A 0 A_SpawnItem ("HFQSZLastStand2")
-		Stop
+// 	Death.Shotgun:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 0 A_SpawnProjectile("PB_MuchBlood2", 35, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_Scream
+// 		TNT1 A 0 ThrustThingZ(0,30,0,1)
+// 		TNT1 A 0 A_NoBlocking
+// 		QXXZ KL 15
+// 		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoArm")
+// 		Stop
+// 		 
+// 	Death.Plasma: Death.Plasma2:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 0 A_XScream
+// 		TNT1 A 0 A_NoBlocking
+// 		XBRN AA 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedArm", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedLeg", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedSkull", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedMeat2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
+// 		XBRN BB 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 A 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		XBRN CC 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 AAAAA 0 A_SpawnProjectile("PlasmaParticleX", 48, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
+// 		TNT1 AAA 0 A_SpawnProjectile("BigPlasmaParticleX", 42, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
+// 		TNT1 A 0
+// 		Stop		 
+// 		 
+// 	Xdeath:
+// 	Death.SuperPunch:
+// 	Death.Blast:
+// 	Death.SSG:
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus10Armor")
+// 		//TNT1 A 0 A_SpawnProjectile("MeatDeath", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_XDeath1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodMuchFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 46, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZHead", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_XScream
+// 		TNT1 A 0 A_NoBlocking
+// 		Stop	
+// 		
+// 		LastStand:
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 0 A_Pain
+// 		TNT1 A 0 A_SpawnItem ("HFQSZLastStand2")
+// 		Stop
 
-	}
-}
-
-
-
-ACTOR DyingHFQSZNoLeg : DyingHFQSZ
-{
-	Radius 12
-	Height 16
-	Speed 9
-	Health 50
-	PainSound "grunt/pain"
-	DeathSound "monsters/zombieman/death"
-	+SHOOTABLE
-	+FLOORCLIP
-	//+NOBLOCKMAP
-	+LOOKALLAROUND
-	+FRIGHTENED
-	+SOLID
-	+FLOORCLIP
-	damagefactor "Kick", 6.0
-	damagefactor "trample", 2.0
-	PainChance "Kick", 255
-	damagefactor "Leg", 0.0
-	States
-	{
-	
-	Death.fire:
-	Death.Flames:
-	Death.burn:
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
-		TNT1 A 0 A_Scream
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 1 A_SpawnItemEx("DyingSergeantNoLegInFlames",0,0,0,0,0,0,0,sxf_nocheckposition,0,0)
-		Stop
-	
-	Pain.Kick:
-		TNT1 A 0 A_SpawnProjectile("PB_Teeth", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("Blood", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("TeethNoBounce", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnItem("CrueltyBonus1health")
-		TNT1 A 0 A_Pain
-		TNT1 A 0 A_FaceTarget
-		QMAK ABA 6
-		QMAM A 15
-		Goto See
-	
-	Death.Head:
-	Death.Decaptate:
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 0 A_PlaySound("misc/xdeath4")
-		TNT1 AAAA 0 A_SpawnProjectile("PB_Brains1", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains4", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains5", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
-		TNT1 AAAAAAAAAAA 0 A_SpawnProjectile("BrainBlood", 37, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_NoBlocking
-		QPO3 IJ 6
-		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg", 1)
-		Stop
-	
-	Death.Kick:
-	Death.SuperKick:
-	Death.Extremepunches:
-	Death.Fatality:
-	Death.SuperPunch:
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 1
-		Goto GotoDeath
-	
-	Spawn:
-		QMAM A 1 A_Look
-		Loop
-	See:
-		QMAM ABAB 10 A_Wander
-		TNT1 A 0 A_SpawnProjectile("PB_SquirtingBloodTrail", 2, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
-		QMAM A 9 A_Pain
-		TNT1 A 0 A_SpawnItemEx("NashgoreBlood", 0, 0, 10, 0, 0)
-		TNT1 A 0 A_Jump(12, "LastStand")
-		TNT1 A 0 A_GiveInventory("DeathTimer1", 1)
-		TNT1 A 0 A_JumpIfInventory("DeathTimer1", 15, "GotoDeath")
-		Loop
-		
-	GotoDeath:
-		TNT1 A 0
-		Goto Death
-	
-	Death.Cut:
-	Death.Cutless:
-	Death:
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 0 A_SpawnItem("DeadHFQSZ_NoLeg")
-		Stop
-	Crush:
-		TNT1 A 0 A_PlaySound("misc/xdeath4")
-		CRS2 A 5
-		CRS2 A -1
-		Stop
-	
-	Death.Shotgun:
-		TNT1 A 0
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 0 A_SpawnProjectile("PB_MuchBlood2", 35, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_Scream
-		TNT1 A 0 ThrustThingZ(0,30,0,1)
-		TNT1 A 0 A_NoBlocking
-		QPO3 GH 6
-		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg", 1)
-		Stop
-	
-	Death.Plasma: Death.Plasma2:
-		TNT1 A 0
-		TNT1 A 0 A_XScream
-		TNT1 A 0 A_NoBlocking
-		XBRN AA 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedArm", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedLeg", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedSkull", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedMeat2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
-		XBRN BB 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 A 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		XBRN CC 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 AAAAA 0 A_SpawnProjectile("PlasmaParticleX", 48, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
-		TNT1 AAA 0 A_SpawnProjectile("BigPlasmaParticleX", 42, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
-		TNT1 A 0
-		Stop
-	
-	Death.Trample:	
-	Death.Stomp:
-		TNT1 A 0 A_SpawnProjectile("PB_MuchBlood2", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_Brains1", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains2", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains3", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains4", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains5", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SmallBrainPieceFast", random (45, 55), random (5, -5), random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (-10, 10))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SmallBrainPieceFast", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		//TNT1 A 0 A_SpawnItem ("StompedSergeant") //("StompedHFQSZ") // FIX << No
-		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 5, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 AA 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAA 0 A_SpawnProjectile("PB_Intestine", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
-		Stop
-		
-	Xdeath:
-	Death.SuperPunch:
-	Death.Blast:
-	Death.SSG:
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus10Armor")
-		//TNT1 A 0 A_SpawnProjectile("MeatDeath", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_XDeath1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodMuchFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 46, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AA 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZHead", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_XScream
-		TNT1 A 0 A_NoBlocking
-		Stop	
-		
-	LastStand:
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 0 A_Pain
-		TNT1 A 0 A_SpawnItem ("HFQSZLastStand1")
-		Stop	
-	
-	}
-}
+// 	}
+// }
 
 
 
-ACTOR DyingHFQSZLegBlewedOff: DyingHFQSZNoLeg
-{
-	Game Doom
-	Radius 16
-	Height 45
-	Health 50
-		PainSound "grunt/pain"
-		PainChance 255
-	damagefactor "Blood", 0.0 damagefactor "BlueBlood", 0.0 damagefactor "GreenBlood", 0.0
-	damagefactor "Avoid", 0.0
-	damagefactor "Kick", 6.0	
-		Mass 50
-	-SOLID
-	+SHOOTABLE
-	States
-	{
-	Death.Fatality:
-	Death.SuperPunch:
-		TNT1 A 0 A_NoBlocking
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 1
-		Goto Xdeath
-		
-		
-	Spawn:
-		TNT1 A 0
-		TNT1 A 0 A_SpawnItemEX("GrowingBloodPool", 0, 0, 0, 0, 0, 0, 0, SXF_USEBLOODCOLOR | SXF_SETTARGET | SXF_NOCHECKPOSITION)
-		TNT1 A 0 A_PlaySound("BURNZOM")
-		QPO3 C 10
-	
-	Suffer:
-		TNT1 A 0 
-		QPO3 DDDDD 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 9, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
-		TNT1 A 0 
-		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// ACTOR DyingHFQSZNoLeg : DyingHFQSZ
+// {
+// 	Radius 12
+// 	Height 16
+// 	Speed 9
+// 	Health 50
+// 	PainSound "grunt/pain"
+// 	DeathSound "monsters/zombieman/death"
+// 	+SHOOTABLE
+// 	+FLOORCLIP
+// 	//+NOBLOCKMAP
+// 	+LOOKALLAROUND
+// 	+FRIGHTENED
+// 	+SOLID
+// 	+FLOORCLIP
+// 	damagefactor "Kick", 6.0
+// 	damagefactor "trample", 2.0
+// 	PainChance "Kick", 255
+// 	damagefactor "Leg", 0.0
+// 	States
+// 	{
+// 	
+// 	Death.fire:
+// 	Death.Flames:
+// 	Death.burn:
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
+// 		TNT1 A 0 A_Scream
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 1 A_SpawnItemEx("DyingSergeantNoLegInFlames",0,0,0,0,0,0,0,sxf_nocheckposition,0,0)
+// 		Stop
+// 	
+// 	Pain.Kick:
+// 		TNT1 A 0 A_SpawnProjectile("PB_Teeth", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("Blood", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("TeethNoBounce", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnItem("CrueltyBonus1health")
+// 		TNT1 A 0 A_Pain
+// 		TNT1 A 0 A_FaceTarget
+// 		QMAK ABA 6
+// 		QMAM A 15
+// 		Goto See
+// 	
+// 	Death.Head:
+// 	Death.Decaptate:
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 0 A_PlaySound("misc/xdeath4")
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_Brains1", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains4", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains5", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Health")
+// 		TNT1 AAAAAAAAAAA 0 A_SpawnProjectile("BrainBlood", 37, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_NoBlocking
+// 		QPO3 IJ 6
+// 		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg", 1)
+// 		Stop
+// 	
+// 	Death.Kick:
+// 	Death.SuperKick:
+// 	Death.Extremepunches:
+// 	Death.Fatality:
+// 	Death.SuperPunch:
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 1
+// 		Goto GotoDeath
+// 	
+// 	Spawn:
+// 		QMAM A 1 A_Look
+// 		Loop
+// 	See:
+// 		QMAM ABAB 10 A_Wander
+// 		TNT1 A 0 A_SpawnProjectile("PB_SquirtingBloodTrail", 2, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
+// 		QMAM A 9 A_Pain
+// 		TNT1 A 0 A_SpawnItemEx("NashgoreBlood", 0, 0, 10, 0, 0)
+// 		TNT1 A 0 A_Jump(12, "LastStand")
+// 		TNT1 A 0 A_GiveInventory("DeathTimer1", 1)
+// 		TNT1 A 0 A_JumpIfInventory("DeathTimer1", 15, "GotoDeath")
+// 		Loop
+// 		
+// 	GotoDeath:
+// 		TNT1 A 0
+// 		Goto Death
+// 	
+// 	Death.Cut:
+// 	Death.Cutless:
+// 	Death:
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 0 A_SpawnItem("DeadHFQSZ_NoLeg")
+// 		Stop
+// 	Crush:
+// 		TNT1 A 0 A_PlaySound("misc/xdeath4")
+// 		CRS2 A 5
+// 		CRS2 A -1
+// 		Stop
+// 	
+// 	Death.Shotgun:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 0 A_SpawnProjectile("PB_MuchBlood2", 35, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_Scream
+// 		TNT1 A 0 ThrustThingZ(0,30,0,1)
+// 		TNT1 A 0 A_NoBlocking
+// 		QPO3 GH 6
+// 		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg", 1)
+// 		Stop
+// 	
+// 	Death.Plasma: Death.Plasma2:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_XScream
+// 		TNT1 A 0 A_NoBlocking
+// 		XBRN AA 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedArm", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedLeg", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedSkull", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedMeat2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
+// 		XBRN BB 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 A 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		XBRN CC 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 AAAAA 0 A_SpawnProjectile("PlasmaParticleX", 48, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
+// 		TNT1 AAA 0 A_SpawnProjectile("BigPlasmaParticleX", 42, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
+// 		TNT1 A 0
+// 		Stop
+// 	
+// 	Death.Trample:	
+// 	Death.Stomp:
+// 		TNT1 A 0 A_SpawnProjectile("PB_MuchBlood2", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_Brains1", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains2", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains3", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains4", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_Brains5", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SmallBrainPieceFast", random (45, 55), random (5, -5), random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (-10, 10))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SmallBrainPieceFast", 10, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		//TNT1 A 0 A_SpawnItem ("StompedSergeant") //("StompedHFQSZ") // FIX << No
+// 		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 5, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 AA 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAA 0 A_SpawnProjectile("PB_Intestine", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
+// 		Stop
+// 		
+// 	Xdeath:
+// 	Death.SuperPunch:
+// 	Death.Blast:
+// 	Death.SSG:
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus10Armor")
+// 		//TNT1 A 0 A_SpawnProjectile("MeatDeath", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_XDeath1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodMuchFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 46, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AA 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZHead", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_XScream
+// 		TNT1 A 0 A_NoBlocking
+// 		Stop	
+// 		
+// 	LastStand:
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 0 A_Pain
+// 		TNT1 A 0 A_SpawnItem ("HFQSZLastStand1")
+// 		Stop	
+// 	
+// 	}
+// }
 
-		TNT1 A 0 
-		QPO3 EEEEE 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 10, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
-		TNT1 A 0 
-		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_Jump(12, "LastStand")
-		
-		TNT1 A 0 A_GiveInventory("DeathTimer1", 1)
-		TNT1 A 0 A_JumpIfInventory("DeathTimer1", 12, "GotoDeath")
-		Loop
-		
-	GotoDeath:
-		TNT1 A 0
-		Goto Death
-		
-	Death.Cut:
-	Death.Cutless:
-	Death:
-		TNT1 A 0 A_StopSound(4)
-		QPO3 GH 6
-		TNT1 A 0 A_PlaySound ("monsters/zombieman/death")
-		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg")
-		Stop
-		 
-	Death.Plasma: Death.Plasma2:
-		TNT1 A 0
-		TNT1 A 0 A_StopSound(4)
-		TNT1 A 0 A_XScream
-		TNT1 A 0 A_NoBlocking
-		XBRN AA 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedArm", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedLeg", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedSkull", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("XDeathBurnedMeat2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
-		XBRN BB 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 A 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		XBRN CC 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
-		TNT1 AAAAA 0 A_SpawnProjectile("PlasmaParticleX", 48, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
-		TNT1 AAA 0 A_SpawnProjectile("BigPlasmaParticleX", 42, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
-		TNT1 A 0
-		Stop		 
-		 
-	Xdeath:
-	Death.SuperPunch:
-	Death.Blast:
-	Death.SSG:
-		TNT1 A 0
-		TNT1 A 0 A_StopSound(4)
-		//TNT1 A 0 A_SpawnProjectile("MeatDeath", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_XDeath1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodMuchFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 46, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 AA 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZHead", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
-		TNT1 A 0 A_XScream
-		TNT1 A 0 A_NoBlocking
-		Stop		 
 
-	}
-}
+
+// ACTOR DyingHFQSZLegBlewedOff: DyingHFQSZNoLeg
+// {
+// 	Game Doom
+// 	Radius 16
+// 	Height 45
+// 	Health 50
+// 		PainSound "grunt/pain"
+// 		PainChance 255
+// 	damagefactor "Blood", 0.0 damagefactor "BlueBlood", 0.0 damagefactor "GreenBlood", 0.0
+// 	damagefactor "Avoid", 0.0
+// 	damagefactor "Kick", 6.0	
+// 		Mass 50
+// 	-SOLID
+// 	+SHOOTABLE
+// 	States
+// 	{
+// 	Death.Fatality:
+// 	Death.SuperPunch:
+// 		TNT1 A 0 A_NoBlocking
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 1
+// 		Goto Xdeath
+// 		
+// 		
+// 	Spawn:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_SpawnItemEX("GrowingBloodPool", 0, 0, 0, 0, 0, 0, 0, SXF_USEBLOODCOLOR | SXF_SETTARGET | SXF_NOCHECKPOSITION)
+// 		TNT1 A 0 A_PlaySound("BURNZOM")
+// 		QPO3 C 10
+// 	
+// 	Suffer:
+// 		TNT1 A 0 
+// 		QPO3 DDDDD 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 9, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
+// 		TNT1 A 0 
+// 		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+
+// 		TNT1 A 0 
+// 		QPO3 EEEEE 2 A_SpawnProjectile("PB_SquirtingBloodTrail", 10, 1, random(0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 45))
+// 		TNT1 A 0 
+// 		TNT1 A 0 A_SpawnProjectile("PB_BloodmistSmall", 18, -5, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_Jump(12, "LastStand")
+// 		
+// 		TNT1 A 0 A_GiveInventory("DeathTimer1", 1)
+// 		TNT1 A 0 A_JumpIfInventory("DeathTimer1", 12, "GotoDeath")
+// 		Loop
+// 		
+// 	GotoDeath:
+// 		TNT1 A 0
+// 		Goto Death
+// 		
+// 	Death.Cut:
+// 	Death.Cutless:
+// 	Death:
+// 		TNT1 A 0 A_StopSound(4)
+// 		QPO3 GH 6
+// 		TNT1 A 0 A_PlaySound ("monsters/zombieman/death")
+// 		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg")
+// 		Stop
+// 		 
+// 	Death.Plasma: Death.Plasma2:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_StopSound(4)
+// 		TNT1 A 0 A_XScream
+// 		TNT1 A 0 A_NoBlocking
+// 		XBRN AA 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedArm", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedLeg", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedSkull", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathBurnedMeat2", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeathBurnedMeat3", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_SpawnItem ("CrueltyBonus5Armor")
+// 		XBRN BB 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 A 0 A_SpawnProjectile("NashGoreBloodParticle1", 30, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		XBRN CC 2 BRIGHT A_SpawnItem("BlueFlare",0,43)
+// 		TNT1 AAAAA 0 A_SpawnProjectile("PlasmaParticleX", 48, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
+// 		TNT1 AAA 0 A_SpawnProjectile("BigPlasmaParticleX", 42, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 360))
+// 		TNT1 A 0
+// 		Stop		 
+// 		 
+// 	Xdeath:
+// 	Death.SuperPunch:
+// 	Death.Blast:
+// 	Death.SSG:
+// 		TNT1 A 0
+// 		TNT1 A 0 A_StopSound(4)
+// 		//TNT1 A 0 A_SpawnProjectile("MeatDeath", 0, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_XDeath1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("NashGoreBloodParticle1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_FlyingBloodMuchFaster", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AAAA 0 A_SpawnProjectile("PB_SuperWallRedBlood", 46, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 AA 0 A_SpawnProjectile("XDeathHFQSZArm1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathHFQSZHead", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_SpawnProjectile("XDeathSargeLeg1", 32, 0, random (170, 190), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 40))
+// 		TNT1 A 0 A_XScream
+// 		TNT1 A 0 A_NoBlocking
+// 		Stop		 
+
+// 	}
+// }
+
 
 
 

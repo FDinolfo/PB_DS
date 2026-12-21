@@ -68,8 +68,8 @@ class PB_SSG : PB_Weapon
 		PB_WeaponBase.respectItem "RespectSSG";
 		PB_WeaponBase.TailPitch 1.0;
 		FloatBobStrength 0.5;
-		PB_WeaponBase.Upgrade "PB_QuadSG";
-		PB_WeaponBase.UpgradeKeepCvar "PB_KeepSSG";
+// 		PB_WeaponBase.Upgrade "PB_QuadSG";
+// 		PB_WeaponBase.UpgradeKeepCvar "PB_KeepSSG";
 	}
 
 	States
@@ -109,19 +109,19 @@ class PB_SSG : PB_Weapon
 			PB_HandleCrosshair(92);
 			A_SetInventory("PB_LockScreenTilt",0);
 		}
-		TNT1 A 0 PB_SelectIfUpgrade("PB_QuadSG");
+		TNT1 A 0; // PB_SelectIfUpgrade("PB_QuadSG");
 		TNT1 A 0 PB_ResetBarrelTokens;
 
 		Goto SelectFirstPersonLegs;
 	SelectContinue:
-		TNT1 A 0 PB_SelectIfUpgrade("PB_QuadSG");
+		TNT1 A 0; // PB_SelectIfUpgrade("PB_QuadSG");
 		TNT1 A 0 PB_WeapTokenSwitch("SSGSelected");
 		TNT1 AAAAAAAAAAAAAAAAAA 0 A_Raise;
 		TNT1 AAAAAAAA 1 A_Raise;
 		Wait;
 
 	Ready:
-		TNT1 A 1 PB_SelectIfUpgrade("PB_QuadSG");
+		TNT1 A 1; // PB_SelectIfUpgrade("PB_QuadSG");
 		TNT1 A 0 A_SetInventory("HasNotPickedUpSSG",0);
 		TNT1 A 0 A_JumpIfInventory("GoFatality", 1, "Steady");
 		TNT1 A 0 PB_RespectIfNeeded;
@@ -155,7 +155,7 @@ class PB_SSG : PB_Weapon
 			A_SetRoll(0);
 			}
 	RealReady:
-		TNT1 A 0 PB_SelectIfUpgrade("PB_QuadSG");
+		TNT1 A 0; // PB_SelectIfUpgrade("PB_QuadSG");
 		SHT2 A 1 {
 			PB_CoolDownBarrel(2, 0, 3);
 			PB_CoolDownBarrel(-2, 0, 3);

@@ -242,17 +242,27 @@ Class PB_NailgunGuydrop : PB_MonsterDropBase
 	}
 }
 
-Class PB_QSGZombieDrop : PB_MonsterDropBase
+class PB_QSGZombieDrop : Actor
 {
-	default
+	States
 	{
-		PB_MonsterDropBase.weaponDrop "PB_SSG";
-		PB_MonsterDropBase.upgradeDrop "PB_QuadSG";
-		PB_MonsterDropBase.ammoDrop "PB_Shell";
-		PB_MonsterDropBase.weaponCvar "";
-		PB_MonsterDropBase.UpgradeCvar "DisablePB_QuadSG";
+	Spawn:
+		TNT1 A 0;
+		Stop;
 	}
 }
+// Class PB_QSGZombieDrop : PB_MonsterDropBase
+// {
+// 	default
+// 	{
+// 		PB_MonsterDropBase.weaponDrop "PB_SSG";
+// 		PB_MonsterDropBase.upgradeDrop "PB_QuadSG";
+// 		PB_MonsterDropBase.ammoDrop "PB_Shell";
+// 		PB_MonsterDropBase.weaponCvar "";
+// 		PB_MonsterDropBase.UpgradeCvar "DisablePB_QuadSG";
+// 	}
+// }
+
 
 Class PB_RocketZombieDrop : PB_MonsterDropBase
 {

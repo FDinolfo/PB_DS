@@ -556,7 +556,7 @@ ACTOR Doomer : PlayerPawnBase //Replaces DoomPlayer
 	Player.StartItem "SSGAmmoCounter", 2
 	Player.StartItem "LeftSSGAmmo", 2
 	Player.StartItem "HasNotPickedUpSSG",1
-	Player.StartItem "QSSGAmmoCounter", 4
+// 	Player.StartItem "QSSGAmmoCounter", 4
 	Player.StartItem "PB_NailgunAmmo", 120
 	Player.StartItem "PlasmaAmmo", 60
 	Player.StartItem "LeftPlasmaAmmo", 60

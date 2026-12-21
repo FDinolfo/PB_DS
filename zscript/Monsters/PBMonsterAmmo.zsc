@@ -78,13 +78,13 @@ class EnemySSGAmmo : Inventory
 	}
 }
 
-class EnemyQSGAmmo : Inventory
-{
-	Default
-	{
-		Inventory.MaxAmount 4;
-	}
-}
+// class EnemyQSGAmmo : Inventory
+// {
+// 	Default
+// 	{
+// 		Inventory.MaxAmount 4;
+// 	}
+// }
 
 class EnemyASGAmmo : Inventory
 {

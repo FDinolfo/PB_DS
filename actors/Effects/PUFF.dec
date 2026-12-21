@@ -329,25 +329,25 @@ Actor ExtremeBulletPuff2: HitPuff
 DamageType Cut
 }
 
-actor QUADshotpuff1 : HitPuff
-{
-DamageType SSG
-+RIPPER
-+EXTREMEDEATH
-}
+// actor QUADshotpuff1 : HitPuff
+// {
+// DamageType SSG
+// +RIPPER
+// +EXTREMEDEATH
+// }
 
-actor QUADshotpuff2 : HitPuff
-{
-DamageType SSG
-+RIPPER
-}
+// actor QUADshotpuff2 : HitPuff
+// {
+// DamageType SSG
+// +RIPPER
+// }
 
-actor QUADshotpuff3 : HitPuff
-{
-DamageType QuadBlast
-+RIPPER
-+EXTREMEDEATH
-}
+// actor QUADshotpuff3 : HitPuff
+// {
+// DamageType QuadBlast
+// +RIPPER
+// +EXTREMEDEATH
+// }
 
 actor shotpuff : HitPuff
 {

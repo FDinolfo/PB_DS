@@ -1166,282 +1166,285 @@ States
 }	
 
 
-ACTOR HFQSZLastStand1: DyingHFQSZNoLeg
-{
-Speed 0
-Health 20
-MONSTER
-+MISSILEMORE
-+MISSILEEVENMORE
-+LOOKALLAROUND
-States
-	{
-	
-	Death.Execution:
-	TNT1 A 0 {
-		A_StopSound;
-		A_FaceTarget;
-		A_NoBlocking;
-	}
-	ZQLS C 8
-	TNT1 A 0 A_Pain
-	ZQLS C 21
-	Goto XDeath
-	
-	Spawn:
-	ZQLS A 1 A_Look
-	Loop
-	
-	See:
-	TNT1 A 0
-	ZQLS AAAAA 1 A_Chase
-	Loop
-	
-	Missile:
-	TNT1 A 0
-	
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS A 10 A_FaceTarget
-	Goto GotoDeath
-	
-	
-	Death.MinorHead:
-		TNT1 A 0 A_PlaySound("misc/xdeath4")
-		TNT1 AA 0 A_SpawnProjectile("PB_SmallBrainPiece", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 AAAA 0 A_SpawnProjectile("BrainBlood", 37, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_NoBlocking
-		POS7 GHI 6
-		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg", 1)
-		Stop
-	}
-}	
+ACTOR HFQSZLastStand1 : DyingHFQSZNoLeg {}
+ACTOR HFQSZLastStand2 : DyingHFQSZ {}
+// ACTOR HFQSZLastStand1: DyingHFQSZNoLeg
+// {
+// Speed 0
+// Health 20
+// MONSTER
+// +MISSILEMORE
+// +MISSILEEVENMORE
+// +LOOKALLAROUND
+// States
+// 	{
+// 	
+// 	Death.Execution:
+// 	TNT1 A 0 {
+// 		A_StopSound;
+// 		A_FaceTarget;
+// 		A_NoBlocking;
+// 	}
+// 	ZQLS C 8
+// 	TNT1 A 0 A_Pain
+// 	ZQLS C 21
+// 	Goto XDeath
+// 	
+// 	Spawn:
+// 	ZQLS A 1 A_Look
+// 	Loop
+// 	
+// 	See:
+// 	TNT1 A 0
+// 	ZQLS AAAAA 1 A_Chase
+// 	Loop
+// 	
+// 	Missile:
+// 	TNT1 A 0
+// 	
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS B 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS A 10 A_FaceTarget
+// 	Goto GotoDeath
+// 	
+// 	
+// 	Death.MinorHead:
+// 		TNT1 A 0 A_PlaySound("misc/xdeath4")
+// 		TNT1 AA 0 A_SpawnProjectile("PB_SmallBrainPiece", 32, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 AAAA 0 A_SpawnProjectile("BrainBlood", 37, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
+// 		TNT1 A 0 A_NoBlocking
+// 		POS7 GHI 6
+// 		TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoLeg", 1)
+// 		Stop
+// 	}
+// }	
 
-ACTOR HFQSZLastStand2: DyingHFQSZ
-{
-Speed 0
-Health 20
-MONSTER
-+MISSILEMORE
-+MISSILEEVENMORE
-+LOOKALLAROUND
-States
-	{
-	
-	Death.Execution:
-	TNT1 A 0 {
-		A_StopSound;
-		A_FaceTarget;
-		A_NoBlocking;
-	}
-	ZQLS C 8
-	TNT1 A 0 A_Pain
-	ZQLS C 21
-	Goto XDeath
-	
-	Spawn:
-	ZQLS C 1 A_Look
-	Loop
-	
-	See:
-	TNT1 A 0
-	ZQLS CCCCC 1 A_Chase
-	Loop
-	
-	Missile:
-	TNT1 A 0
-	
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
-	TNT1 A 0 A_PlaySound("weapons/pistol")
-	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
-	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
-	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
-	
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	TNT1 A 0
-	ZQLS C 10 A_FaceTarget
-	Goto GotoDeath
-	
-	
-	Death.MinorHead:
-		TNT1 A 0
-		Goto Death.Head
-	}
-}		
+// ACTOR HFQSZLastStand2: DyingHFQSZ
+// {
+// Speed 0
+// Health 20
+// MONSTER
+// +MISSILEMORE
+// +MISSILEEVENMORE
+// +LOOKALLAROUND
+// States
+// 	{
+// 	
+// 	Death.Execution:
+// 	TNT1 A 0 {
+// 		A_StopSound;
+// 		A_FaceTarget;
+// 		A_NoBlocking;
+// 	}
+// 	ZQLS C 8
+// 	TNT1 A 0 A_Pain
+// 	ZQLS C 21
+// 	Goto XDeath
+// 	
+// 	Spawn:
+// 	ZQLS C 1 A_Look
+// 	Loop
+// 	
+// 	See:
+// 	TNT1 A 0
+// 	ZQLS CCCCC 1 A_Chase
+// 	Loop
+// 	
+// 	Missile:
+// 	TNT1 A 0
+// 	
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	TNT1 AA 0 A_CustomMissile("OrangeLensFlareAlt", 24, 10, 15, 0)
+// 	TNT1 A 0 A_PlaySound("weapons/pistol")
+// 	TNT1 A 0 // PB_DynamicTailMonster("smg", "smg")
+// 	ZQLS D 6 BRIGHT A_CustomMissile("ZombieManTracer", 28, 0, random(-12, 12), 0)
+// 	//TNT1 A 0 A_SpawnItem ("EmptyHellfestPistolThingSpawn", 0, 20,0)
+// 	
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	TNT1 A 0
+// 	ZQLS C 10 A_FaceTarget
+// 	Goto GotoDeath
+// 	
+// 	
+// 	Death.MinorHead:
+// 		TNT1 A 0
+// 		Goto Death.Head
+// 	}
+// }		
+
 
 ACTOR ASGGuyLastStand1: DyingASGGuyNoLeg
 {
