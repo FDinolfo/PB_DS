@@ -1259,32 +1259,6 @@ Actor DeadHFQSZ_NoLeg: DeadHFQSZ_NoArm
 	}
 }
 
-Actor DeadHFQSZ_NoBrain: DeadHFQSZ1
-{Health 200 States{Spawn:
-        QZHS F -1
-        Stop	Death:
-        TNT1 A 0 A_PlaySound("misc/xdeath4")
-		TNT1 AAAA 0 A_SpawnProjectile("Brains1", 6, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("Brains2", 6, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_Brains3", 6, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("Brains4", 6, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("Brains5", 6, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        TNT1 A 0 A_SpawnItem ("DeadHFQSZ_NoHead", 1)
-		Stop
-    Death.Fatality:
-    Death.Melee:
-    Death.Kick:
-	Death.ExplosiveImpact:
-         TNT1 A 0
-         TNT1 A 0
-        TNT1 A 0 ThrustThingZ(0,15,0,1)
-        TNT1 A 0 A_FaceTarget
-        TNT1 A 0 A_Recoil (2)
-         QXXZ IJ 8
-         TNT1 A 1 A_SpawnItem ("DeadHFQSZ_NoBrain", 5)
-         Stop}}
-
-
 Actor DeadHFQSZ_NoHead: DeadHFQSZ1
 {Health 200 States{Spawn:
         QPDH E -1
@@ -1377,102 +1351,6 @@ Actor DeadHFQSZ_QZD1H: DeadHFQSZ1
 	}
 }
 		 
-
-Actor DeadHFQSZ_QPO4E: DeadHFQSZ1
-{
-	Health 200 
-	States{Spawn:
-        QPO4 E -1
-        Stop	
-		
-    Death.ExplosiveImpact:
-	Death.Melee:
-	Death.Kick:
-	Death:
-	Death.Cut:
-	Death.Cutless:
-		TNT1 A 0 A_SpawnItem("GibsZ")
-		TNT1 AAA 0 A_SpawnProjectile("PB_XDeath1", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath4", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		Stop
-	}
-}
-
-
-Actor DeadHFQSZ_QPO4J: DeadHFQSZ1
-{
-	Health 200 
-	States
-	{
-	Spawn:
-        QPO4 J -1
-        Stop	
-	Death.ExplosiveImpact:
-	Death.Melee:
-	Death.Kick:
-	Death:
-	Death.Cut:
-	Death.Cutless:
-		TNT1 A 0 A_SpawnItem("GibsZ")
-		TNT1 AAA 0 A_SpawnProjectile("PB_XDeath1", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath4", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		Stop}}
-
-Actor DeadHFQSZ_QPO5I: DeadHFQSZ1
-{
-	Health 200 
-	States
-	{
-	Spawn:
-        QPO5 I -1
-        Stop	
-    Death.ExplosiveImpact:
-	Death.Melee:
-	Death.Kick:
-	Death:
-	Death.Cut:
-	Death.Cutless:
-		TNT1 A 0 A_SpawnItem("GibsZ")
-		TNT1 AAA 0 A_SpawnProjectile("PB_XDeath1", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath4", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		Stop
-	}
-}
-
-
-Actor DeadHFQSZ_QPO5H: DeadHFQSZ1
-{
-	Health 200 
-	States{
-	Spawn:
-		QPO5 H -1
-		Stop	
-	Death.ExplosiveImpact:
-	Death.Melee:
-	Death.Kick:
-	Death:
-	Death.Cut:
-	Death.Cutless:
-		TNT1 A 0 A_SpawnItem("GibsZ")
-		TNT1 AAA 0 A_SpawnProjectile("PB_XDeath1", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath2", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath3", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		TNT1 A 0 A_SpawnProjectile("PB_XDeath4", 50, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-		Stop
-	}
-}
-
-
-ACTOR BeheadedHFQSZZombie: DeadHFQSZ_NoHead
-{
-	Mass 6
-}
 
 Actor Vanilla_QuadShotgunZombie : PB_QSGZombie {}
 // Actor Vanilla_QuadShotgunZombie : PB_QSGZombie

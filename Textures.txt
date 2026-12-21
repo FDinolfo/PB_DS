@@ -233,19 +233,6 @@ Graphic "HUDBFLA2", 289, 139
 	}
 }
 
-//HDMR missing Z frames for unloading
-Sprite "H11FZ0", 427, 200
-{
-	Offset 53, 32
-	Patch "H11FY0", 0, 0
-}
-
-Sprite "H31FZ0", 427, 200
-{
-	Offset 53, 32
-	Patch "H31FY0", 0, 0
-}
-
 Sprite "QDMGA0", 256, 256
 {
 	Offset 128, 194

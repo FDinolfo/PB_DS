@@ -17,14 +17,8 @@ brightmap sprite R0F6D0{map "Brightmaps/WEAPONS/Slot 4/DMR/Draw/R0F6D0.png"}
 brightmap sprite R0F6E0{map "Brightmaps/WEAPONS/Slot 4/DMR/Draw/R0F6E0.png"}
 
 //Draw Dual Wield
-brightmap sprite R2F6A0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Draw/R2F6A0.png"}
-brightmap sprite R2F6B0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Draw/R2F6B0.png"}
-brightmap sprite R2F6C0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Draw/R2F6C0.png"}
-brightmap sprite R2F6D0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Draw/R2F6D0.png"}
 
 //Draw Dual Unloaded
-brightmap sprite R2FUC0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Draw/R2F6C0.png"}
-brightmap sprite R2FUD0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Draw/R2F6D0.png"}
 
 //Holster
 brightmap sprite R0F9A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Holster/R0F9A0.png"}
@@ -33,14 +27,8 @@ brightmap sprite R0F9C0{map "Brightmaps/WEAPONS/Slot 4/DMR/Holster/R0F9C0.png"}
 brightmap sprite R0F9D0{map "Brightmaps/WEAPONS/Slot 4/DMR/Holster/R0F9D0.png"}
 
 //Holster Dual Wield
-brightmap sprite R2F7A0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Holster/R2F7A0.png"}
-brightmap sprite R2F7B0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Holster/R2F7B0.png"}
-brightmap sprite R2F7C0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Holster/R2F7C0.png"}
-brightmap sprite R2F7D0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Holster/R2F7D0.png"}
 
 //Holster Dual Wield
-brightmap sprite R2FDA0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Holster/R2F7A0.png"}
-brightmap sprite R2FDB0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Holster/R2F7B0.png"}
 
 //ADS
 brightmap sprite R0F7A0{map "Brightmaps/WEAPONS/Slot 4/DMR/ADS/R0F7A0.png"}
@@ -182,109 +170,6 @@ brightmap sprite R5F3K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/R
 brightmap sprite R5F3L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/R5F3L0.png"}
 
 //Dual Wield Reload
-brightmap sprite R3F0A0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0A0.png"}
-brightmap sprite R3F0B0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0B0.png"}
-brightmap sprite R3F0C0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0C0.png"}
-brightmap sprite R3F0D0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0D0.png"}
-brightmap sprite R3F0E0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0E0.png"}
-brightmap sprite R3F0F0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0F0.png"}
-brightmap sprite R3F0G0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0G0.png"}
-brightmap sprite R3F0H0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0H0.png"}
-brightmap sprite R3F0I0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0I0.png"}
-brightmap sprite R3F0J0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0J0.png"}
-brightmap sprite R3F0K0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0K0.png"}
-brightmap sprite R3F0L0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0L0.png"}
-brightmap sprite R3F0M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0M0.png"}
-brightmap sprite R3F0N0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0N0.png"}
-brightmap sprite R3F0O0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0O0.png"}
-brightmap sprite R3F0P0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0P0.png"}
-brightmap sprite R3F0Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0Q0.png"}
-brightmap sprite R3F0R0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0R0.png"}
-brightmap sprite R3F0S0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0S0.png"}
-brightmap sprite R3F0T0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0T0.png"}
-brightmap sprite R3F0U0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0U0.png"}
-brightmap sprite R3F0V0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0V0.png"}
-brightmap sprite R3F0W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0W0.png"}
-brightmap sprite R3F0X0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0X0.png"}
-brightmap sprite R3F0Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0Y0.png"}
-brightmap sprite R3F0Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0Z0.png"}
-brightmap sprite R3F1A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1A0.png"}
-brightmap sprite R3F1B0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1B0.png"}
-brightmap sprite R3F1C0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1C0.png"}
-brightmap sprite R3F1D0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1D0.png"}
-brightmap sprite R3F1E0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1E0.png"}
-brightmap sprite R3F1F0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1F0.png"}
-brightmap sprite R3F1G0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1G0.png"}
-brightmap sprite R3F1H0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1H0.png"}
-brightmap sprite R3F1I0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1I0.png"}
-brightmap sprite R3F1J0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1J0.png"}
-brightmap sprite R3F1K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1K0.png"}
-brightmap sprite R3F1L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1L0.png"}
-brightmap sprite R3F1M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1M0.png"}
-brightmap sprite R3F1N0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1N0.png"}
-brightmap sprite R3F1O0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1O0.png"}
-brightmap sprite R3F1P0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1P0.png"}
-brightmap sprite R3F1Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1Q0.png"}
-brightmap sprite R3F1R0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1R0.png"}
-brightmap sprite R3F1S0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1S0.png"}
-brightmap sprite R3F1T0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1T0.png"}
-brightmap sprite R3F1U0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1U0.png"}
-brightmap sprite R3F1V0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1V0.png"}
-brightmap sprite R3F1W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F1W0.png"}
-brightmap sprite R3F1X0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F1X0.png"}
-brightmap sprite R3F1Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F1Y0.png"}
-brightmap sprite R3F1Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F1Z0.png"}
-brightmap sprite R3F2B0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2B0.png"}
-brightmap sprite R3F2C0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2C0.png"}
-brightmap sprite R3F2D0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2D0.png"}
-brightmap sprite R3F2E0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2E0.png"}
-brightmap sprite R3F2F0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2F0.png"}
-brightmap sprite R3F2G0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2G0.png"}
-brightmap sprite R3F2H0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2H0.png"}
-brightmap sprite R3F2I0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2I0.png"}
-brightmap sprite R3F2J0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2J0.png"}
-brightmap sprite R3F2K0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2K0.png"}
-brightmap sprite R3F2L0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2L0.png"}
-brightmap sprite R3F2M0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2M0.png"}
-brightmap sprite R3F2N0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2N0.png"}
-brightmap sprite R3F2O0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2O0.png"}
-brightmap sprite R3F2P0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2P0.png"}
-brightmap sprite R3F2Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2Q0.png"}
-brightmap sprite R3F2R0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2R0.png"}
-brightmap sprite R3F2S0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2S0.png"}
-brightmap sprite R3F2T0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2T0.png"}
-brightmap sprite R3F2U0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2U0.png"}
-brightmap sprite R3F2V0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2V0.png"}
-brightmap sprite R3F2W0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2W0.png"}
-brightmap sprite R3F2X0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2X0.png"}
-brightmap sprite R3F2Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2Y0.png"}
-brightmap sprite R3F2Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2Z0.png"}
-brightmap sprite R3F3A0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3A0.png"}
-brightmap sprite R3F3B0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3B0.png"}
-brightmap sprite R3F3C0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3C0.png"}
-brightmap sprite R3F3D0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3D0.png"}
-brightmap sprite R3F3E0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3E0.png"}
-brightmap sprite R3F3F0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3F0.png"}
-brightmap sprite R3F3G0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3G0.png"}
-brightmap sprite R3F3H0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3H0.png"}
-brightmap sprite R3F3I0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3I0.png"}
-brightmap sprite R3F3J0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3J0.png"}
-brightmap sprite R3F3K0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3K0.png"}
-brightmap sprite R3F3L0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3L0.png"}
-brightmap sprite R3F3M0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3M0.png"}
-brightmap sprite R3F3N0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3N0.png"}
-brightmap sprite R3F3O0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3O0.png"}
-brightmap sprite R3F3P0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3P0.png"}
-brightmap sprite R3F3Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3Q0.png"}
-brightmap sprite R3F3R0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3R0.png"}
-brightmap sprite R3F3S0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3S0.png"}
-brightmap sprite R3F3T0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3T0.png"}
-brightmap sprite R3F3U0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3U0.png"}
-brightmap sprite R3F3V0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3V0.png"}
-brightmap sprite R3F3W0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3W0.png"}
-brightmap sprite R3F3X0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3X0.png"}
-brightmap sprite R3F3Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3Y0.png"}
-brightmap sprite R3F3Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F3Z0.png"}
 
 //Unload
 brightmap sprite R5F0A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0A0.png"}
@@ -397,25 +282,8 @@ brightmap sprite R4F2L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Melee/R4F2L0.png"}
 brightmap sprite R4F2M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Melee/R4F2M0.png"}
 
 //Kick Dual Wield
-brightmap sprite R7F0A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0A0.png"}
-brightmap sprite R7F0B0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0B0.png"}
-brightmap sprite R7F0C0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0C0.png"}
-brightmap sprite R7F0D0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0D0.png"}
-brightmap sprite R7F0E0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0E0.png"}
-brightmap sprite R7F0F0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0F0.png"}
-brightmap sprite R7F0G0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0G0.png"}
-brightmap sprite R7F0H0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0H0.png"}
-brightmap sprite R7F0I0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0I0.png"}
-brightmap sprite R7F0J0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0J0.png"}
-brightmap sprite R7F0K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0K0.png"}
-brightmap sprite R7F0L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0L0.png"}
-brightmap sprite R7F0M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0M0.png"}
 
 //Kick Dual Wield Unloaded
-brightmap sprite R7F2A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0A0.png"}
-brightmap sprite R7F2K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0B0.png"}
-brightmap sprite R7F2L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0L0.png"}
-brightmap sprite R7F2M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F0M0.png"}
 
 //Slide Kick Dual Wield
 brightmap sprite R7F1A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F1A0.png"}
@@ -444,134 +312,12 @@ brightmap sprite R7F1W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F1W0.png"}
 brightmap sprite R7F1X0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F1X0.png"}
 
 //Slide Kick Dual Wield Unloaded
-brightmap sprite R7F3A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F1A0.png"}
-brightmap sprite R7F3B0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F1B0.png"}
-brightmap sprite R7F3W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F1W0.png"}
-brightmap sprite R7F3X0{map "Brightmaps/WEAPONS/Slot 4/DMR/Kick/DW/R7F1X0.png"}
 
 //Dual Unloading
-brightmap sprite R8F0A0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0A0.png"}
-brightmap sprite R8F0B0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0B0.png"}
-brightmap sprite R8F0C0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0C0.png"}
-brightmap sprite R8F0D0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0D0.png"}
-brightmap sprite R8F0E0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0E0.png"}
-brightmap sprite R8F0F0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0F0.png"}
-brightmap sprite R8F0G0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0G0.png"}
-brightmap sprite R8F0H0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0H0.png"}
-brightmap sprite R8F0I0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0I0.png"}
-brightmap sprite R8F0J0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0J0.png"}
-brightmap sprite R8F0K0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0K0.png"}
-brightmap sprite R8F0L0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0L0.png"}
-brightmap sprite R8F0M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0M0.png"}
-brightmap sprite R8F0N0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0N0.png"}
-brightmap sprite R8F0O0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0O0.png"}
-brightmap sprite R8F0P0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0P0.png"}
-brightmap sprite R8F0Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0Q0.png"}
-brightmap sprite R8F0R0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0R0.png"}
-brightmap sprite R8F0S0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0S0.png"}
-brightmap sprite R8F0T0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/R2F0T0.png"}
-brightmap sprite R8F0U0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F0U0.png"}
-brightmap sprite R8F0V0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F0V0.png"}
-brightmap sprite R8F0W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F0W0.png"}
-brightmap sprite R8F0X0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F0X0.png"}
-brightmap sprite R8F0Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F0Y0.png"}
-brightmap sprite R8F0Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F0Z0.png"}
-brightmap sprite R8F1A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1A0.png"}
-brightmap sprite R8F1B0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1B0.png"}
-brightmap sprite R8F1C0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1C0.png"}
-brightmap sprite R8F1E0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1E0.png"}
-brightmap sprite R8F1F0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1F0.png"}
-brightmap sprite R8F1G0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1G0.png"}
-brightmap sprite R8F1H0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1H0.png"}
-brightmap sprite R8F1I0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1I0.png"}
-brightmap sprite R8F1J0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1J0.png"}
-brightmap sprite R8F1K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1K0.png"}
-brightmap sprite R8F1L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1K0.png"}
-brightmap sprite R8F1M0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2J0.png"}
-brightmap sprite R8F1N0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2K0.png"}
-brightmap sprite R8F1O0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2L0.png"}
-brightmap sprite R8F1P0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2M0.png"}
-brightmap sprite R8F1Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2N0.png"}
-brightmap sprite R8F1R0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F2O0.png"}
-brightmap sprite R8F1S0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1S0.png"}
-brightmap sprite R8F1T0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1T0.png"}
-brightmap sprite R8F1U0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1U0.png"}
-brightmap sprite R8F1V0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1V0.png"}
-brightmap sprite R8F1W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1W0.png"}
-brightmap sprite R8F1X0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1X0.png"}
-brightmap sprite R8F1Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1Y0.png"}
-brightmap sprite R8F1Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F1Z0.png"}
 brightmap sprite R8F2A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F2A0.png"}
 brightmap sprite R8F2B0{map "Brightmaps/WEAPONS/Slot 4/DMR/Unload/DW/R8F2B0.png"}
 
 //Reload From Unloaded Dual Wield
-brightmap sprite R8F3A0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0A0.png"}
-brightmap sprite R8F3B0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0B0.png"}
-brightmap sprite R8F3C0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0C0.png"}
-brightmap sprite R8F3D0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0D0.png"}
-brightmap sprite R8F3E0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0E0.png"}
-brightmap sprite R8F3F0{map "Brightmaps/WEAPONS/Slot 4/DMR/DW_Reload/R3F0F0.png"}
-brightmap sprite R8F3G0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3G0.png"}
-brightmap sprite R8F3H0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3H0.png"}
-brightmap sprite R8F3I0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3I0.png"}
-brightmap sprite R8F3J0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3J0.png"}
-brightmap sprite R8F3K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3K0.png"}
-brightmap sprite R8F3L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3L0.png"}
-brightmap sprite R8F3M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3M0.png"}
-brightmap sprite R8F3N0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3N0.png"}
-brightmap sprite R8F3O0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3O0.png"}
-brightmap sprite R8F3P0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3P0.png"}
-brightmap sprite R8F3Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3Q0.png"}
-brightmap sprite R8F3R0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3R0.png"}
-brightmap sprite R8F3S0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3S0.png"}
-brightmap sprite R8F3T0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3T0.png"}
-brightmap sprite R8F3U0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3U0.png"}
-brightmap sprite R8F3V0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3V0.png"}
-brightmap sprite R8F3W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3W0.png"}
-brightmap sprite R8F3X0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3X0.png"}
-brightmap sprite R8F3Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3Y0.png"}
-brightmap sprite R8F3Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F3Z0.png"}
-brightmap sprite R8F4A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4A0.png"}
-brightmap sprite R8F4B0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4B0.png"}
-brightmap sprite R8F4C0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4C0.png"}
-brightmap sprite R8F4D0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4D0.png"}
-brightmap sprite R8F4E0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4E0.png"}
-brightmap sprite R8F4F0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4F0.png"}
-brightmap sprite R8F4G0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4G0.png"}
-brightmap sprite R8F4H0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4H0.png"}
-brightmap sprite R8F4I0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4I0.png"}
-brightmap sprite R8F4J0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4J0.png"}
-brightmap sprite R8F4K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4K0.png"}
-brightmap sprite R8F4L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4L0.png"}
-brightmap sprite R8F4M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4M0.png"}
-brightmap sprite R8F4N0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4N0.png"}
-brightmap sprite R8F4O0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4O0.png"}
-brightmap sprite R8F4P0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4P0.png"}
-brightmap sprite R8F4Q0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4Q0.png"}
-brightmap sprite R8F4R0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4R0.png"}
-brightmap sprite R8F4S0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4S0.png"}
-brightmap sprite R8F4T0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4T0.png"}
-brightmap sprite R8F4U0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4U0.png"}
-brightmap sprite R8F4V0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4V0.png"}
-brightmap sprite R8F4W0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4W0.png"}
-brightmap sprite R8F4X0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4X0.png"}
-brightmap sprite R8F4Y0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4Y0.png"}
-brightmap sprite R8F4Z0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F4Z0.png"}
-brightmap sprite R8F5A0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5A0.png"}
-brightmap sprite R8F5B0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5B0.png"}
-brightmap sprite R8F5C0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5C0.png"}
-brightmap sprite R8F5D0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5D0.png"}
-brightmap sprite R8F5E0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5E0.png"}
-brightmap sprite R8F5F0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5F0.png"}
-brightmap sprite R8F5G0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5G0.png"}
-brightmap sprite R8F5H0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5H0.png"}
-brightmap sprite R8F5I0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5I0.png"}
-brightmap sprite R8F5J0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5J0.png"}
-brightmap sprite R8F5K0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5K0.png"}
-brightmap sprite R8F5L0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5L0.png"}
-brightmap sprite R8F5M0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5M0.png"}
-brightmap sprite R8F5N0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5N0.png"}
-brightmap sprite R8F5O0{map "Brightmaps/WEAPONS/Slot 4/DMR/Reload/FromUnloaded/DW/R8F5O0.png"}
 
 //Weapon Respect
 brightmap sprite R0F0F0{map "Brightmaps/WEAPONS/Slot 4/DMR/Respect/R0F0F0.png"}

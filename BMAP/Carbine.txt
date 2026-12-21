@@ -155,56 +155,6 @@ brightmap sprite 4A22M0 { MAP "Brightmaps/Weapons/Carbine/Reload/4A22L0.png"}
 brightmap sprite 4A22N0 { MAP "Brightmaps/Weapons/Carbine/Reload/4A22L0.png"}
 
 //Reload Left
-brightmap sprite 4B20I0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20I0.png"}
-brightmap sprite 4B20J0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20J0.png"}
-brightmap sprite 4B20K0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20K0.png"}
-brightmap sprite 4B20L0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20L0.png"}
-brightmap sprite 4B20M0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20M0.png"}
-brightmap sprite 4B20N0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20N0.png"}
-brightmap sprite 4B20O0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20O0.png"}
-brightmap sprite 4B20P0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20P0.png"}
-brightmap sprite 4B20Q0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20Q0.png"}
-brightmap sprite 4B20R0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20R0.png"}
-brightmap sprite 4B20S0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20S0.png"}
-brightmap sprite 4B20T0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20T0.png"}
-brightmap sprite 4B20U0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20U0.png"}
-brightmap sprite 4B20V0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20V0.png"}
-brightmap sprite 4B20W0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20W0.png"}
-brightmap sprite 4B20X0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20X0.png"}
-brightmap sprite 4B20Y0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20Y0.png"}
-brightmap sprite 4B20Z0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B20Z0.png"}
-brightmap sprite 4B21A0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21A0.png"}
-brightmap sprite 4B21B0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21B0.png"}
-brightmap sprite 4B21C0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21C0.png"}
-brightmap sprite 4B21D0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21D0.png"}
-brightmap sprite 4B21E0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21E0.png"}
-brightmap sprite 4B21F0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21F0.png"}
-brightmap sprite 4B21G0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21G0.png"}
-brightmap sprite 4B21H0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21H0.png"}
-brightmap sprite 4B21I0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21I0.png"}
-brightmap sprite 4B21J0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21J0.png"}
-brightmap sprite 4B21K0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21K0.png"}
-brightmap sprite 4B21L0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21K0.png"}
-brightmap sprite 4B21M0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21K0.png"}
-brightmap sprite 4B21N0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21K0.png"}
-brightmap sprite 4B21O0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21O0.png"}
-brightmap sprite 4B21P0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21P0.png"}
-brightmap sprite 4B21Q0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21Q0.png"}
-brightmap sprite 4B21R0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21R0.png"}
-brightmap sprite 4B21S0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21S0.png"}
-brightmap sprite 4B21T0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21T0.png"}
-brightmap sprite 4B21U0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21U0.png"}
-brightmap sprite 4B21V0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21V0.png"}
-brightmap sprite 4B21W0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21W0.png"}
-brightmap sprite 4B21X0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21X0.png"}
-brightmap sprite 4B21Y0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21Y0.png"}
-brightmap sprite 4B21Z0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21Z0.png"}
-brightmap sprite 4B22A0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21Z0.png"}
-brightmap sprite 4B22B0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21Z0.png"}
-brightmap sprite 4B22C0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B21Z0.png"}
-brightmap sprite 4B22D0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B22D0.png"}
-brightmap sprite 4B22E0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B22E0.png"}
-brightmap sprite 4B22H0 { MAP "Brightmaps/Weapons/Carbine/Reload/Left/4B22H0.png"}
 
 //Chamber
 brightmap sprite 4AFRA0 { MAP "Brightmaps/Weapons/Carbine/Reload/Chamber/4AFRA0.png"}

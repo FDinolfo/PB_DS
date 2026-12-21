@@ -9628,18 +9628,6 @@ actor GibHalfHFQSZDown: BigGibBase
 		QZD1 H -1
         Stop    }}
 	   
-actor HFQSZFatality1Aftermath: BigGibBase
-{
-    States
-    {
-    Spawn:
-		TNT1 A 0
-		TNT1 A 0 
-		QZFT A 1 A_SpawnItem("brutal_BloodSpot",0,0,0,1)
-		QZFT A -1
-        Stop    }}
-	   
-
 actor GibHalfHFQSZ: BigGibBase
 {
     States
