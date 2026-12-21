@@ -1434,17 +1434,17 @@ class PB_Hud_ZS : BaseStatusBar
 							PBHud_DrawString(mDefaultFont, Formatnumber(GetAmount("LeftDeagleAmmo")), (-207, -90), DI_TEXT_ALIGN_RIGHT, Font.CR_TAN);
 						}
 						break;
-					case 'PB_MP40':
-						if(CheckInventory("DualWieldingMP40"))
-						{
-							leftAmmoAmount = "LeftMP40Ammo";
-							
-							PBHud_DrawImage("BARBACT3", (-90, -71), DI_SCREEN_RIGHT_BOTTOM | DI_ITEM_RIGHT_BOTTOM, playerBoxAlpha);
-							
-							PBHud_DrawBar("ABAR2", "BGBARL", IntAmmoLeft, GetMaxAmount("LeftMP40Ammo"), (-100, -72), 0, 1, DI_SCREEN_RIGHT_BOTTOM | DI_ITEM_RIGHT_BOTTOM);
-							PBHud_DrawString(mDefaultFont, Formatnumber(GetAmount("LeftMP40Ammo")), (-207, -90), DI_TEXT_ALIGN_RIGHT, Font.CR_TAN);
-						}
-						break;
+// 					case 'PB_MP40':
+// 						if(CheckInventory("DualWieldingMP40"))
+// 						{
+// 							leftAmmoAmount = "LeftMP40Ammo";
+// 							
+// 							PBHud_DrawImage("BARBACT3", (-90, -71), DI_SCREEN_RIGHT_BOTTOM | DI_ITEM_RIGHT_BOTTOM, playerBoxAlpha);
+// 							
+// 							PBHud_DrawBar("ABAR2", "BGBARL", IntAmmoLeft, GetMaxAmount("LeftMP40Ammo"), (-100, -72), 0, 1, DI_SCREEN_RIGHT_BOTTOM | DI_ITEM_RIGHT_BOTTOM);
+// 							PBHud_DrawString(mDefaultFont, Formatnumber(GetAmount("LeftMP40Ammo")), (-207, -90), DI_TEXT_ALIGN_RIGHT, Font.CR_TAN);
+// 						}
+// 						break;
 					case 'PB_AutoShotgun':
 						if(CheckInventory("DualWieldingAutoshotguns"))
 						{

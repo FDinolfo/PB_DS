@@ -222,7 +222,7 @@ Class PB_WolfSSdrop : PB_MonsterDropBase
 {
 	default
 	{
-		PB_MonsterDropBase.weaponDrop "PB_MP40";
+		// PB_MonsterDropBase.weaponDrop "PB_MP40";
 		PB_MonsterDropBase.upgradeDrop "";
 		PB_MonsterDropBase.ammoDrop "PB_LowCalMag";
 		PB_MonsterDropBase.weaponCvar "";

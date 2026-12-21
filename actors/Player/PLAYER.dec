@@ -527,7 +527,7 @@ ACTOR Doomer : PlayerPawnBase //Replaces DoomPlayer
 	//WEAPON SLOTS FOR THIS PLAYER CLASS
 	
 	Player.WeaponSlot 1, PB_Axe, PB_Chainsaw , PB_Fists
-	Player.WeaponSlot 2, PB_Pistol, PB_Revolver, PB_SMG, PB_MP40
+	Player.WeaponSlot 2, PB_Pistol, PB_Revolver, PB_SMG
 	Player.WeaponSlot 3, PB_Shotgun , PB_AutoShotgun, PB_SSG
 	Player.WeaponSlot 4, PB_DMR, PB_Carbine, PB_ChexRifle
 	Player.WeaponSlot 5, PB_Minigun, PB_Nailgun
@@ -570,8 +570,6 @@ ACTOR Doomer : PlayerPawnBase //Replaces DoomPlayer
 	Player.StartItem "LMGAmmo", 75
 	Player.StartItem "M2PlasmaAmmo", 50
 	Player.StartItem "LeftM2PlasmaAmmo", 50
-	Player.StartItem "MP40Ammo", 32
-	Player.StartItem "LeftMP40Ammo", 32
 	Player.StartItem "HellAmmo", 60
 	Player.StartItem "GrenadeRounds", 7
 //	Player.StartItem "PulseCannonAmmo", 60

@@ -57,7 +57,7 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.ViewBob 0.0;
 
 		Player.WeaponSlot 1,"PB_Axe","PB_Chainsaw","PB_Fists";
-		Player.WeaponSlot 2,"PB_Pistol","PB_Revolver","PB_Deagle","PB_SMG","PB_MP40";
+		Player.WeaponSlot 2,"PB_Pistol","PB_Revolver","PB_Deagle","PB_SMG";
 		Player.WeaponSlot 3,"PB_Shotgun","PB_AutoShotgun","PB_SSG","PB_QuadSG";
 		Player.WeaponSlot 4,"PB_DMR","PB_Carbine","PB_ChexRifle","PB_LMG";
 		Player.WeaponSlot 5,"PB_Minigun","PB_Nailgun";
@@ -95,8 +95,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "XRifleAmmo",41;
 		Player.StartItem "LeftXRifleAmmo",41;
 		Player.StartItem "LMGAmmo",75;
-		Player.StartItem "MP40Ammo",32;
-		Player.StartItem "LeftMP40Ammo",32;
 		Player.StartItem "GrenadeRounds",7;
 		//Player.StartItem "PulseCannonAmmo",60;
 		Player.StartItem "DeagleAmmo",12;
