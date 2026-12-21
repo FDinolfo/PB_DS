@@ -126,18 +126,6 @@ class PB_MonsterDropBase : inventory
 }
 
 
-// class PB_CarbineZombieDrop : PB_MonsterDropBase
-// {
-// 	default
-// 	{
-// // 		PB_MonsterDropBase.weaponDrop "PB_Carbine";
-// 		PB_MonsterDropBase.upgradeDrop "";
-// 		PB_MonsterDropBase.ammoDrop "PB_HighCalMag";
-// // 		PB_MonsterDropBase.weaponCvar "DisablePB_Carbine";
-// 		PB_MonsterDropBase.UpgradeCvar "";
-// 	}
-// }
-
 Class PB_PlasmaZombieDrop : PB_MonsterDropBase
 {
 	default

@@ -98,11 +98,6 @@ class KeepWeapManager : inventory
 		}
 		switch(pk)
 		{
-// 			case 'PB_Carbine':{
-// 				if(Cvar.GetCVar("PB_KeepCarbine", owner.player).GetBool()){
-// 					return super.handlepickup(item);
-// 				}
-// 			}
 			case 'PB_Revolver':{
 				if(Cvar.GetCVar("PB_KeepRevolver", owner.player).GetBool()){
 					return super.handlepickup(item);
@@ -116,7 +111,6 @@ class KeepWeapManager : inventory
 		}
 		switch(pk){
 			//easily expandable, ig
-// 			case 'PB_Carbine':
 			case 'PB_SSG':
 			case 'PB_Revolver':
 			case 'PB_Pistol':
@@ -172,7 +166,6 @@ class KeepWeapManager : inventory
 	{
 		switch(wpn)
 		{
-// 			case 'PB_Carbine':		return "PB_LMG";			break;
 // 			case 'PB_SSG':			return "PB_QuadSG";			break;
 			case 'PB_Revolver':		return "PB_Deagle";			break;
 			case 'PB_Pistol':		return "PB_SMG";			break;

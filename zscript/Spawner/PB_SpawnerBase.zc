@@ -25,7 +25,6 @@ Class PlayerHasQuadSGPermanent : Inventory {default{inventory.maxamount 1;+inven
 Class PlayerHasASGDrumPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 //Chaingun Spawner
 Class PlayerHasMGPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
-// Class PlayerHasCarbinePermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasNailGunPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasHDMRPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasSMGPermanent : Inventory {default{inventory.maxamount 2;+inventory.UNDROPPABLE;}}

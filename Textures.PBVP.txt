@@ -97,12 +97,6 @@ Sprite Optional "VHFLA0", 142, 58
 	Patch "HIFLA0", 0, 0
 }
 
-Sprite Optional "VB00Z0", 91, 37
-{
-	Offset 45, 37
-	Patch "CB00Z0", 0, 0
-}
-
 Sprite Optional "VLMPA0", 170, 80
 {
 	Offset 85, 80

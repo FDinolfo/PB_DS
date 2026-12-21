@@ -3,7 +3,6 @@
 #include "BMAP/Ammo.txt"
 #include "BMAP/Armor.txt"
 #include "BMAP/Weapons.txt"
-#include "BMAP/Carbine.txt"
 #include "BMAP/AutoShotgun.txt"
 #include "BMAP/Minigun.txt"
 #include "BMAP/Nailgun.txt"

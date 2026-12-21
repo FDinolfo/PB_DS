@@ -431,24 +431,12 @@ misc/shellbox_pickup SHELLS_L
 
 //Slot 4 - RIFLE CALIBRE WEAPONS
 //CARBINE
-$random weapons/carbine/respectbeep {CBRSP4 CBRSP5 CBRSP6}
-$random weapons/carbine/respectwhack {CBRSP1 CBRSP2 CBRSP3}
-CBRSP1 CBRSP1
-CBRSP2 CBRSP2
-CBRSP3 CBRSP3
-CBRSP4 CBRSP4
-CBRSP5 CBRSP5
-CBRSP6 CBRSP6
-weapons/carbine/respectyes CBRSP7
 ASLTLOOP ASLTLP
 ASLTSTOP ASLTSP
 weapons/carbine/fancybutton RFMAGEL
 weapons/carbine/up RFMAGUP
 weapons/carbine/down RFMAGDN
-weapons/carbine/magout CBMGOUT
-weapons/carbine/magin CBMGINN
 weapons/riflemagslap RFLMSLP
-weapons/magpull RFMAGPL
 $volume ASLTSTOP 0.7
 $volume ASLTLOOP 1.0
 $random BloodPoolStep {blodr1 blodr2 blodr3 blodr4 blodr5 blodr6 blodr7 blodr8 blodr9 blodr10 }
@@ -463,18 +451,7 @@ blodr8 dsdrip8
 blodr9 dsdrip9
 blodr10 dsdrip10
 $volume BloodPoolStep 0.55
-$random Weapons/Carbine/Fire {4AFLFIR1 4AFLFIR2 4AFLFIR3}
-4AFLFIR1 4AFLFIR1
-4AFLFIR2 4AFLFIR2
-4AFLFIR3 4AFLFIR3
 
-$random Weapons/Carbine/Fire2 {4BFLFIR1 4BFLFIR2 4BFLFIR3 4BFLFIR4 4BFLFIR5 4BFLFIR6}
-4BFLFIR1 4BFLFIR1
-4BFLFIR2 4BFLFIR2
-4BFLFIR3 4BFLFIR3
-4BFLFIR4 4BFLFIR4
-4BFLFIR5 4BFLFIR5
-4BFLFIR6 4BFLFIR6
 
 //UAC DMR
 weapons/rifle/up RIFCL_UP
@@ -1260,8 +1237,6 @@ $pitchset weapons/shh2 0.95 1.05
 $pitchset weapons/sg 0.95 1.05
 $pitchset DRBTFIRE 0.95 1.05
 $pitchset SlugShot 0.95 1.05
-$pitchset Weapons/Carbine/Fire 0.95 1.05
-$pitchset Weapons/Carbine/Fire2 0.95 1.05
 $pitchset LFIRE 0.95 1.05
 $pitchset weapons/hdmr/fire 0.95 1.05
 $pitchset weapons/rifle 0.95 1.05
@@ -1284,8 +1259,6 @@ $rolloff weapons/shh2 400 2500
 $rolloff weapons/sg 400 2500
 $rolloff DRBTFIRE 400 2500
 $rolloff SlugShot 400 2500
-$rolloff Weapons/Carbine/Fire 400 2500
-$rolloff Weapons/Carbine/Fire2 400 2500
 $rolloff LFIRE 400 2500
 $rolloff weapons/hdmr/fire 400 2500
 $rolloff weapons/rifle 400 2500
@@ -1297,6 +1270,5 @@ $rolloff weapons/minigun/chaingunmode/fire 400 2500
 $rolloff weapons/minigunfire 400 2500
 $rolloff HRFire 400 2500
 
-weapons/enemycarbine/fire "SOUNDS/COMBAT/WEAPONS/enemycarbine.ogg"
 
 misc/givecurrentammo "SOUNDS/gunpickup2.wav"

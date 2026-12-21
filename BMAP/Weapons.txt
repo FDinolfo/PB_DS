@@ -27,9 +27,6 @@ brightmap sprite A9SCA0 { map "Brightmaps/WEAPONS/AUSCA.png" }
 //DMR
 brightmap sprite RIFLA0 { map "Brightmaps/WEAPONS/RIFLA.png" }
 
-//Carbine
-brightmap sprite CB00Z0 { map "Brightmaps/WEAPONS/CB00Z.png" }
-
 //Nailgun
 brightmap sprite NLMGF0 { map "Brightmaps/WEAPONS/NLMGF.png" }
 

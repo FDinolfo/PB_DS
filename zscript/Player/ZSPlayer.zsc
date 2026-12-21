@@ -71,7 +71,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "PB_HDMR";
 		Player.StartItem "PB_Pistol";
 		Player.StartItem "PB_Fists";
-// 		Player.StartItem "CarbineFullAuto";
 		Player.StartItem "PB_HighCalMag",90;
 		Player.StartItem "DMRAmmo",31;
 		Player.StartItem "PrimaryPistolAmmo",16;
@@ -90,7 +89,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "IsPlayer",1;
 		Player.StartItem "SMGAmmo",51;
 		Player.StartItem "LeftSMGAmmo",51;
-// 		Player.StartItem "XRifleAmmo",41;
 		Player.StartItem "LMGAmmo",75;
 		Player.StartItem "GrenadeRounds",7;
 		//Player.StartItem "PulseCannonAmmo",60;

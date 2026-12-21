@@ -557,40 +557,6 @@ Class EmptyHDMRMag_SNiper : EmptyDMRMag
 	}
 }
 
-Class EmptyCarbineMag : EmptyMagBase
-{
-	Default
-	{
-		Scale 0.14;
-		BounceCount 4;
-		SeeSound "weapons/emptymag/dropM";
-		DeathSound "weapons/emptymag/dropM";
-	}
-	
-	States
-	{
-		Spawn:
-			CB10 A 1;
-			Goto Spawn1;
-		Spawn1:
-			#### A 2 A_SetRoll(roll+24*spinSpeed, SPF_INTERPOLATE); 
-			Loop;
-		Death:
-			#### BC 0; //Preload Sprites
-			#### A 0 A_SetRoll(0);
-			#### A 900
-			{
-				frame = frame + (random(1,2));
-				bSpriteFlip = random(0,1);
-			}
-			#### # -1;
-			Stop;
-		Splash:
-			#### # -1;
-			Stop;
-	}
-}
-
 Class EmptyNailgunDrum : EmptyMagBase
 {
 	Default

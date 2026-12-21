@@ -13,8 +13,6 @@ $volume weapons/shh2 0.5
 $volume weapons/sg 0.6
 $volume DRBTFIRE 0.6
 $volume SlugShot 0.6
-$volume Weapons/Carbine/Fire 0.5
-$volume Weapons/Carbine/Fire2 0.6
 $volume LFIRE 0.5
 $volume weapons/hdmr/fire 0.5
 $volume weapons/rifle 0.6

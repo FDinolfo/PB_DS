@@ -179,7 +179,6 @@ const MAXITERATIONS = 32676;
 #include "zscript/Monsters/ZombieMen/ZombieManHelmet.zc"
 #include "zscript/Monsters/ZombieMen/ZombieManPistol.zc"
 #include "zscript/Monsters/ZombieMen/ZombieManHelmetPistol.zc"
-#include "zscript/Monsters/ZombieMen/ZombieManCarbine.zc"
 #include "zscript/Monsters/ZombieMen/ZombieManPlasma.zc"
 
 #include "zscript/Monsters/ZombieMen/ZombieScientist.zc"

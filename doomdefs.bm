@@ -14,7 +14,6 @@
 #include BMAP/AutoShotgun.txt
 #include BMAP/Shotgun.txt
 //Slot 4
-//#include BMAP/Carbine.txt
 #include "BMAP/Weapons/Slot 4/LMG.txt"
 #include "BMAP/Weapons/Slot 4/DMR.txt"
 //Slot 5
@@ -45,7 +44,6 @@
 //Lost Soul
 
 //Zombie
-#include BMAP/AssaultZombie.txt
 #include BMAP/AutoShotgunGuy.txt
 #include BMAP/PistolZombie.txt
 #include BMAP/RiotShieldGuy.txt

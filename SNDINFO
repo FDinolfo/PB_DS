@@ -189,9 +189,6 @@ hmgun HMGFIRE
 emgun emgun
 
 
-//Carbine
-Weapons/Rifle/SFire 4AFLFIR1
-
 //Autoshotgun
 $random FLAKFIRE { SSALT1 SSALT2 SSALT3}
 SSALT1	SSALT1

@@ -235,7 +235,6 @@ DoomEdNums
 
 	//Monsters
 	23062 = PB_Zombieman
-// 	23063 = PB_CarbineZombieman
 	23064 = PB_HelmetZombieman
 	23065 = PB_PistolZombieman1
 	23066 = PB_PistolZombieman2

@@ -30,50 +30,6 @@ Height 0
 }
 }
 
-// actor CarbineDrop
-// {
-// Radius 0
-// Height 0
-// +THRUACTORS
-//  states
-//  {
-//   Spawn:
-// 	 4AFL A 0
-// 	 TNT1 A 0 A_CustomMissile ("DropedCarbine", 20, 0, 0, 2, random (30, 50))
-// 	 Stop	
-// }
-// }
-
-// ACTOR PlayerDropedCarbine
-// {
-// 	Radius 8
-// 	Height 10
-// 	Scale 1.0
-// 	Speed 1
-// 	Mass 1
-// 	gravity 1
-// 	Decal none
-// 	+MOVEWITHSECTOR
-//   +DONTGIB
-// 	+NOBLOCKMAP
-// 	+NOTELEPORT
-// 	// +MISSILE
-// 	States
-// 	{
-// 	Spawn:
-// 		4AFL A 4
-// 		4AFL A 4
-// 	Death:
-// 		4AFL A 1
-// 		 TNT1 A 0 A_SPawnItem("PB_Carbine")
-// 		Stop
-		
-// 	ReplaceRestricted:
-// 		4AFL A 1
-// 		Stop
-// 	}
-// }
-
 ACTOR PlayerDropedRifle 
 {
 	Radius 8
@@ -298,33 +254,6 @@ ACTOR DropedPB_Revolver
 	
 	}
 }
-
-// ACTOR DropedCarbine
-// {
-// 	Radius 8
-// 	Height 10
-// 	Scale 1.0
-// 	Speed 1
-// 	Mass 1
-// 	gravity 1
-// 	Decal none
-// 	+MOVEWITHSECTOR
-// 	+DONTGIB
-// 	+NOBLOCKMAP
-// 	+NOTELEPORT
-// 	+MISSILE
-// 	States
-// 	{
-// 	Spawn:
-// 		TNT1 AA 1
-// 		Goto Death
-		
-// 	Death:
-// 		TNT1 AA 1
-// 		TNT1 A 0 A_SpawnItemEx("PB_Carbine",0,0,0,0,0,0,0,SXF_TRANSFERSPECIAL | SXF_NOCHECKPOSITION | 288)
-// 		Stop
-// 	}
-// }
 
 // Old M2 Plasma Rifle names and ACS spawn IDs. These now give an M1.
 ACTOR DropedM2Plasma : PB_PlasSpawnerT1 { SpawnID 9610 }

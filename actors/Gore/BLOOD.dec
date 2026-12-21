@@ -1172,9 +1172,6 @@ ACTOR Brains4Orange: Brains4
 ACTOR Brains4OrangeBig: PB_Brains4Orange 
 {}
 
-ACTOR BrainsSergeantHeadPiece: PB_BrainsSergeantHeadPiece 
-{}
-
 ACTOR BrainsImpHeadPiece: PB_BrainsImpHeadPiece 
 {}
 
