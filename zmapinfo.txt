@@ -231,7 +231,7 @@ DoomEdNums
 	23140 = PB_Pistol //Sure took a long time to add one of the mods' most basic weapons here. //TODO: ADD DIFFERENT EDITOR NUMBER !
 	
 	//Weapon upgrades
-	23180 = PB_HDMR 
+	23180 = PB_HDMRUpgrade
 
 	//Monsters
 	23062 = PB_Zombieman

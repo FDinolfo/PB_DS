@@ -744,7 +744,6 @@ brightmap sprite H5F3V0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/Sniper/H5F3V0
 
 //Dual Wield Reload From Unloaded
 
-/*
 //Dual Wield Reload From Unloaded Sniper Mode
 
 //Mode Swap To Sniper
