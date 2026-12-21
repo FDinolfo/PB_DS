@@ -360,7 +360,7 @@ OptionMenu "WeaponSpawns"
 	Option "Quad-Barreled Shotgun",				"DisablePB_QuadSG", "OffOn"
 	Option "Heavy DMR",				"DisablePB_HDMRUpgrade", "OffOn"
 	Option "Nailgun", "DisablePB_Nailgun", "OffOn"
-	Option "MG42","DisablePB_MG42","MG42Spawns"
+// 	Option "MG42","DisablePB_MG42","MG42Spawns"
 	Option "Anti-Matter Pulse Cannon",				"DisablePulseCannonUpgrade", "OffOn"
 	Option "Cryo Rifle", "DisablePB_CryoRifle", "OffOn"
 	Option "Rail Gun", "DisablePB_Railgun", "OffOn"
@@ -383,12 +383,12 @@ OptionValue "ReticleCode"
 	1, "ACS with floating"
 }
 
-optionvalue "MG42Spawns"
-{
-	0,"On"
-	1,"On (only in Wolfenstein maps)"
-	2,"Off"
-}
+// optionvalue "MG42Spawns"
+// {
+// 	0,"On"
+// 	1,"On (only in Wolfenstein maps)"
+// 	2,"Off"
+// }
 
 optionvalue "MonsterDrops"
 {

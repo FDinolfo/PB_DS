@@ -216,7 +216,7 @@ DoomEdNums
 	23044 = PB_LMG
 	23045 = PB_Minigun
 	23046 = PB_Nailgun
-	23047 = PB_MG42
+	23047 = PB_MG42 // Inert legacy map target
 	23048 = PB_RocketLauncher
 	23050 = PB_SuperGL
 	23051 = PB_M1Plasma

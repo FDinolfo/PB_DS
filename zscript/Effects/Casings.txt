@@ -330,14 +330,14 @@ class PB_CasingBase : Actor
 	}
 }
 
-Class MG42Casing : PB_CasingBase
-{
-	Default
-	{
-		PB_CasingBase.CasingSprite 'CS42';
-		PB_CasingBase.SmokePosition 3.8, 0.0;
-	}
-}
+// Class MG42Casing : PB_CasingBase
+// {
+// 	Default
+// 	{
+// 		PB_CasingBase.CasingSprite 'CS42';
+// 		PB_CasingBase.SmokePosition 3.8, 0.0;
+// 	}
+// }
 
 Class LMGCasingStandard : PB_CasingBase
 {
