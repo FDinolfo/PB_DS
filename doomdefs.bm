@@ -10,10 +10,8 @@
 #include "BMAP/Weapons/Slot 2/Deagle.txt"
 #include BMAP/Revolver.txt
 #include "BMAP/Weapons/Slot 2/SMG.txt"
-#INCLUDE "BMAP/Weapons/Slot 2/MP40.txt"
 //Slot 3
 #include BMAP/AutoShotgun.txt
-#include "BMAP/Weapons/Slot 3/QuadShotgun.txt"
 #include BMAP/Shotgun.txt
 //Slot 4
 //#include BMAP/Carbine.txt
@@ -22,7 +20,6 @@
 //Slot 5
 #include BMAP/Nailgun.txt
 #include BMAP/Minigun.txt
-#INCLUDE "BMAP/Weapons/Slot 4/MG42.TXT"
 //Slot 6
 #include "BMAP/Weapons/Slot 6/SuperGrenadeLauncher.txt"
 #include "BMAP/Weapons/Slot 6/RocketLauncher.txt"

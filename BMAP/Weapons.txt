@@ -17,7 +17,6 @@ brightmap sprite 9SMUA0 { map "Brightmaps/WEAPONS/Shotgun/9SMUA.png" }
 brightmap sprite SGN2A0 { map "Brightmaps/WEAPONS/SGN2A.png" }
 
 //QSG
-brightmap sprite QSGSA0 { map "brightmaps/WEAPONS/QuadShotty/QSGSA.png" }
 
 //Auto Shotgun
 brightmap sprite AUSCA0 { map "Brightmaps/WEAPONS/AUSCA.png" }

@@ -637,7 +637,6 @@ revrail1 REILGF1
 revrail2 REILGF2
 revrail3 REILGF3
 REILAIM REILAIM
-RAILIMP RAILIMP
 $random skeleton/step		{ restep1  restep2 restep3 restep4 }
 restep1		revstep1
 restep2		revstep2

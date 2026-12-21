@@ -1276,23 +1276,3 @@ ACTOR PB_MP40 : CustomInventory
 // 			Goto Ready3
 // 	}
 // }
-
-ACTOR MP40Ammo : PB_WeaponAmmo
-{
-   Inventory.Amount 0
-   Inventory.MaxAmount 32
-   Ammo.BackpackAmount 0
-   Ammo.BackpackMaxAmount 32
-   Inventory.Icon "AMP4A0"
-   +INVENTORY.IGNORESKILL
-}
-
-ACTOR LeftMP40Ammo : PB_WeaponAmmo
-{
-   Inventory.Amount 0
-   Inventory.MaxAmount 32
-   Ammo.BackpackAmount 0
-   Ammo.BackpackMaxAmount 32
-   Inventory.Icon "AMP4A0"
-   +INVENTORY.IGNORESKILL
-}

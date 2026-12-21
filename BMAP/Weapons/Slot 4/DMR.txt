@@ -59,12 +59,6 @@ brightmap sprite P2SUA0 { map "Brightmaps/WEAPONS/Slot 4/DMR/dw/P2SUA0.png" }
 brightmap sprite P2SUB0 { map "Brightmaps/WEAPONS/Slot 4/DMR/dw/P2SUB0.png" }
 
 //Switch To Dual Wield
-brightmap sprite R1F0A0 { map "Brightmaps/WEAPONS/Slot 4/DMR/DW/R1F0A0.png" }
-brightmap sprite R1F0B0 { map "Brightmaps/WEAPONS/Slot 4/DMR/DW/R1F0B0.png" }
-brightmap sprite R1F0C0 { map "Brightmaps/WEAPONS/Slot 4/DMR/DW/R1F0C0.png" }
-brightmap sprite R1F0D0 { map "Brightmaps/WEAPONS/Slot 4/DMR/DW/R1F0D0.png" }
-brightmap sprite R1F0E0 { map "Brightmaps/WEAPONS/Slot 4/DMR/DW/R1F0E0.png" }
-brightmap sprite R1F0F0 { map "Brightmaps/WEAPONS/Slot 4/DMR/DW/R1F0F0.png" }
 
 //ADS Firing
 brightmap sprite R1F1A0{map "Brightmaps/WEAPONS/Slot 4/DMR/ADS_Fire/R1F1A0.png" DISABLEFULLBRIGHT}

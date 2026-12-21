@@ -55,12 +55,6 @@ Sprite Optional "VTFLA0", 92, 44
 	Patch "ATFLA0", 0, 0
 }
 
-Sprite Optional "VMP4A0", 148, 68
-{
-	Offset 74, 68
-	Patch "AMP4A0", 0, 0
-}
-
 Sprite Optional "VHTCA0", 132, 34
 {
 	Offset 66, 34
@@ -77,12 +71,6 @@ Sprite Optional "VGN2A0", 84, 25
 {
 	Offset 42, 25
 	Patch "SGN2A0", 0, 0
-}
-
-Sprite Optional "VQSGA0", 133, 32
-{
-	Offset 66, 32
-	Patch "QSGSA0", 0, 0
 }
 
 Sprite Optional "VUSCA0", 123, 34
@@ -119,12 +107,6 @@ Sprite Optional "VLMPA0", 170, 80
 {
 	Offset 85, 80
 	Patch "LMPIA0", 0, 0
-}
-
-Sprite Optional "VBUSD0", 328, 63
-{
-	Offset 164, 63
-	Patch "HBUSD0", 0, 0
 }
 
 Sprite Optional "VNGNF0", 101, 52

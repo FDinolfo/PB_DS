@@ -253,17 +253,11 @@ weapons/smg_magfly1 DSRAICU
 weapons/smg_magfly2 DSRAICV
 
 //MP40
-weapons/MP40_up	MP40SELE
 weapons/MP40_fire	MP40FIRE
-weapons/MP40_striswhoosh	MP40THRO
 MP4DGT MP4DGT
 MP4DGG MP4DGG
 MP4DG2 MP4DG2
-weapons/MP40_chamber MP40CHMB //From Medal of Honor: Allied Assault by EA, EA LA (aka Ripple Effect Studios) and 2015,Inc.
-weapons/MP40_pickup MP40PKUP // Credits are the same as above.
 //Clip
-MP40CLI MP40CLI
-MP40CLR MP40CLR
 
 //Slot 3 - SHOTGUNS
 //AUTOSHOTGUN
@@ -341,7 +335,6 @@ weapons/ssg/inspect1 SSGINS1
 weapons/ssg/inspect2 SSGINS2
 weapons/ssg/inspect3 SSGINS3
 weapons/ssg/inspect4 SSGINS4
-CLIPINSS CLIPINSS
 CLIPINQS CLIPINQS
 weapons/ssg/close	SSGCLOSE
 weapons/ssg/in		SSGIN
@@ -353,18 +346,9 @@ $volume FireSuperShotgun  1.3
 $volume weapons/casing2 0.9
 
 //QUAD SHOTGUN
-QSGCHRG QSGCHRG
-QSGFIRE1 QSGFIRE1
-$rolloff QSGFIRE1 100 2200
-QSGIN QSGIN
-QSGCLSE QSGCLSE
-QSGOPN QSGOPN
-QSGCHRG QSGCHRG
-CLIPINSS CLIPINSS
 CLIPINQS CLIPINQS
 $limit weapons/sg 10
 
-weapons/qsg/singlein QSLOADS1
 
 // 4 Shells
 misc/shell_pickup SHELLS_S
@@ -531,20 +515,8 @@ emgun emgun
 
 //MG42
 
-$random MG42FIR { MG42FIR1 MG42FIR2 MG42FIR3 MG42FIR4 }
-MG42FIR1 MG42FIR1
-MG42FIR2 MG42FIR2
-MG42FIR3 MG42FIR3
-MG42FIR4 MG42FIR4
-MG42OP MG42OP
 MG42RE MG42RE
 MG42IN MG42IN
-MG42BUL MG42BUL
-MG42CL MG42CL
-MG42RC MG42RC
-MG42HEAT MG42HEAT //Taken from freesound.com. Credits: Marregheriti
-weapons/MG42/Select MG42SLCT
-weapons/MG42/Pickup MG42PKUP
   
 //Slot 6 - EXPLOSIVE WEAPONS
 //EXCAVATOR
