@@ -84,7 +84,7 @@ Class PB_ZombieSpawner_T2 : PB_MonsterSpawner
 		dropitem "PB_ZombieScientist",255,1;
 		dropitem "PB_ZombieScientistChainsaw",255,1;
 		dropitem "PB_ZombieMan",255,1;
-		dropitem "PB_CarbineZombieman",255,1;
+// 		dropitem "PB_CarbineZombieman",255,1;
 	}
 	
 	override void HandleSpawnExeptions(in out name toSpawn)
@@ -93,8 +93,8 @@ Class PB_ZombieSpawner_T2 : PB_MonsterSpawner
 				toSpawn = pb_zombieman_override;
 				return;
 		}
-		if(pb_NoCarbineZombie && toSpawn == "PB_CarbineZombieman")
-			toSpawn = "PB_ZombieScientistChainsaw";
+// 		if(pb_NoCarbineZombie && toSpawn == "PB_CarbineZombieman")
+// 			toSpawn = "PB_ZombieScientistChainsaw";
 			
 		if(pb_NoZombieScientist && (toSpawn == "PB_ZombieScientist" || toSpawn == "PB_ZombieScientistChainsaw"))
 			toSpawn = "PB_PistolZombieman2";
@@ -119,7 +119,7 @@ Class PB_ZombieSpawner_T3 : PB_MonsterSpawner
 		dropitem "PB_ZombieScientist",255,1;
 		dropitem "PB_ZombieScientistChainsaw",255,1;
 		dropitem "PB_ZombieMan",255,1;
-		dropitem "PB_CarbineZombieman",255,1;
+// 		dropitem "PB_CarbineZombieman",255,1;
 		dropitem "PB_ZSpecOps",255,1;
 	}
 	
@@ -131,9 +131,9 @@ Class PB_ZombieSpawner_T3 : PB_MonsterSpawner
 		}
 		
 		if(pb_NoZSpecOps && toSpawn == "PB_ZSpecOps")
-			toSpawn = "PB_CarbineZombieman";
+// 			toSpawn = "PB_CarbineZombieman";
 			
-		if(pb_NoCarbineZombie && toSpawn == "PB_CarbineZombieman")
+// 		if(pb_NoCarbineZombie && toSpawn == "PB_CarbineZombieman")
 			toSpawn = "PB_ZombieScientistChainsaw";
 			
 		if(pb_NoZombieScientist && (toSpawn == "PB_ZombieScientist" || toSpawn == "PB_ZombieScientistChainsaw"))
@@ -159,7 +159,7 @@ Class PB_ZombieSpawner_T4 : PB_MonsterSpawner
 		dropitem "PB_ZombieScientist",255,1;
 		dropitem "PB_ZombieScientistChainsaw",255,1;
 		dropitem "PB_ZombieMan",255,1;
-		dropitem "PB_CarbineZombieman",255,1;
+// 		dropitem "PB_CarbineZombieman",255,1;
 		dropitem "PB_ZSpecOps",255,1;
 		dropitem "PB_PlasmaZombie",255,1;
 	}
@@ -174,9 +174,9 @@ Class PB_ZombieSpawner_T4 : PB_MonsterSpawner
 			toSpawn = "PB_ZSpecOps";
 		
 		if(pb_NoZSpecOps && toSpawn == "PB_ZSpecOps")
-			toSpawn = "PB_CarbineZombieman";
+// 			toSpawn = "PB_CarbineZombieman";
 			
-		if(pb_NoCarbineZombie && toSpawn == "PB_CarbineZombieman")
+// 		if(pb_NoCarbineZombie && toSpawn == "PB_CarbineZombieman")
 			toSpawn = "PB_ZombieScientistChainsaw";
 			
 		if(pb_NoZombieScientist && (toSpawn == "PB_ZombieScientist" || toSpawn == "PB_ZombieScientistChainsaw"))

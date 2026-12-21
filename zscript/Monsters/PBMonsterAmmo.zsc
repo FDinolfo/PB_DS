@@ -14,13 +14,13 @@ class EnemyMinigunAmmo : Inventory
 	}
 }
 
-class EnemyCarbineAmmo : Inventory
-{
-	Default
-	{
-		Inventory.MaxAmount 40;
-	}
-}
+// class EnemyCarbineAmmo : Inventory
+// {
+// 	Default
+// 	{
+// 		Inventory.MaxAmount 40;
+// 	}
+// }
 
 class EnemyPistolAmmo : Inventory
 {

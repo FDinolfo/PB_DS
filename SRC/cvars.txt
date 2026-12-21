@@ -359,10 +359,10 @@ Script "ToggleScientistZombie" (VOID) NET
 if	(GetCvar("pb_NoZombieScientist") == 1) { SetActorState(0,"ReplaceToggle"); }
 }
 
-Script "ToggleCarbineZombie" (VOID) NET
-{
-if	(GetCvar("pb_NoCarbineZombie") == 1) { SetActorState(0,"ReplaceToggle"); }
-}
+// Script "ToggleCarbineZombie" (VOID) NET
+// {
+// if	(GetCvar("pb_NoCarbineZombie") == 1) { SetActorState(0,"ReplaceToggle"); }
+// }
 
 //Sergeant
 Script "ToggleHelmetSergeant" (VOID) NET
@@ -651,21 +651,21 @@ Script "ToggleRevolverUpgraded" (VOID) NET
 	}
 }
 
-Script "ToggleCarbineUpgraded" (VOID) NET
-{
-	if	(GetCvar("pb_UpgradeCarbine") == 1)
-	{ 
-		if (CheckInventory("CarbineSelected") == TRUE)
-		{
-			TakeInventory("PB_DMR", 99);
-		}
+// // Script "ToggleCarbineUpgraded" (VOID) NET
+// // {
+// // 	if	(GetCvar("pb_UpgradeCarbine") == 1)
+// // 	{ 
+// // 		if (CheckInventory("CarbineSelected") == TRUE)
+// // 		{
+// // 			TakeInventory("PB_DMR", 99);
+// // 		}
 		
-		else if (CheckInventory("Carbine") == TRUE)
-		{
-			SetWeapon("Carbine");
-		}
-	}
-}
+// // 		else if (CheckInventory("Carbine") == TRUE)
+// // 		{
+// // 			SetWeapon("Carbine");
+// // 		}
+// // 	}
+// // }
 
 Script "ToggleShotgunUpgraded" (VOID) NET
 {
@@ -814,17 +814,17 @@ script "CombatBackPack" (void)
 	
 }
 
-Script "ToggleRestoreDualCarbine" (VOID) NET
-{
-		if(GetCvar("pb_RestoreCarbines") == 1)
-		{
-			SetResultValue(1);
-		}
-		else if(GetCvar("pb_RestoreCarbines") == 0)
-		{
-			SetResultValue(0);
-		}
-}
+// // Script "ToggleRestoreDualCarbine" (VOID) NET
+// // {
+// // 		if(GetCvar("pb_RestoreCarbines") == 1)
+// // 		{
+// // 			SetResultValue(1);
+// // 		}
+// // 		else if(GetCvar("pb_RestoreCarbines") == 0)
+// // 		{
+// // 			SetResultValue(0);
+// // 		}
+// // }
 
 Script "ToggleShotgunSkin" (VOID) NET
 {
@@ -976,10 +976,10 @@ Script "ToggleWeaponPB_Nailgun" (VOID) NET
 if	(GetCvar("pb_NoNailgunWeapon") == 1) { SetActorState(0,"ReplaceToggle"); }
 }
 
-Script "ToggleWeaponCarbine" (VOID) NET
-{
-if	(GetCvar("pb_NoCarbineWeapon") == 1) { SetActorState(0,"ReplaceToggle"); }
-}
+// // Script "ToggleWeaponCarbine" (VOID) NET
+// // {
+// // if	(GetCvar("pb_NoCarbineWeapon") == 1) { SetActorState(0,"ReplaceToggle"); }
+// // }
 
 Script "ToggleWeaponSuperGL" (VOID) NET
 {

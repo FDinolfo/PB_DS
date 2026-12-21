@@ -37,7 +37,7 @@ server int pb_naillifetime = 5;
 user bool PB_KeepPistol = true;
 user bool PB_KeepRevolver = true;
 // user bool PB_KeepSSG = true;
-user bool PB_KeepCarbine = true;
+// user bool PB_KeepCarbine = true;
 
 user int sd_lasers_densityoffset = 1;
 
@@ -143,7 +143,7 @@ server int SpawnBalance=671;
 server int pb_NoPistolZman = 0;
 server int pb_NoHelmetZman = 0;
 server int pb_NoZombieScientist = 0;
-server int pb_NoCarbineZombie = 0;
+// server int pb_NoCarbineZombie = 0;
 
 //Sergeant
 server int pb_NoHelmetSergeant = 0;
@@ -234,7 +234,7 @@ server bool DynamicWeaponSpawn = true;
 server bool DisablePB_Revolver = false;
 server bool DisablePB_Autoshotgun = false;
 //Tier 2 weapons
-server bool DisablePB_Carbine = false;
+// server bool DisablePB_Carbine = false;
 server bool DisablePB_SuperGL = false;
 //Tier 3 weapons
 server bool DisablePB_SMG = false;

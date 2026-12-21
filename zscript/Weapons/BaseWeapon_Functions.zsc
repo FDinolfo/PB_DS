@@ -1911,7 +1911,7 @@ extend class PB_WeaponBase
 			A_SetInventory("Unloading",0);
 			A_SetInventory("DMRWasEmpty",0);
 			A_SetInventory("DMRSelected",0);
-			A_SetInventory("CarbineSelected",0);
+			A_SetInventory("LMGSelected",0);
 			A_SetInventory("FistsSelected",0);
 			A_SetInventory("SawSelected",0);
 			A_SetInventory("SledgeSelected",0);

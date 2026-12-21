@@ -212,7 +212,7 @@ DoomEdNums
 	23040 = PB_QuadSG
 	23041 = PB_Autoshotgun
 	23042 = PB_HDMR //Where's the prefix ? //SoonTM
-	23043 = PB_Carbine
+	23043 = PB_Carbine // Inert legacy map target
 	23044 = PB_LMG
 	23045 = PB_Minigun
 	23046 = PB_Nailgun
@@ -235,7 +235,7 @@ DoomEdNums
 
 	//Monsters
 	23062 = PB_Zombieman
-	23063 = PB_CarbineZombieman
+// 	23063 = PB_CarbineZombieman
 	23064 = PB_HelmetZombieman
 	23065 = PB_PistolZombieman1
 	23066 = PB_PistolZombieman2

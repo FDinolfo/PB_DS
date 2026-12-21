@@ -11,8 +11,8 @@ Actor PB_WeaponSelected : Inventory
 Actor DMRSelected : PB_WeaponSelected
 {}
 
-Actor CarbineSelected : PB_WeaponSelected
-{}
+// Actor CarbineSelected : PB_WeaponSelected
+// {}
 
 Actor LMGSelected : PB_WeaponSelected
 {}

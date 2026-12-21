@@ -31,53 +31,53 @@ class WheelInfoContainer
 	}
 }
 
-Class PB_CarbineWeaponWheel : wheelinfocontainer
-{
-	override int GetSPCount(actor requester)
-	{
-		return 3;
-	}
+// Class PB_CarbineWeaponWheel : wheelinfocontainer
+// {
+// 	override int GetSPCount(actor requester)
+// 	{
+// 		return 3;
+// 	}
 	
-	override void GetSpecials(in out array <PB_SpecialWheel_Mode> spw, actor requester)
-	{
-		if(!spw || !requester)
-			return;
+// 	override void GetSpecials(in out array <PB_SpecialWheel_Mode> spw, actor requester)
+// 	{
+// 		if(!spw || !requester)
+// 			return;
 
 		
-		vector2 iconScale = (0.65, 0.65);
+// 		vector2 iconScale = (0.65, 0.65);
 		
-		PB_SpecialWheel_Mode carbine_fullauto = new ("PB_SpecialWheel_Mode");
-		carbine_fullauto.img = "graphics/pywheel/Carbine_Auto.png";
-		carbine_fullauto.Alias = "Full-Auto Mode";
-		carbine_fullauto.tokentogive = "SelectCarbine_FullAutoFire";
-		carbine_fullauto.scalex = iconscale.x;
-		carbine_fullauto.scaley = iconscale.y;
+// 		PB_SpecialWheel_Mode carbine_fullauto = new ("PB_SpecialWheel_Mode");
+// 		carbine_fullauto.img = "graphics/pywheel/Carbine_Auto.png";
+// 		carbine_fullauto.Alias = "Full-Auto Mode";
+// 		carbine_fullauto.tokentogive = "SelectCarbine_FullAutoFire";
+// 		carbine_fullauto.scalex = iconscale.x;
+// 		carbine_fullauto.scaley = iconscale.y;
 		
 		
 		
-		PB_SpecialWheel_Mode carbine_burst = new ("PB_SpecialWheel_Mode");
-		carbine_burst.img = "graphics/pywheel/Carbine_Semi.png";
-		carbine_burst.Alias = "Semi-Auto Mode";
-		carbine_burst.tokentogive = "SelectCarbine_SemiFire";
-		carbine_burst.scalex = iconscale.x;
-		carbine_burst.scaley = iconscale.y;
+// 		PB_SpecialWheel_Mode carbine_burst = new ("PB_SpecialWheel_Mode");
+// 		carbine_burst.img = "graphics/pywheel/Carbine_Semi.png";
+// 		carbine_burst.Alias = "Semi-Auto Mode";
+// 		carbine_burst.tokentogive = "SelectCarbine_SemiFire";
+// 		carbine_burst.scalex = iconscale.x;
+// 		carbine_burst.scaley = iconscale.y;
 			
 		
-		PB_SpecialWheel_Mode carbine_semi = new ("PB_SpecialWheel_Mode");
-		carbine_semi.img = "graphics/pywheel/Carbine_Burst.png";
-		carbine_semi.Alias = "Burst Mode";
-		carbine_semi.tokentogive = "SelectCarbine_BurstFire";
-		carbine_semi.scalex = iconscale.x;
-		carbine_semi.scaley = iconscale.y;
+// 		PB_SpecialWheel_Mode carbine_semi = new ("PB_SpecialWheel_Mode");
+// 		carbine_semi.img = "graphics/pywheel/Carbine_Burst.png";
+// 		carbine_semi.Alias = "Burst Mode";
+// 		carbine_semi.tokentogive = "SelectCarbine_BurstFire";
+// 		carbine_semi.scalex = iconscale.x;
+// 		carbine_semi.scaley = iconscale.y;
 		
 		
-		spw.Push(carbine_fullauto);
-		spw.Push(carbine_burst);
-		spw.Push(carbine_semi);
+// 		spw.Push(carbine_fullauto);
+// 		spw.Push(carbine_burst);
+// 		spw.Push(carbine_semi);
 
 		
-	}
-}
+// 	}
+// }
 
 class PB_pistolWheel : wheelinfocontainer
 {
