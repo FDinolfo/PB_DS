@@ -2478,8 +2478,7 @@ class PlayerPawnBase : PlayerPawn
 		 if(CountInv("PlayerHasShotgunPermanent")==1){A_GiveInventory("PB_Shotgun",1);}
 		 if(CountInv("PlayerHasRevolverPermanent")==1){A_GiveInventory("PB_Revolver",1);}
 	 	 if(CountInv("PlayerHasRevolverPermanent")>1){A_GiveInventory("PB_Revolver",2);}
-		 if(CountInv("PlayerHasASGPermanent")==1){A_GiveInventory("PB_Autoshotgun",1);}
-	 	 if(CountInv("PlayerHasASGPermanent")>1){A_GiveInventory("PB_Autoshotgun",2);}
+		 if(CountInv("PlayerHasASGPermanent") > 0 && !FindInventory("PB_Autoshotgun")){A_GiveInventory("PB_Autoshotgun",1);}
 		 if(CountInv("PlayerHasSGMagPermanent")==1){A_GiveInventory("PB_SGMagazine",1);}
 		 if(CountInv("PlayerHasDeaglePermanent")==1){A_GiveInventory("PB_Deagle",1);}
 		 if(CountInv("PlayerHasDeaglePermanent")>1){A_GiveInventory("PB_Deagle",2);}
@@ -2489,8 +2488,7 @@ class PlayerPawnBase : PlayerPawn
 		 if(CountInv("PlayerHasASGDrumPermanent")==1){A_GiveInventory("PB_AutoshotgunUpgrade",1);}
 		  
 		 if(CountInv("PlayerHasMGPermanent")==1){A_GiveInventory("PB_Minigun",1);}
-		 if(CountInv("PlayerHasCarbinePermanent")==1){A_GiveInventory("PB_Carbine",1);}
-		 if(CountInv("PlayerHasCarbinePermanent")>1){A_GiveInventory("PB_Carbine",2);}
+		 if(CountInv("PlayerHasCarbinePermanent") > 0 && !FindInventory("PB_Carbine")){A_GiveInventory("PB_Carbine",1);}
 		 if(CountInv("PlayerHasNailGunPermanent")==1){A_GiveInventory("PB_Nailgun",1);}
 		 if(CountInv("PlayerHasHDMRPermanent")==1){A_GiveInventory("PB_HDMRUpgrade",1);}
 		 if(CountInv("PlayerHasSMGPermanent")==1){A_GiveInventory("PB_SMG",1);}

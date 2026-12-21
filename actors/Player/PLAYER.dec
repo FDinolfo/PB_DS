@@ -550,7 +550,6 @@ ACTOR Doomer : PlayerPawnBase //Replaces DoomPlayer
 	Player.StartItem "PB_LowCalMag", 60
 	Player.StartItem "ShotgunAmmo", 9
 	Player.StartItem "AutoShotgunAmmo", 12
-	Player.StartItem "LeftASGAmmo",12
 	Player.StartItem "RevolverAmmo", 6
 	Player.StartItem "LeftRevolverAmmo", 6
 	Player.StartItem "SSGAmmoCounter", 2
@@ -566,7 +565,6 @@ ACTOR Doomer : PlayerPawnBase //Replaces DoomPlayer
 	Player.StartItem "SMGAmmo", 51
 	Player.StartItem "LeftSMGAmmo", 51
 	Player.StartItem "XRifleAmmo", 41
-	Player.StartItem "LeftXRifleAmmo", 41
 	Player.StartItem "LMGAmmo", 75
 	Player.StartItem "M2PlasmaAmmo", 50
 	Player.StartItem "LeftM2PlasmaAmmo", 50

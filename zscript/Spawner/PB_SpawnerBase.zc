@@ -16,7 +16,7 @@ Class PlayerHasFLMTUPermanent : Inventory {default{inventory.maxamount 1;+invent
 // Shotgun Spawner
 Class PlayerHasShotgunPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasRevolverPermanent : Inventory {default{inventory.maxamount 2;+inventory.UNDROPPABLE;}}
-Class PlayerHasASGPermanent : Inventory {default{inventory.maxamount 2;+inventory.UNDROPPABLE;}}
+Class PlayerHasASGPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasSGMagPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasDeaglePermanent : Inventory {default{inventory.maxamount 2;+inventory.UNDROPPABLE;}}
 // SSG Spawner
@@ -25,7 +25,7 @@ Class PlayerHasQuadSGPermanent : Inventory {default{inventory.maxamount 1;+inven
 Class PlayerHasASGDrumPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 //Chaingun Spawner
 Class PlayerHasMGPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
-Class PlayerHasCarbinePermanent : Inventory {default{inventory.maxamount 2;+inventory.UNDROPPABLE;}}
+Class PlayerHasCarbinePermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasNailGunPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasHDMRPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasSMGPermanent : Inventory {default{inventory.maxamount 2;+inventory.UNDROPPABLE;}}

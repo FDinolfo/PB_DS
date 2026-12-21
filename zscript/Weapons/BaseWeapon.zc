@@ -124,8 +124,9 @@ class PB_WeaponBase : DoomWeapon
 						owner.FindInventory(AmmoType2).amount -= 1;
 						owner.FindInventory(AmmoType1).amount += self.ReserveToMagAmmoFactor;
 					}
-					while(owner.FindInventory(AmmoTypeLeft).amount > 0){
-						owner.FindInventory(AmmoTypeLeft).amount -= 1;
+					let leftMag = AmmoTypeLeft ? owner.FindInventory(AmmoTypeLeft) : null;
+					while(leftMag && leftMag.amount > 0){
+						leftMag.amount -= 1;
 						owner.FindInventory(AmmoType1).amount += self.ReserveToMagAmmoFactor;
 					}
 					if(!PBWeaponItem.bNO_AUTO_SWITCH){owner.A_SelectWeapon(PBWeaponItem.GetClass());}
@@ -867,5 +868,17 @@ Class PB_WeaponAmmo : Ammo{
 		class<Object> type = GetClass();
 		while(type.GetParentClass()!= "PB_WeaponAmmo"&&type.GetParentClass()!=null) type = type.GetParentClass();
 		return(class<Ammo>)(type);
+	}
+}
+
+// These weapons use the normal weapon ammo grant even when only part fits.
+class PB_SingleWeapon : PB_Weapon abstract
+{
+	override bool TryPickup(in out Actor toucher)
+	{
+		if (toucher && toucher.FindInventory(GetClass()) &&
+			toucher.CountInv(AmmoType1) >= toucher.GetAmmoCapacity(AmmoType1))
+			return false;
+		return Super.TryPickup(toucher);
 	}
 }

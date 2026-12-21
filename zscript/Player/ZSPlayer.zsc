@@ -80,7 +80,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "PB_LowCalMag",60;
 		Player.StartItem "ShotgunAmmo",9;
 		Player.StartItem "AutoShotgunAmmo",12;
-		Player.StartItem "LeftASGAmmo",12;
 		Player.StartItem "RevolverAmmo",6;
 		Player.StartItem "LeftRevolverAmmo",6;
 		Player.StartItem "SSGAmmoCounter",2;
@@ -93,7 +92,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "SMGAmmo",51;
 		Player.StartItem "LeftSMGAmmo",51;
 		Player.StartItem "XRifleAmmo",41;
-		Player.StartItem "LeftXRifleAmmo",41;
 		Player.StartItem "LMGAmmo",75;
 		Player.StartItem "GrenadeRounds",7;
 		//Player.StartItem "PulseCannonAmmo",60;

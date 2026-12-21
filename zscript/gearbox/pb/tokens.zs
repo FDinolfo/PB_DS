@@ -35,15 +35,14 @@ Class PB_CarbineWeaponWheel : wheelinfocontainer
 {
 	override int GetSPCount(actor requester)
 	{
-		return 4;
+		return 3;
 	}
 	
 	override void GetSpecials(in out array <PB_SpecialWheel_Mode> spw, actor requester)
 	{
 		if(!spw || !requester)
 			return;
-			
-		bool dualling = requester.FindInventory("DualWieldingCarbines");
+
 		
 		vector2 iconScale = (0.65, 0.65);
 		
@@ -75,31 +74,7 @@ Class PB_CarbineWeaponWheel : wheelinfocontainer
 		spw.Push(carbine_fullauto);
 		spw.Push(carbine_burst);
 		spw.Push(carbine_semi);
-		
-		
-		if(!dualling)
-		{
-			PB_SpecialWheel_Mode carbine_dualwield = new ("PB_SpecialWheel_Mode");
-			carbine_dualwield.img = "graphics/pywheel/Carbine_Dual.png";
-			carbine_dualwield.Alias = "Akimbo Carbines";
-			carbine_dualwield.tokentogive = "SelectCarbine_DualWield";
-			carbine_dualwield.scalex = iconscale.x;
-			carbine_dualwield.scaley = iconscale.y;
-			
-			spw.Push(carbine_dualwield);
-			
-		}
-		else
-		{
-			PB_SpecialWheel_Mode carbine_dualwield = new ("PB_SpecialWheel_Mode");
-			carbine_dualwield.img = "sprites/weapons/Slot 4/Carbine/CB00Z0.png";
-			carbine_dualwield.Alias = "Single Carbine";
-			carbine_dualwield.tokentogive = "SelectCarbine_DualWield";
-			carbine_dualwield.scalex = iconscale.x;
-			carbine_dualwield.scaley = iconscale.y;
-			
-			spw.Push(carbine_dualwield);
-		}
+
 		
 	}
 }
