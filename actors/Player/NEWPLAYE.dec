@@ -241,11 +241,6 @@ ACTOR RevenantTransformation : Inventory
 Inventory.MaxAmount 1
 }
 
-ACTOR RevenantCurse : Inventory
-{
-Inventory.MaxAmount 1
-}
-
 ACTOR Arachnotron2FatalityA : Inventory
 {
 Inventory.MaxAmount 1
@@ -413,11 +408,3 @@ Inventory.maxamount 1
 }
 		
 Actor DoNotJump : Inventory {Inventory.MaxAmount 2}
-
-
-// This class and all the code can be removed once we implement the first person execution system
-// RIP old PB, you are no longer the cringe-tastic submod you once were :)
-/*
-ACTOR PB_Doomer: Doomer
-{}
-*/

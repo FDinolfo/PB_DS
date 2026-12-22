@@ -1496,10 +1496,6 @@ pointlight SpecialLightz
 	dontlightself 1
 }
 
-//object Doomer
-//{
- //   frame MARN { light SpecialLightz }
-//}
 
 
 
