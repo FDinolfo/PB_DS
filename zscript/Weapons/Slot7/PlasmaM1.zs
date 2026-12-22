@@ -22,7 +22,7 @@ Class PB_M1Plasma : PB_WeaponBase
 		+WEAPON.NOAUTOAIM
 	}
 	
-	const SeekCost = 3;
+	const SeekCost = 2;
 
 	override bool TryPickup(in out Actor toucher)
 	{
@@ -38,7 +38,7 @@ Class PB_M1Plasma : PB_WeaponBase
 		// Carried barrels are placed and thrown through the fire states, which must stay reachable without cells.
 		if (Owner && (Owner.CountInv("GrabbedBarrel") || Owner.CountInv("GrabbedFlameBarrel") || Owner.CountInv("GrabbedIceBarrel")))
 			return true;
-		// Both modes use Ammo1. Don't switch away with one or two cells left.
+		// Both modes use Ammo1. Don't switch away with one cell left.
 		if (fireMode == Weapon.AltFire)
 			return Ammo1 && Ammo1.Amount >= SeekCost;
 		return Super.CheckAmmo(fireMode, autoSwitch, requireAmmo, ammoCount);
@@ -643,6 +643,12 @@ Class Plasma_Ball : PB_ProjectileAlt Replaces PlasmaBall
 // Keep guidance separate from the inherited missile hit and tracer bookkeeping.
 class M1_SeekingPlasmaBall : Plasma_Ball
 {
+	default
+	{
+		Damage 12;
+		PB_Projectile.BaseDamage 7.5;
+	}
+
 	const SeekRange = 1536;
 	const HalfCone = 15.0;
 	const TurnPerTic = 1.5;

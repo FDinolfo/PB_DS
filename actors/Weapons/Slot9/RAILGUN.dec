@@ -97,7 +97,6 @@ ACTOR PB_Railgun : PB_Weapon
 			TNT1 A 0 A_JumpIfInventory ("GrabbedIceBarrel", 1, "PlaceIceBarrel")
 			TNT1 A 0 {
 				A_Setinventory("RailgunInfrared", 0);
-				A_Setinventory("InfraredActivated", 0);
 //				A_Setinventory("RailgunUnloaded",0);
 				A_Setinventory("Unloading",0);
 				A_StopSound(3);
