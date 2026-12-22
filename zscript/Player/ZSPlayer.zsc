@@ -67,7 +67,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.WeaponSlot 9,"PB_Railgun";
 		Player.WeaponSlot 0,"PB_BFG9000";
 
-		// Player.StartItem "PB_PDAWeaponContainer",1;
 		Player.StartItem "PB_HDMR";
 		Player.StartItem "PB_Pistol";
 		Player.StartItem "PB_Fists";

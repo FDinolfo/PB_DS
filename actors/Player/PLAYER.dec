@@ -537,7 +537,6 @@ ACTOR Doomer : PlayerPawnBase //Replaces DoomPlayer
 	Player.WeaponSlot 9, PB_Railgun, PB_BFG9000
 	Player.WeaponSlot 0, Hell_Rifle, PB_Unmaker
 	
-	Player.StartItem "PB_PDAWeaponContainer",1
 	Player.StartItem "PB_HDMR"
 	Player.StartItem "PB_Pistol"
 	Player.StartItem "PB_Fists"

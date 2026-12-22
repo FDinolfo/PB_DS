@@ -14,11 +14,3 @@ matsys/textures.json:
 
   Add arrays containing texture names, named after the material type they belong
   to.
-
-pda/meta.json:
-
- Meta reference file for PB PDA definitions
-  - This file is where you will point the JSON parser to your PDA entries.
- 
-  It is organized into arrays of actor types that organized into tiers which
-  store the path with files for the actual entry data.
