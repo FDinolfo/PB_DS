@@ -232,6 +232,9 @@ ACTOR DropedPB_Revolver
 ACTOR DropedM2Plasma : PB_PlasSpawnerT1 { SpawnID 9610 }
 ACTOR PB_M2Upgrade : PB_PlasSpawnerT1 { SpawnID 9370 }
 
+// The Cryo Rifle is gone. Its old name, editor number 23055 and ACS spawn ID give an M1.
+ACTOR PB_CryoRifle : PB_PlasSpawnerT1 { SpawnID 9700 }
+
 ACTOR DropedPlasma
 {
 	SpawnID 9600

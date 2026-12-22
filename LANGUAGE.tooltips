@@ -23,7 +23,6 @@ TIP_PB_WEAPON_RECOIL_EXTRA_WEAPONS = "Adds recoil to the Rocket Launcher, Railgu
 TIP_PB_UPGRADEREVOLVER = "No longer use the Pistol once you collect a revolver.";
 TIP_PB_UPGRADESHOTGUN = "No longer use the Pump Shotgun once you collect a Autoshotgun.";
 TIP_PB_NOCOOLDOWN = "Disables the M1 Plasma Rifle cooldown after firing. This only applies to the primary fire.";
-TIP_PB_FASTCRYOWARMUP = "Default - Normal Speed.\nFaster - Faster warmup, good for fast gameplay.\nClassic - Instant firing like the old versions.\nThis will not affect the Spear mode.";
 TIP_PB_QSGQUADLOAD = "Allows Quad-Shotgun to reload all four shells at once. Only happens if the option to keep the SSG is off, or if keeping weapons is disabled.";
 TIP_PB_PERFORMANCE_FIRE = "Use less effects for Flamethrower fire.";
 TIP_PB_GUNSMOKETYPE = "Decide which muzzle smoke particle effect to use.";

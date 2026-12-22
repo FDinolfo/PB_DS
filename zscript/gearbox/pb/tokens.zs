@@ -388,58 +388,6 @@ Class PB_RifleWheel : wheelinfocontainer
 // 	}
 // }
 
-Class PB_CryoRifleWheel : wheelinfocontainer
-{
-	override int GetSPCount(actor requester)
-	{
-		return 4;
-	}
-	
-	override void GetSpecials(in out array <PB_SpecialWheel_Mode> spw, actor requester)
-	{
-		if(!spw || !requester)
-			return;
-			
-		vector2 iconScale = (0.8, 0.8);
-			
-		PB_SpecialWheel_Mode cryorifle_missile = new ("PB_SpecialWheel_Mode");
-		cryorifle_missile.img = "graphics/pywheel/CryoRifle_Missile.png";
-		cryorifle_missile.Alias = "Ice Missile Mode";
-		cryorifle_missile.tokentogive = "FireModeCryoRifleMissile_WW";
-		cryorifle_missile.scalex = iconscale.x;
-		cryorifle_missile.scaley = iconscale.y;
-		
-		spw.Push(cryorifle_missile);
-
-		PB_SpecialWheel_Mode cryorifle_beam = new ("PB_SpecialWheel_Mode");
-		cryorifle_beam.img = "graphics/pywheel/cryorifle_beam.png";
-		cryorifle_beam.Alias = "Ice Beam Mode";
-		cryorifle_beam.tokentogive = "FireModeCryoRifleBeam_WW";
-		cryorifle_beam.scalex = iconscale.x;
-		cryorifle_beam.scaley = iconscale.y;
-		
-		spw.Push(cryorifle_beam);
-
-		PB_SpecialWheel_Mode cryorifle_spear = new ("PB_SpecialWheel_Mode");
-		cryorifle_spear.img = "graphics/pywheel/CryoRifle_Spear.png";
-		cryorifle_spear.Alias = "Secondary Ice Spear Mode";
-		cryorifle_spear.tokentogive = "FireModeCryoRifleSpear_WW";
-		cryorifle_spear.scalex = iconscale.x;
-		cryorifle_spear.scaley = iconscale.y;
-		
-		spw.Push(cryorifle_spear);
-
-		PB_SpecialWheel_Mode cryorifle_flak = new ("PB_SpecialWheel_Mode");
-		cryorifle_flak.img = "graphics/pywheel/CryoRifle_Flak.png";
-		cryorifle_flak.Alias = "Secondary Ice Flak Mode";
-		cryorifle_flak.tokentogive = "FireModeCryoRifleFlak_WW";
-		cryorifle_flak.scalex = iconscale.x;
-		cryorifle_flak.scaley = iconscale.y;
-		
-		spw.Push(cryorifle_flak);
-	}
-}
-
 Class PB_MinigunWheel : wheelinfocontainer
 {
 	override int GetSPCount(actor requester)

@@ -151,12 +151,6 @@ Sprite Optional "VRCGA0", 149, 54
 	Patch "SRCGA0", 0, 0
 }
 
-Sprite Optional "VFRPA0", 112, 36
-{
-	Offset 56, 36
-	Patch "FRPKA0", 0, 0
-}
-
 Sprite Optional "VBGPA0", 51, 22
 {
 	Offset 25, 22

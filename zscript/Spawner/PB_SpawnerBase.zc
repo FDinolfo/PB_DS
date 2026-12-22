@@ -35,7 +35,6 @@ Class PlayerHasSGLPermanent : Inventory {default{inventory.maxamount 1;+inventor
 //Plasma Spawner
 Class PlayerHasM1PlasmaPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasRGPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
-Class PlayerHasCryoPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 //BFG Spawner
 Class PlayerHasBFGPermanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}
 Class PlayerHasMG42Permanent : Inventory {default{inventory.maxamount 1;+inventory.UNDROPPABLE;}}

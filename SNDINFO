@@ -144,7 +144,6 @@ Weapons/CellEject CLEJECT
 Weapons/PistolDraw PSTDRAW
 Weapons/PistolHolster PSTHOLS
 Weapons/DeadMansClick DMANC
-weapons/cryobowflyby    FRZSTRM
 DSBOWREL DSBOWREL
 
 //Rocket Launcher

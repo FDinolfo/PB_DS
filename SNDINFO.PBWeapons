@@ -818,16 +818,7 @@ rail2 railgf2
 rail3 railgf3
 
 //CRYO RIFLE
-weapons/CryoRifle/respect1 FRZRRS1
 weapons/CryoRifle/respect2 FRZRRS2
-weapons/CryoRifle/respect3 FRZRRS3
-weapons/CryoRifle/idle FRZRHUM
-weapons/CryoRifle/up FRZRUP
-weapons/CryoRifle/reload1 FRZRRL1
-weapons/CryoRifle/reload2 FRZRRL2
-weapons/CryoRifle/reload3 FRZRRL3
-weapons/CryoRifle/powerdown 		"sounds/Combat/Weapons/CryoRifle/FZR_POWERDN.ogg"
-weapons/CryoRifle/powerup		"sounds/Combat/Weapons/CryoRifle/FZR_POWERUP.ogg"
 
 $random weapons/CryoRifle/missile { weapons/CryoRifle/missile1  weapons/CryoRifle/missile2  weapons/CryoRifle/missile3 }
 weapons/CryoRifle/missile1		"sounds/Combat/Weapons/CryoRifle/FZR_MISSILE1.ogg"
@@ -840,17 +831,9 @@ weapons/CryoRifle/missiledeath2		"sounds/Combat/Weapons/CryoRifle/FZR_MISSILEDEA
 weapons/CryoRifle/missiledeath3		"sounds/Combat/Weapons/CryoRifle/FZR_MISSILEDEATH3.ogg"
 weapons/CryoRifle/missiledeath4		"sounds/Combat/Weapons/CryoRifle/FZR_MISSILEDEATH4.ogg"
 
-$random weapons/CryoRifle/spearfire { weapons/CryoRifle/spearfire1  weapons/CryoRifle/spearfire2 }
-weapons/CryoRifle/spearfire1		"sounds/Combat/Weapons/CryoRifle/FZR_SPEARFIRE1.ogg"
-weapons/CryoRifle/spearfire2		"sounds/Combat/Weapons/CryoRifle/FZR_SPEARFIRE2.ogg"
-
 $random weapons/CryoRifle/speardeath { weapons/CryoRifle/speardeath1  weapons/CryoRifle/speardeath2 }
 weapons/CryoRifle/speardeath1		"sounds/Combat/Weapons/CryoRifle/FZR_SPEARDEATH1.ogg"
 weapons/CryoRifle/speardeath2		"sounds/Combat/Weapons/CryoRifle/FZR_SPEARDEATH2.ogg"
-
-$random weapons/CryoRifle/flak { weapons/CryoRifle/flak1  weapons/CryoRifle/flak2 }
-weapons/CryoRifle/flak1		"sounds/Combat/Weapons/CryoRifle/FZR_FLAK1.ogg"
-weapons/CryoRifle/flak2		"sounds/Combat/Weapons/CryoRifle/FZR_FLAK2.ogg"
 
 $random weapons/CryoRifle/freezeobject { weapons/CryoRifle/freezeobject1  weapons/CryoRifle/freezeobject2 }
 weapons/CryoRifle/freezeobject1		"sounds/Combat/Weapons/CryoRifle/FZR_FREEZEOBJECT1.ogg"

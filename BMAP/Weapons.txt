@@ -38,9 +38,6 @@ brightmap sprite RKTLZ0 { map "Brightmaps/WEAPONS/RKTLZ.png" }
 //M1 Plasma Rifle
 brightmap sprite PLASA0 { map "Brightmaps/WEAPONS/PLASA.png" }
 
-//Freezer
-brightmap sprite FRPKA0 { map "Brightmaps/WEAPONS/FRPKA.png" }
-
 //Railgun
 brightmap sprite SRCGA0 { map "Brightmaps/WEAPONS/SRCGA.png" }
 

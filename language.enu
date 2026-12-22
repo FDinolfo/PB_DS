@@ -380,12 +380,6 @@ PB_RLGUID = "Firemode: \ckLaser Guided";
 PB_RLLOCK = "Firemode: \cyLock-on";
 PB_RLNORM = "Firemode: \cdStandard";
 
-//Cryo Rifle
-PB_CRYO_MISSILE = "Firemode: \chIce Missile";
-PB_CRYO_BEAM = "Firemode: \cvIce Beam";
-PB_CRYO_SPEAR = "Secondary Firemode: \chIce Spear";
-PB_CRYO_FLAK = "Secondary Firemode: \cvIce Flak";
-
 //Flamethrower
 PB_FLAMER_FLAME = "Firemode: \ciFlame";
 PB_FLAMER_ACID = "Firemode: \cdNukage";
@@ -414,13 +408,6 @@ PB_NO_M1PLASMACOOLDOWN_DESC = "Disables the M1 Plasma Rifle cooldown after firin
 PB_NO_M1PLASMACOOLDOWN_NOTICE = "This only applies to the primary fire.";
 //PB_NO_M1PLASMACOOLDOWN_EXTRA = "This option also applies to the Pulse Cannon upgrade.";
 
-//Cryo Rifle Faster Warmup
-PB_CRYOWARMUP = "Cryo Rifle Firing warm-up speed";
-PB_CRYOWARMUP_DESC = "Default - Normal Speed.";
-PB_CRYOWARMUP_DESC2 = "Faster - Faster warmup, good for fast gameplay.";
-PB_CRYOWARMUP_DESC3 = "Classic - Instant firing like the old versions.";
-PB_CRYOWARMUP_NO = "This will not affect the Spear mode.";
-
 //Weapon Respect animations
 PB_RESPECT = "Weapon Respect animations";
 
@@ -433,15 +420,8 @@ PB_DUALOPT_SN = "Single Button";
 PB_DUALOPT_DEF = "Default";
 PB_DUALOPT_INV = "Inverted";
 
-//Cryo Rifle Warmup speed option
-PB_CRYO_DEF = "Default";
-PB_CRYO_FST = "Fast";
-PB_CRYO_CLS = "Classic (Instant)";
-
 //SSG random spawn
 PB_SSG_RNDSPWN = "SSG-class weapons randomly replace Pump Shotgun";
-
-PB_CRYO_CLS = "Classic (Instant)";
 
 // Player Obituaries
 OB_BABY = "%o was electroboomed by an Arachnotron.";

@@ -68,9 +68,6 @@ ACTOR PlasmaGunSelected: PB_WeaponSelected
 ACTOR RailGunSelected: PB_WeaponSelected
 {}
 
-ACTOR CryoRifleSelected: PB_WeaponSelected
-{}
-
 ACTOR BFGSelected: PB_WeaponSelected
 {}
 

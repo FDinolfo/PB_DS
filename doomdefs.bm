@@ -25,7 +25,6 @@
 #include BMAP/Plasma.txt
 //Slot 8
 #include BMAP/Railgun.txt
-#include BMAP/Freezer.txt
 //Slot 9
 #include BMAP/BHG.txt
 //Slot 0
