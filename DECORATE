@@ -262,8 +262,6 @@ Actor IsTacticalClass : Inventory {} //Fake item to fix the lag.
 
 
 
-#include "actors/Spawners/SpawnerScript.dec"
-
 
 actor Z_FloorCheck
 {
