@@ -103,12 +103,6 @@ Sprite Optional "VLMPA0", 170, 80
 	Patch "LMPIA0", 0, 0
 }
 
-Sprite Optional "VNGNF0", 101, 52
-{
-	Offset 50, 52
-	Patch "NLMGF0", 0, 0
-}
-
 Sprite Optional "VG0ZA0", 121, 45
 {
 	Offset 60, 45

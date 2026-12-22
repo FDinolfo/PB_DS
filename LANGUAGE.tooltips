@@ -22,7 +22,6 @@ TIP_PB_WEAPON_RECOIL_MOD_HORIZONTAL = "Adjust recoil. 1.0 is normal recoil. Set 
 TIP_PB_WEAPON_RECOIL_EXTRA_WEAPONS = "Adds recoil to the Rocket Launcher, Railgun Laser mode, BFG slot weapons and Flamethrower";
 TIP_PB_UPGRADEREVOLVER = "No longer use the Pistol once you collect a revolver.";
 TIP_PB_UPGRADESHOTGUN = "No longer use the Pump Shotgun once you collect a Autoshotgun.";
-TIP_PB_UPGRADENAILGUN = "No longer use the Minigun when you collect a Nailgun.";
 TIP_PB_NOCOOLDOWN = "Disables the M1 Plasma Rifle cooldown after firing. This only applies to the primary fire.";
 TIP_PB_FASTCRYOWARMUP = "Default - Normal Speed.\nFaster - Faster warmup, good for fast gameplay.\nClassic - Instant firing like the old versions.\nThis will not affect the Spear mode.";
 TIP_PB_QSGQUADLOAD = "Allows Quad-Shotgun to reload all four shells at once. Only happens if the option to keep the SSG is off, or if keeping weapons is disabled.";

@@ -5,7 +5,6 @@
 #include "BMAP/Weapons.txt"
 #include "BMAP/AutoShotgun.txt"
 #include "BMAP/Minigun.txt"
-#include "BMAP/Nailgun.txt"
 #include "BMAP/LMG.txt"
 #include "BMAP/Railgun.txt"
 #include "BMAP/BHG.txt"

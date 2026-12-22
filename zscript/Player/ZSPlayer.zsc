@@ -82,7 +82,6 @@ class PB_PlayerPrawn : PlayerPawnBase
 		Player.StartItem "SSGAmmoCounter",2;
 		Player.StartItem "HasNotPickedUpSSG",1;
 // 		Player.StartItem "QSSGAmmoCounter",4;
-// 		Player.StartItem "PB_NailgunAmmo",120;
 		Player.StartItem "RocketRounds",6;
 		Player.StartItem "RailgunAmmo",60;
 		Player.StartItem "IsPlayer",1;

@@ -46,13 +46,3 @@ Model PB_MinigunUpgrade
 
 	Frameindex VGUN A 0 0
 }
-
-Model PB_Nailgun
-{
-	Path "MODELS/PBVP/Weapons/Slot4"
-	Model 0 "NLMGF.MD3"
-	SKIN 0 "NLMGF.pal.PNG"
-	scale 1 1 1.2
-
-	Frameindex VNGN F 0 0
-}

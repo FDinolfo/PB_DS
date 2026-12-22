@@ -32,7 +32,6 @@ user float pb_exaggeratedrecoilmul = 0.2;
 user int pb_floorwallblooddrawdist = 800;
 server bool pb_keepweapons = false;
 server int PB_WeaponDrops = 1;
-server int pb_naillifetime = 5;
 //Weapon Keep CVars
 user bool PB_KeepPistol = true;
 user bool PB_KeepRevolver = true;
@@ -154,7 +153,6 @@ server int pb_NoPyroSergeant = 0;
 server int pb_NoRiotShieldGuy = 0;
 
 //Commando
-server int pb_NoNailgunMajor = 0;
 server int pb_NoPlasmaZombie = 0;
 server int pb_NoClassicCommando = 0;
 
@@ -236,7 +234,6 @@ server bool DisablePB_SuperGL = false;
 //Tier 3 weapons
 server bool DisablePB_SMG = false;
 // server bool DisablePB_HDMRUpgrade = false;
-server bool DisablePB_Nailgun = false;
 server bool DisablePB_SGMagazine = false;
 // server bool DisablePB_QuadSG = false;
 server bool DisablePulseCannonUpgrade = false;
@@ -260,7 +257,6 @@ server int pb_fastcryowarmup = 0;
 //user int pb_UpgradeRevolver = 0;
 //user int pb_UpgradeCarbine = 0;
 //user int pb_UpgradeShotgun = 0;
-//user int pb_UpgradeNailgun = 0;
 //user int pb_UpgradePlasma = 0;
 //user int pb_UpgradeGL = 0;
 //user int pb_UpgradeLMG = 1; // ¯\_(ツ)_/¯

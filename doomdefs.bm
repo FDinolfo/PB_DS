@@ -17,7 +17,6 @@
 #include "BMAP/Weapons/Slot 4/LMG.txt"
 #include "BMAP/Weapons/Slot 4/DMR.txt"
 //Slot 5
-#include BMAP/Nailgun.txt
 #include BMAP/Minigun.txt
 //Slot 6
 #include "BMAP/Weapons/Slot 6/SuperGrenadeLauncher.txt"

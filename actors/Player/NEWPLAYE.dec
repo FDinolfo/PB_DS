@@ -50,8 +50,6 @@ Actor HFQSZFatality3 : Inventory
 {
 inventory.maxamount 1
 }
-ACTOR NailgunMajorFatality : Inventory
-{Inventory.MaxAmount 1}
 
 ACTOR CyberKnightFatality1Part2: Inventory
 {Inventory.MaxAmount 1}

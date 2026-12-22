@@ -28,7 +28,6 @@ brightmap sprite A9SCA0 { map "Brightmaps/WEAPONS/AUSCA.png" }
 brightmap sprite RIFLA0 { map "Brightmaps/WEAPONS/RIFLA.png" }
 
 //Nailgun
-brightmap sprite NLMGF0 { map "Brightmaps/WEAPONS/NLMGF.png" }
 
 //Minigun Upgrade
 brightmap sprite 8GUNA0 { map "Brightmaps/WEAPONS/Minigun/8GUNA.png" }

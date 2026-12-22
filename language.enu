@@ -368,10 +368,6 @@ PB_MINIGUN_CHAINGUN = "Firemode: \cdChaingun";
 PB_MINIGUN_GATLING = "Firemode: \ciGatling";
 PB_MINIGUN_TRIPLE = "Firemode: \cgDeath Dealer";
 
-//Nailgun
-PB_NAILGUN_NAIL = "Nail Type: \czStandard";
-PB_NAILGUN_JAVELIN = "Nail Type: \crJavelin";
-
 //Grenade Launcher
 PB_SGLIMPACT = "Grenade Type: \ckImpact";
 PB_SGLSTICKY = "Grenade Type: \caSticky Bomb";

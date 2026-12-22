@@ -549,19 +549,7 @@ $limit CHGNSHOT 0
 weapons/nailgun/up NLGNS01
 weapons/nailgun/inspect1 NLGNS02
 weapons/nailgun/inspect2 NLGNS03
-weapons/nailgun/inspect3 NLGNS04
 weapons/nailgun/inspect4 NLGNS05
-weapons/nailgun/inspect5 NLGNS06
-weapons/nailgun/inspect6 NLGNS07
-weapons/nailgun/inspect7 NLGNS08
-weapons/nailgun/inspect8 NLGNS09
-weapons/nailgun/fireloop NLGNSF1
-weapons/nailgun/firestop NLGNSF2
-weapons/nailgun/altfire NLGNSF3
-weapons/nailgun/altcharge NLGNSC1
-weapons/nailgun/loadjavelin JAVLNE1
-weapons/nailgun/javelinfire JVFIRE1
-weapons/nailgun/javelincharge JVFIRE2
 $random Weapons/NailMGFire	{ Nailfire1 Nailfire2 Nailfire3 }
 Nailfire1 Nailfr1
 Nailfire2 Nailfr2
@@ -570,8 +558,6 @@ Weapons/NailHit		NAILHIT
 Weapons/NailHitBleed	NAILHTD
 Weapons/NailFlight	NAILFLY
 $rolloff Weapons/NailFlight 500 800 
-weapons/nailgun/modeswitch NLGSTCH
-8HAINAMO 8HAINAMO
 weapons/chagan/spin CG_MOTOR
 weapons/chaingun/stop CG_WINDD
 weapons/chagan/stop CG_WINDD
