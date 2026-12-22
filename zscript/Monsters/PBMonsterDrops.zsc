@@ -218,17 +218,18 @@ Class PB_WolfSSdrop : PB_MonsterDropBase
 	}
 }
 
-Class PB_NailgunGuydrop : PB_MonsterDropBase
-{
-	default
-	{
-		PB_MonsterDropBase.weaponDrop "PB_Nailgun";
-		PB_MonsterDropBase.upgradeDrop "";
-		PB_MonsterDropBase.ammoDrop "PB_HighCalMag";
-		PB_MonsterDropBase.weaponCvar "DisablePB_Nailgun";
-		PB_MonsterDropBase.UpgradeCvar "";
-	}
-}
+Class PB_NailgunGuydrop : Actor { States { Spawn: TNT1 A 0; Stop; } }
+// Class PB_NailgunGuydrop : PB_MonsterDropBase
+// {
+// 	default
+// 	{
+// 		PB_MonsterDropBase.weaponDrop "PB_Nailgun";
+// 		PB_MonsterDropBase.upgradeDrop "";
+// 		PB_MonsterDropBase.ammoDrop "PB_HighCalMag";
+// 		PB_MonsterDropBase.weaponCvar "DisablePB_Nailgun";
+// 		PB_MonsterDropBase.UpgradeCvar "";
+// 	}
+// }
 
 class PB_QSGZombieDrop : Actor
 {

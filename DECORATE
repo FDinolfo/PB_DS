@@ -151,7 +151,7 @@ Actor IsTacticalClass : Inventory {} //Fake item to fix the lag.
 #include "actors/Monsters/T1-Imps/DarkImpST.dec"
 #include "actors/Monsters/T1-Imps/DarkImpVoid.dec"
 
-#include "actors/Monsters/T1-Grunts/PB_NailgunMajor.dec"
+// #include "actors/Monsters/T1-Grunts/PB_NailgunMajor.dec"
 #include "actors/Monsters/T1-Grunts/PlasmaZombie.dec"
 #include "actors/Monsters/T1-Grunts/HelmetCommando.dec"
 
@@ -201,7 +201,8 @@ Actor IsTacticalClass : Inventory {} //Fake item to fix the lag.
 #include "actors/Weapons/Slot2/MP40.dec"
 #include "actors/Weapons/Slot3/AUTOSHOTGUN.dec"
 #include "actors/Weapons/Slot4/Carbine.dec"
-#include "actors/Weapons/Slot5/Nailgun.dec"
+// #include "actors/Weapons/Slot5/Nailgun.dec"
+#include "actors/Weapons/Slot5/NailgunCompat.dec"
 #include "actors/Weapons/Slot4/LMG.dec"
 //#include "actors/Weapons/Slot6/SUPERGL.dec"
 #include "actors/Weapons/Slot8/CRYORIFLE.dec"

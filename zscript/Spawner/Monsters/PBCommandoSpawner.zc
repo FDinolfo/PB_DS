@@ -7,7 +7,9 @@ Class PBChainGunGuySpawner : PB_SpawnerBase //replaces ChaingunGuy
 		switch (choice)
 		{
 			case 'Disabled':
-			case 'PB_DemonTechZombie':
+			case 'PB_NailgunMajor':
+            case 'Vanilla_NailgunMajor':
+            case 'PB_DemonTechZombie':
 				return false;
 		}
 		return true;
@@ -114,17 +116,13 @@ Class PB_ChainGuySpawner_T3 : PB_MonsterSpawner
 	{
 		dropitem "PB_HelmetCommando",255,1;
 		dropitem "PB_Commando",255,1;
-		dropitem "PB_NailgunMajor",255,1;
+
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
 		if(PBChainGunGuySpawner.HasCommandoOverride()) {
 				toSpawn = pb_chaingunner_override;
 				return;
-		}
-		if(pb_NoNailgunMajor && toSpawn == "PB_NailgunMajor")
-		{
-			toSpawn = "PB_Commando";
 		}
 		if(pb_experimental && toSpawn == "PB_Commando")
 		{
@@ -143,7 +141,7 @@ Class PB_ChainGuySpawner_T4 : PB_MonsterSpawner
 	{
 		dropitem "PB_HelmetCommando",255,1;
 		dropitem "PB_Commando",255,1;
-		dropitem "PB_NailgunMajor",255,1;
+
 // 		dropitem "PB_DemonTechZombie",255,1;
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
@@ -151,10 +149,6 @@ Class PB_ChainGuySpawner_T4 : PB_MonsterSpawner
 		if(PBChainGunGuySpawner.HasCommandoOverride()) {
 				toSpawn = pb_chaingunner_override;
 				return;
-		}
-		if(pb_NoNailgunMajor && toSpawn == "PB_NailgunMajor")
-		{
-			toSpawn = "PB_HelmetCommando";
 		}
 		if(pb_experimental && toSpawn == "PB_Commando")
 		{
