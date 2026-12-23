@@ -40,10 +40,10 @@ Actor PB_CyberKnight: Hellknight //Replaces HellKnight
     BloodType "PB_GunshotBlood", "PB_SawBlood", "PB_SawBlood"
 	
 	Obituary "%o was slain by a Cyber Hell Knight."
-	+DONTHURTSPECIES
     MeleeDamage 5
-     Species "Noble"
-   +DONTHARMSPECIES
+	Species "PB_CyberKnight"
+	+DOHARMSPECIES // Allow direct hits between Cyber Knights.
+	-DONTHARMSPECIES // Allow their splash damage too.
 	
 	DropItem "PB_Haste" 6
 	DropItem "PB_DoomSphere" 5
