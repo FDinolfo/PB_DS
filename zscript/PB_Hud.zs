@@ -41,7 +41,6 @@ class PB_Hud_ZS : BaseStatusBar
 	//https://forum.zdoom.org/viewtopic.php?t=33409
 	HUDFont mLowResFont;
 
-    HUDFont mTerminalFont;
 
 	DynamicValueInterpolator mHealthInterpolator;
 	DynamicValueInterpolator mArmorInterpolator;
@@ -68,9 +67,6 @@ class PB_Hud_ZS : BaseStatusBar
 	int m32to0, m64to0;
 	double m0to1Float;
 	bool hasPutOnHelmet, hasCompletedHelmetSequence;
-	bool deathFadeDone, playerWasDead, visorOff;
-    uint8 helmetKernelPanic;
-    bool muteinterference;
 	
 	vector2 poll1, poll2, resultSway;
 
@@ -107,7 +103,6 @@ class PB_Hud_ZS : BaseStatusBar
 		mDefaultFont = HUDFont.Create("PBFONT");
 		mBoldFont = HUDFont.Create("PBBOLD");
 		mLowResFont = HUDFont.Create("LOWQFONT");
-        mTerminalFont = HUDFont.Create("codepage");
 
 		//invbar = InventoryBarState.CreateNoBox(mBoldFont);
 		
@@ -172,6 +167,7 @@ class PB_Hud_ZS : BaseStatusBar
 	override void Draw(int state, double TicFrac)
 	{
 		Super.Draw(state, TicFrac);
+        if (CPlayer.playerstate == PST_DEAD) return;
 
 		if(menuactive || consolestate == c_up) 
 			GatherCvars();
@@ -240,18 +236,6 @@ class PB_Hud_ZS : BaseStatusBar
 
         if(interference > 0 && gametic % 2) tickRandSeed = crandom(0, 2147483648);
 
-        if(CPlayer.Health <= 0) 
-        {
-            DeathSequence(true);
-            PlayerWasDead = true;
-        }
-        
-        if(CPlayer.Health >= 1 && PlayerWasDead) 
-        {
-            DeathSequence(false);
-            PlayerWasDead = false;
-        }
-
         screenFXCount = bloodDrops.Size() + bloodSplatters.Size() * 2 + glassCracks.Size();
 
         if(dirtyScreenTimer == -1)
@@ -312,7 +296,7 @@ class PB_Hud_ZS : BaseStatusBar
 
         if(interference > 0 && crandom() < 100)
         {
-            if(!muteinterference)
+            if(CPlayer.Health > 0)
                 S_StartSound("visor/interference", CHAN_AUTO, CHANF_OVERLAP, 0.5);
             interference--;
         }
@@ -433,94 +417,6 @@ class PB_Hud_ZS : BaseStatusBar
 		}
 	}
 
-    static const String KernelPanicMessages[] =
-    {
-        "-----BEGIN KERNEL LOGFILE-----",
-        "Inventory Management FAIL",
-        "Low Blood Volume",
-        "Administering Morphine",
-        "INSUFFICIENT POWER",
-        "INSUFFICIENT POWER",
-        "CRITICAL PROCESS hudman(10) DIED",
-        "RESTARTING PROCESS hudman",
-        "PROCESS hudman STARTED AT PID 100",
-        "UACnix kernel message: RAM BANK #0 FAIL - FALLBACK",
-        "UACnix kernel message: RAM BANK #1 FAIL - FALLBACK",
-        "UACnix kernel message: OVERVOLTAGE DETECTED FROM CPU POWER",
-        "UACnix kernel message: RAM_MANAGEMENT: KILLED oskrnlio(2)",
-        "helm_mon(4): unexpected response from monitor GPIO pins",
-        "Kernel panic - I/O failure: could not establish VITAL_LINK port (#338)",
-        "UACnix kernel message: ERROR IN CPU: E10025U @ 20.50GHz - Small Advanced Devices, Inc.",
-        "\cfKERNEL DIES HERE -->\c- Kernel panic - not syncing: Unable to recover from unrecoverable error recovery.",
-        "-----END KERNEL LOGFILE-----",
-        "",
-        "-----BEGIN LOME LOGFILE-----",
-        "LOME - UAC Microsystems, INC. Lights Out Management Engine v3.666",
-        "LOME - System lost power at 00:00:00, Jan 1st, 1970",
-        "LOME - Please replace CMOS battery!",
-        "LOME - Automatic restart attempt...",
-        "LOME - Automatic restart failed: could not establish uplink to MB_MAIN(MarsBase_Server1)",
-        "LOME - Initiating diagno$$##@@GaaE",
-        "\cfMNGMT ENGINE DIES HERE -->\c- [ FAIL ] WATCHDOG VIOLATION",
-        "-----END LOME LOGFILE-----",
-        "",
-        "\cgTotal system failure: please contact UAC Microsystems for support.\c-"
-    };
-	
-    int diedTic;
-	void DeathSequence(bool Death) {
-		if(death) {
-			if(HasPutOnHelmet)
-			{
-                SetMusicVolume(0);
-                if(diedTic == 0)
-                    diedTic = level.MapTime;
-
-                muteinterference = true;
-                if(m0to1Float > 0.0 && !DeathFadeDone && helmetKernelPanic >= KernelPanicMessages.Size() - 7)
-                {
-                    m0to1Float *= (crandompick(50, 100, 150) * 0.01);
-                    m0to1Float = clamp(m0to1Float, 0, 1);
-                    
-                    if(m0to1Float ~== 0.0)
-                        DeathFadeDone = true;
-                }
-
-                if(!visorOff && helmetKernelPanic >= (KernelPanicMessages.Size()) && (level.MapTime >= (diedTic + (7.5 * TICRATE))))
-                {
-                    if(level.MapTime < (diedTic + (8 * TICRATE)))
-                    {
-                        interference += 2;
-                        S_StartSound("visor/visorgarbled", CHAN_AUTO, CHANF_OVERLAP, 0.75);
-                    }
-                    else
-                    {
-                        S_StartSound("visor/dyingvisor", CHAN_AUTO, CHANF_OVERLAP);
-                        visorOff = true;
-                    }
-                }
-
-                if(helmetKernelPanic < KernelPanicMessages.Size() && (level.MapTime >= diedTic + 35))
-                {
-                    if(crandom() < 50)
-                    {
-                        helmetKernelPanic++;
-						S_StartSound("visor/interference", CHAN_AUTO, CHANF_OVERLAP, 0.25);
-                    }
-                }
-			}
-		}
-	  
-		if(!death) {
-            SetMusicVolume(1);
-            muteinterference = false;
-            helmetKernelPanic = 0;
-			m0to1Float = 1.0;
-			visorOff = DeathFadeDone = False;
-            interference = diedTic = 0;
-		}
-	}
-	
 	void CalculateSway() {
 		//Limit so it only counts when the player strafes.
 		vector3 strafedir = (cos(CPlayer.mo.angle + 90), sin(CPlayer.mo.angle + 90), 0);
@@ -1099,32 +995,6 @@ class PB_Hud_ZS : BaseStatusBar
                 }
 			}
 
-            if(diedTic > 0 && level.MapTime >= diedTic + 17)
-            {
-                if(visorOff) 
-                    return;
-
-                int onDeathTic = level.MapTime - (diedTic + 18);
-                Vector2 hudscale = GetHUDScale();
-                PBHud_DrawImageManualAlpha("GRAPHICS/HUD/FULLSCRN/UAC-BIOSLogo.png", (16, 37), DI_ITEM_LEFT_TOP | DI_SCREEN_LEFT_TOP);
-                if(onDeathTic >= 1) PBHud_DrawString(mTerminalFont, "OpenBIOS (C) 1989-2054 UAC Microsystems, INC.", (277, 81), DI_TEXT_ALIGN_LEFT | DI_SCREEN_LEFT_TOP, FONT.CR_UNTRANSLATED, fuckFading: true);
-                if(onDeathTic >= 3) PBHud_DrawString(mTerminalFont, "UAC Defense Embedded B1050E-A1 Revision 0", (277, 59), DI_TEXT_ALIGN_LEFT | DI_SCREEN_LEFT_TOP, FONT.CR_UNTRANSLATED, fuckFading: true);
-                if(onDeathTic >= 4) PBHud_DrawString(mTerminalFont, "SAD(r) Praetorian(tm) E10025U @ 20.50GHz", (277, 37), DI_TEXT_ALIGN_LEFT | DI_SCREEN_LEFT_TOP, FONT.CR_UNTRANSLATED, fuckFading: true);
-                SetClipRect(0, 130, Screen.GetWidth() / hudscale.x, Screen.GetHeight() / hudscale.y, DI_SCREEN_LEFT_TOP);
-                if(helmetKernelPanic > 0) {
-                    int spacing;
-                    for(int i = helmetKernelPanic; i > 0; i--)
-                    {
-                        PBHud_DrawString(mTerminalFont, KernelPanicMessages[i - 1], (16, -37 + spacing), DI_TEXT_ALIGN_LEFT | DI_SCREEN_LEFT_BOTTOM | DI_ITEM_LEFT_BOTTOM, FONT.CR_UNTRANSLATED, (i - 1 == KernelPanicMessages.Size() - 1) ? round(0.5*(1+sin(2 * M_PI * 1 * gameTic))) : 1.0, fuckFading: true);
-                        spacing -= 16;
-                    }
-                }
-                ClearClipRect();
-            }
-
-            if(diedTic > 0)
-                return;
-            
 			PBHUD_DrawMessages();
 
             if(magnificationIndScale > 0)

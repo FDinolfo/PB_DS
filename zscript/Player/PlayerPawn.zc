@@ -226,6 +226,7 @@ class PlayerPawnBase : PlayerPawn
 		}
 		
 		//Execute Player tic cycle
+		if (recoveryTics && player.playerstate != PST_DEAD) recoveryTics = 0;
 		Super.PlayerThink();
 
 		bool wasOnGround = player.onGround;
@@ -301,16 +302,47 @@ class PlayerPawnBase : PlayerPawn
 		return factor;
 	}
 	
+	int recoveryTics;
+	const RecoveryDuration = 15 * TICRATE;
+
 	Override void DeathThink()
 	{
 		bNOFRICTION = False;
 		Gravity = pb_setgravity;
 		
+		if (multiplayer || demoplayback)
+		{
+			Super.DeathThink();
+			return;
+		}
+
+		uint buttons = player.cmd.buttons;
+		if ((buttons & ~player.oldbuttons) & (BT_USE | BT_ATTACK))
+			recoveryTics = RecoveryDuration;
+		else if (recoveryTics < RecoveryDuration)
+			recoveryTics++;
+
+		// Keep native camera, psprites and damage decay, suppress native rebirth.
+		int respawn = player.respawn_time;
+		let source = player.attacker;
+		if (source && (!source.bIsMonster || source.health <= 0))
+			player.attacker = null;
+		player.cmd.buttons &= ~BT_USE;
+		player.respawn_time = int.max;
 		Super.DeathThink();
+		player.respawn_time = respawn;
+		player.cmd.buttons = buttons;
+		player.attacker = source;
+		Roll = 0;
 	}
 	
 	Override void CalcHeight()
 	{
+		if (player.playerstate == PST_DEAD && !multiplayer && !demoplayback)
+		{
+			Super.CalcHeight();
+			return;
+		}
 		let player = self.player;
 		UserCmd cmd = player.cmd;
 		

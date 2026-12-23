@@ -1,6 +1,9 @@
 class PB_EventHandler : EventHandler
 {
 	string NextMap;
+	string entryTitle;
+	transient bool entryPending;
+	transient ui bool entrySaved, checkQuickSlot;
 	PB_GlobalStats Stats;
 	
 	ui double dashAlpha, dashScale;
@@ -150,6 +153,45 @@ class PB_EventHandler : EventHandler
         if (!pmo)
             return;
         
+        if (checkQuickSlot && !menuactive)
+        {
+            // DoSave can make the first manual save the quicksave target.
+            // Never let a subsequent quicksave overwrite the entry snapshot.
+            let saves = SavegameManager.GetManager();
+            if (saves.quickSaveSlot)
+            {
+                // The native quickload prompt can also use a sentinel pointer.
+                for (int i = 0; i < saves.SavegameCount(); i++)
+                {
+                    let slot = saves.GetSavegame(i);
+                    if (slot == saves.quickSaveSlot && slot.SaveTitle == entryTitle)
+                    {
+                        saves.quickSaveSlot = null;
+                        break;
+                    }
+                }
+                checkQuickSlot = false;
+            }
+            else if (level.MapTime > TICRATE)
+                checkQuickSlot = false;
+        }
+        if (entryPending && !entrySaved && !menuactive && gameaction == ga_nothing
+            && gamestate == GS_LEVEL && pmo.health > 0 && level.MapTime <= TICRATE)
+        {
+            entrySaved = true;
+            checkQuickSlot = PBRecoveryMenu.SaveEntry(entryTitle);
+        }
+
+        let pawn = PlayerPawnBase(pmo);
+        if (pawn && pawn.recoveryTics && players[consoleplayer].playerstate == PST_DEAD)
+        {
+            double fade = double(pawn.recoveryTics) / PlayerPawnBase.RecoveryDuration;
+            Screen.Dim(0, fade, 0, 0, Screen.GetWidth(), Screen.GetHeight());
+            if (fade >= 1 && gameaction == ga_nothing && !menuactive && !Menu.GetCurrentMenu())
+                Menu.SetMenu('PBRecoveryMenu');
+            return;
+        }
+
         if(dashAlpha > 0 && cvar.GetCvar("pb_dasheffect", players[consoleplayer]).GetBool()) {
             Screen.DrawTexture(TexMan.CheckForTexture("Graphics/HUD/FULLSCRN/PB_DashOverlay.png"), false, 
                 Screen.GetWidth() / 2.f, Screen.GetHeight() / 2.f,
@@ -264,6 +306,9 @@ class PB_EventHandler : EventHandler
 	
 	override void WorldLoaded(WorldEvent e)
 	{
+		entryPending = !e.IsSaveGame && !multiplayer && !demoplayback && gamestate != GS_TITLELEVEL;
+		if (entryPending)
+			entryTitle = String.Format("PB Entry %s %08x-%08x", level.MapName, MSTime(), random[PBEntry](0, int.max - 1));
 		if (!Stats)
 		{
 			Stats = PB_GlobalStats.Get();

@@ -1528,3 +1528,4 @@ class PB_BloodTester : Actor
             Loop;
     }
 }
+#include "zscript/PBRecoveryMenu.zc"

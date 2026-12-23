@@ -1,0 +1,177 @@
+// All save operations stay in UI scope. The handler's entry title is serialized
+// with the level so loading a mid-level save retains its original restart point.
+class PBRecoveryMenu : GenericMenu
+{
+    static const String Labels[] = { "Load Last Save", "Restart Level", "New Game", "Exit" };
+    int latest, entry, choice, guard, pressed;
+
+    static bool SaveEntry(String title)
+    {
+        let saves = SavegameManager.GetManager();
+        saves.ReadSaveStrings();
+        bool needsCheck = !saves.quickSaveSlot;
+        // Reuse the previous level's snapshot so they don't pile up: the engine only
+        // lets scripts delete saves while a menu is open. Slot 0 means "new file" to
+        // DoSave, so the dummy node pushes the real saves up by one. Snapshots of
+        // maps that aren't loaded now are left alone.
+        saves.InsertNewSaveNode();
+        int target = 0;
+        for (int i = 1; i < saves.SavegameCount() && !target; i++)
+        {
+            let slot = saves.GetSavegame(i);
+            if (slot && !slot.bMissingWads && slot.SaveTitle.Left(9) == "PB Entry ") target = i;
+        }
+        saves.DoSave(target, title);
+        saves.RemoveNewSaveNode();
+        return needsCheck;
+    }
+
+    override void Init(Menu parent)
+    {
+        Super.Init(parent);
+        pressed = -1;
+        latest = entry = -1;
+        let handler = PB_EventHandler(EventHandler.Find("PB_EventHandler"));
+        let saves = SavegameManager.GetManager();
+        saves.ReadSaveStrings();
+        String newest = "";
+        let order = CVar.GetCVar("save_sort_order");
+        bool chronological = order && order.GetInt() == 1;
+        for (int i = 0; i < saves.SavegameCount(); i++)
+        {
+            let slot = saves.GetSavegame(i);
+            if (!slot || slot.bOldVersion || slot.bMissingWads || slot.Filename == "") continue;
+            bool checkpoint = slot.SaveTitle.Left(9) == "PB Entry ";
+            if (checkpoint && (!handler || slot.SaveTitle != handler.entryTitle)) continue;
+            if (!checkpoint && chronological && latest >= 0) continue;
+
+            saves.UnloadSaveData();
+            saves.ExtractSaveData(i);
+            if (saves.SaveCommentString.Length() < 19) continue;
+            if (checkpoint)
+            {
+                entry = i;
+                continue;
+            }
+
+            // Native save comments begin with the ISO creation date and time.
+            String stamp = saves.SaveCommentString.Left(19);
+            if (latest < 0 || stamp.Compare(newest) > 0)
+            {
+                latest = i;
+                newest = stamp;
+            }
+        }
+        saves.UnloadSaveData();
+        choice = latest >= 0 ? 0 : (entry >= 0 ? 1 : 2);
+        guard = TICRATE / 2;
+    }
+
+    bool Enabled(int index)
+    {
+        return index == 0 ? latest >= 0 : index == 1 ? entry >= 0 : true;
+    }
+
+    override void Ticker()
+    {
+        if (guard > 0) guard--;
+    }
+
+    override bool OnUIEvent(UIEvent ev)
+    {
+        if (ev.Type == UIEvent.Type_KeyRepeat) return true;
+        return Super.OnUIEvent(ev);
+    }
+
+    override bool MenuEvent(int key, bool controller)
+    {
+        if (key == MKEY_Up || key == MKEY_Down)
+        {
+            do { choice = (choice + (key == MKEY_Up ? 3 : 1)) % 4; }
+            while (!Enabled(choice));
+            MenuSound("menu/cursor");
+        }
+        else if (key == MKEY_Enter)
+        {
+            if (guard > 0)
+            {
+                guard = TICRATE / 2;
+                return true;
+            }
+            MenuSound("menu/advance");
+            if (choice < 2)
+                SavegameManager.GetManager().LoadSavegame(choice == 0 ? latest : entry);
+            else if (choice == 2)
+                Menu.SetMenu('PlayerclassMenu');
+            else
+                Menu.SetMenu('QuitMenu');
+        }
+        return true;
+    }
+
+    private int, int Layout(Font face)
+    {
+        let face = Font.GetFont("PBBIG");
+        int width = 0;
+        for (int i = 0; i < 4; i++) width = max(width, face.StringWidth(Labels[i]));
+        int x = 160 - width / 2;
+        int step = face.GetHeight() + 4;
+        return x, step;
+    }
+
+    private int HitTest(int mx, int my)
+    {
+        let face = Font.GetFont("PBBIG");
+        int x, step;
+        [x, step] = Layout(face);
+        for (int i = 0; i < 4; i++)
+        {
+            if (!Enabled(i)) continue;
+            int y = 100 - 2 * step + i * step;
+            Vector2 pos, size;
+            [pos, size] = Screen.VirtualToRealCoords((x, y),
+                (face.StringWidth(Labels[i]), face.GetHeight()), (320, 200));
+            if (mx >= pos.x && mx < pos.x + size.x && my >= pos.y && my < pos.y + size.y)
+                return i;
+        }
+        return -1;
+    }
+
+    override bool MouseEvent(int type, int mx, int my)
+    {
+        int hit = HitTest(mx, my);
+        if (type == MOUSE_Release)
+        {
+            bool activate = hit >= 0 && hit == pressed && hit == choice;
+            pressed = -1;
+            if (activate) return MenuEvent(MKEY_Enter, false);
+            return true;
+        }
+
+        // A press during the opening guard must stay ignored even if held past it.
+        if (type == MOUSE_Click) pressed = guard == 0 ? hit : -1;
+        if (hit >= 0 && hit != choice)
+        {
+            choice = hit;
+            MenuSound("menu/cursor");
+        }
+        return true;
+    }
+
+    override void Drawer()
+    {
+        Screen.Dim(0, 1, 0, 0, Screen.GetWidth(), Screen.GetHeight());
+        let face = Font.GetFont("PBBIG");
+        int x, step;
+        [x, step] = Layout(face);
+        for (int i = 0; i < 4; i++)
+        {
+            int y = 100 - 2 * step + i * step;
+            Screen.DrawText(face, i == choice ? Font.CR_WHITE : Font.CR_RED, x, y, Labels[i],
+                DTA_320x200, true, DTA_Alpha, Enabled(i) ? 1.0 : 0.35);
+            if (choice == i)
+                Screen.DrawTexture(TexMan.CheckForTexture("M_SKULL1"), false, x - 30, y - 4, DTA_320x200, true);
+        }
+    }
+}
+

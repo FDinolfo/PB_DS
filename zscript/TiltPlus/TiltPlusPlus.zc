@@ -279,7 +279,10 @@ class Z_TiltMe : CustomInventory
 	{
 		if (Owner && Owner is "PlayerPawn") //&& !Owner.CheckInventory("PB_LockScreenTilt",1)) always do viewroll stuff
 		{
-			Tilt_CalcViewRoll();
+			if (!multiplayer && !demoplayback && Owner.player && Owner.player.playerstate == PST_DEAD)
+				lastRoll = 0;
+			else
+				Tilt_CalcViewRoll();
 		}
 
 		Super.Tick();
