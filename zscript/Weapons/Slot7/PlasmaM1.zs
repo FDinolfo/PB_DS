@@ -241,7 +241,6 @@ Class PB_M1Plasma : PB_WeaponBase
 				A_FireProjectile(invoker.bAltFire ? "M1_SeekingPlasmaBall" : "Plasma_Ball", 0, false);
 				PB_GunSmoke(0,0,0);
                 PB_MuzzleFlashEffects(0, 0, 0, "1265ff");
-				PB_LowAmmoSoundWarning("hdmr", "PB_Cell", cost);
 				A_TakeInventory("PB_Cell", cost);
 				A_ZoomFactor(.98);
 				A_GunFlash();
