@@ -10,8 +10,8 @@ Model PB_SSGPellet
    FrameIndex TRAC A 0 0
 }
 
-// The extra 35 damage projectile in the double shot.
-Model PB_10GAPellet_LP
+// The extra 40 damage projectile in the double shot.
+Model PB_SSGCenterPellet
 {
    Path "Models/Projectiles"
    Skin 0 "tracer1.png"

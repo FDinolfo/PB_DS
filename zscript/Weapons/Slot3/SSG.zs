@@ -1,13 +1,33 @@
-// The pump fires 9 x 15. This weapon fires 10 x 22 per barrel,
-// plus the existing 35 damage LP projectile on simultaneous discharge.
+// Apply falloff once per hit, preserving penetration losses for subsequent hits.
+mixin class PB_SSGFalloff
+{
+	override int Handle_MissileHit(Actor victim)
+	{
+		double savedDamage = trueDamage;
+		vector3 travel = Level.Vec3Diff(startPos, pos);
+		trueDamage = round(savedDamage / (1.0 + (travel dot travel) / (1024.0 * 1024.0)));
+		int result = Super.Handle_MissileHit(victim);
+		trueDamage = savedDamage;
+		return result;
+	}
+}
+
+// Single: 10 x 26. Double: 20 x 28 plus the centered 40 damage LP projectile.
 class PB_SSGPellet : PB_10GAPellet
 {
-	Default { PB_Projectile.BaseDamage 22; }
+	mixin PB_SSGFalloff;
+	Default { PB_Projectile.BaseDamage 26; }
 }
 
 class PB_SSGDoublePellet : PB_SSGPellet
 {
-	Default { -PB_Projectile.SMALLIMPACT; }
+	Default { PB_Projectile.BaseDamage 28; -PB_Projectile.SMALLIMPACT; }
+}
+
+class PB_SSGCenterPellet : PB_10GAPellet_LP
+{
+	mixin PB_SSGFalloff;
+	Default { PB_Projectile.BaseDamage 40; }
 }
 
 class PBSSGHasUnloaded : Inventory { Default { Inventory.MaxAmount 1; } }
@@ -193,11 +213,11 @@ class PB_SSG : PB_Weapon
 		TNT1 A 0 A_JumpIfInventory("SSGAmmoCounter", 2, 2);
 		TNT1 A 0 A_StartSound("weapons/empty", CHAN_WEAPON);
 		Goto AltFire2;
-		TNT1 A 0 PB_FireBullets("PB_10GAPellet_LP",1,0,0,0,0);
+		TNT1 A 0 PB_FireBullets("PB_SSGCenterPellet",1,0,0,0,0);
 		SHO9 A 1 BRIGHT {
 			PB_IncrementHeat(10);
 			PB_IncrementHeat(10, true);
-			PB_FireBullets("PB_SSGDoublePellet",20,8,0,0,6);
+			PB_FireBullets("PB_SSGDoublePellet",20,3,0,0,2);
 			A_GunFlash("DoubleFlash");
 			// Relative visual impulse only. Zero damage radius and no thrust.
 			A_QuakeEx(-3, 0, 0, 6, 0, 1, "", QF_RELATIVE | QF_WAVE | QF_SCALEDOWN, 2, 0, 0);
@@ -254,7 +274,7 @@ class PB_SSG : PB_Weapon
 			A_GunFlash();
 			PB_IncrementHeat(10);
 
-			PB_FireBullets("PB_SSGPellet",10,7,0,0,6);
+			PB_FireBullets("PB_SSGPellet",10,3,0,0,2);
 
 			PB_GunSmoke(-2,0,0); PB_MuzzleFlashEffects(-2,0,0);
 			A_StartSound("pb_ssg/single", CHAN_Weapon, CHANF_DEFAULT, 1.0);
@@ -287,7 +307,7 @@ class PB_SSG : PB_Weapon
 			A_GunFlash();
 			PB_IncrementHeat(10, true);
 
-			PB_FireBullets("PB_SSGPellet",10,7,0,0,6);
+			PB_FireBullets("PB_SSGPellet",10,3,0,0,2);
 
 			PB_GunSmoke(2,0,0); PB_MuzzleFlashEffects(2,0,0);
 			A_StartSound("pb_ssg/single", CHAN_Weapon, CHANF_DEFAULT, 1.0);
