@@ -110,3 +110,12 @@ texture HUDBESRK
 	pic DFIRN0 tics 1
 	pic DFIRO0 tics 1
 	pic DFIRP0 tics 1
+
+// Animated textures reject decals by default. Repeat the sky marker to keep it static.
+flat optional F_SKY1
+    pic F_SKY1 tics 1
+    pic F_SKY1 tics 1
+
+flat optional F_SKY
+    pic F_SKY tics 1
+    pic F_SKY tics 1
