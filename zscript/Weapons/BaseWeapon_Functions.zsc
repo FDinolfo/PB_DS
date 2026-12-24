@@ -395,17 +395,18 @@ extend class PB_WeaponBase
 		
 		if(target)
 		{
-			if(CountInv("ChainsawResourceGather") == 1 && (target is "PB_Monster" || target.bCountKill == true) && CountInv("PB_Fuel") > 0 && playerHealth < 200) {
+			if(CountInv("ChainsawResourceGather") == 1 && (target is "PB_Monster" || target.bCountKill == true) && CountInv("PB_Fuel") > 0) {
 				
 				double coefficient = 0.015;
 				if (playerHealth < 100) {coefficient = 0.03;}
 					
-				double healingFactor = coefficient*sqrt(200-playerHealth);
+				// A_Saw truncates healing to whole HP. Keep a 20-damage roll worth at least 1 HP.
+				double healingFactor = max(1.0 / 20, coefficient * sqrt(max(0.0, 200 - playerHealth)));
 				
 				if(verticalCut)
-					A_Saw("", "Machete/Yum", 2, "SSawPuff3", SF_NOPULLIN|SF_NOTURN|SF_NOUSEAMMOMISS, 80, 3, 0, healingFactor, 200);
+					A_Saw("", "Machete/Yum", 2, "SSawPuff3", SF_NOPULLIN|SF_NOTURN|SF_NOUSEAMMOMISS, 80, 3, 0, healingFactor, int.max);
 				else
-					A_Saw("", "Machete/Yum", 2, "SSawPuff2", SF_NOPULLIN|SF_NOTURN|SF_NOUSEAMMOMISS, 80, 3, 0, healingFactor, 200);
+					A_Saw("", "Machete/Yum", 2, "SSawPuff2", SF_NOPULLIN|SF_NOTURN|SF_NOUSEAMMOMISS, 80, 3, 0, healingFactor, int.max);
 			
 			}
 			else
@@ -1572,22 +1573,10 @@ extend class PB_WeaponBase
 		A_OverlayFlags(PSP_WEAPON,PSPF_PLAYERTRANSLATED, false);
 		
 		
-		//Determine how much health is returned (risk vs. reward)
-		if (plr.health < 25) {
-			A_GiveInventory("HealthBonus",20);
-		}
-		else if (plr.health < 50 && plr.health >= 25) {
-			A_GiveInventory("HealthBonus",15);
-		}
-		else if (plr.health < 100 && plr.health >= 50) {
-			A_GiveInventory("HealthBonus",10);
-		}
-		else if (plr.health < 200 && plr.health >= 100) {
-			A_GiveInventory("HealthBonus",5);
-		}
-		else {
-			A_GiveInventory("HealthBonus",1);
-		}
+		// Keep the execution reward tiers without the HealthBonus pickup cap.
+		int reward = plr.health < 25 ? 20 : plr.health < 50 ? 15 :
+		             plr.health < 100 ? 10 : plr.health < 200 ? 5 : 1;
+		GiveBody(reward, int.max);
 	}
 	
 	action state PB_Execute() {

@@ -16,9 +16,25 @@ class PB_DTech : PB_Ammo replaces demonpickup
 		+INVENTORY.ALWAYSPICKUP
 	}
 	
+	// Let the normal bonus initialize empty armor. For worn armor, add the
+	// same skill-scaled points without changing its protection or limits.
+	void GiveDemonArmor(Actor toucher)
+	{
+		let armor = BasicArmor(toucher.FindInventory("BasicArmor", true));
+		if (!armor || armor.Amount <= 0)
+		{
+			toucher.GiveInventory("PB_DemonAPBonus",1);
+			return;
+		}
+
+		let bonus = GetDefaultByType("PB_DemonAPBonus");
+		int give = bonus.bIgnoreSkill ? bonus.SaveAmount : int(bonus.SaveAmount * G_SkillPropertyFloat(SKILLP_ArmorFactor));
+		armor.Amount += clamp(give, 0, int.max - armor.Amount);
+	}
+
 	override void DoPickupSpecial(actor toucher)
 	{
-		toucher.GiveInventory("PB_DemonAPBonus",1);
+		GiveDemonArmor(toucher);
 		Super.DoPickupSpecial(toucher);
 	}
 	override string PickupMessage()
@@ -38,8 +54,8 @@ class PB_DTechLarge : PB_DTech replaces demonpickup2
 	
 	override void DoPickupSpecial(actor toucher)
 	{
-		toucher.GiveInventory("PB_DemonAPBonus",1);
-		toucher.GiveInventory("PB_DemonHPBonus",2);
+		GiveDemonArmor(toucher);
+		toucher.GiveBody(2, int.max);
 		Super.DoPickupSpecial(toucher);
 	}
 }

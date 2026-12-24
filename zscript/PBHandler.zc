@@ -380,6 +380,29 @@ class PB_EventHandler : EventHandler
         }
     }
 	
+	// One payout per death, independent of the death state and the weapon now held.
+	override void WorldThingDied(WorldEvent e)
+	{
+		let victim = e.Thing;
+		let hit = e.Inflictor;
+		if (!victim || !victim.bIsMonster || !hit)
+			return;
+
+		// The swing uses both a hitscan puff and a short-lived projectile.
+		if (!(hit is "AxePuffs" || hit is "AxeAttack" || hit is "ThrownAxe"))
+			return;
+
+		int hp = victim.GetSpawnHealth();
+		int count = hp < 400 ? 2 : hp < 750 ? 4 : hp < 1500 ? 8 : 16;
+		for (int i = 0; i < count; ++i)
+		{
+			class<Actor> bonus = random[PB_AxeBonus](0, 1) ? "PB_HealthBonusDropped" : "PB_ArmorBonusDropped";
+			let drop = victim.A_DropItem(bonus, -1, 256, true);
+			if (drop)
+				drop.Vel.XY = Actor.AngleToVector(frandom[PB_AxeSpread](0, 360), frandom[PB_AxeSpread](1.5, 3.5));
+		}
+	}
+
 	//Festive Hats handling
 	
 	Override Void WorldThingSpawned(WorldEvent e)
