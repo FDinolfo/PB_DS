@@ -1,5 +1,24 @@
 Class PBBOHSpawner : PB_SpawnerBase //replaces BaronOfHell
 {
+	// Ignore retired monster names saved in older configurations.
+	static bool HasBaronOverride()
+	{
+		name choice = pb_baronofhell_override;
+		switch (choice)
+		{
+			case 'Disabled':
+			case 'PB_Infernus':
+			case 'Vanilla_Infernus':
+			case 'BruiserDemon':
+			case 'LordofHeresy':
+			case 'FrozenInfernus':
+			case 'LilBruiser':
+			case 'DyingBruiser1':
+			case 'DyingBruiser2':
+				return false;
+		}
+		return true;
+	}
 	default
 	{
 		+LOOKALLAROUND;
@@ -25,7 +44,6 @@ Class PBBOHSpawner : PB_SpawnerBase //replaces BaronOfHell
 			TNT1 A 0 PB_SpawnerSpawn("PB_BaronSpawner_T4");//,0,0,0,0,0,0,0,SXF_TRANSFERSPECIAL | SXF_TRANSFERAMBUSHFLAG | SXF_TRANSFERPOINTERS | 288,0,tid);
 			Stop;
 		Tier3:
-		SpawnInfernus:
 			TNT1 A 0;
 			TNT1 A 0 PB_SpawnerSpawn("PB_BaronSpawner_T3");//,0,0,0,0,0,0,0,SXF_TRANSFERSPECIAL | SXF_TRANSFERAMBUSHFLAG | SXF_TRANSFERPOINTERS | 288,0,tid);
 			Stop;
@@ -53,7 +71,7 @@ Class PB_BaronSpawner_T1 : PB_MonsterSpawner
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_baronofhell_override != "Disabled") {
+		if(PBBOHSpawner.HasBaronOverride()) {
 				toSpawn = pb_baronofhell_override;
 				return;
 		}
@@ -70,7 +88,7 @@ Class PB_BaronSpawner_T2 : PB_MonsterSpawner
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_baronofhell_override != "Disabled") {
+		if(PBBOHSpawner.HasBaronOverride()) {
 				toSpawn = pb_baronofhell_override;
 				return;
 		}
@@ -83,17 +101,14 @@ Class PB_BaronSpawner_T3 : PB_MonsterSpawner
 {
 	default
 	{
-		dropitem "PB_Infernus",255,1;
+		dropitem "PB_CyberBaron",255,1;
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_baronofhell_override != "Disabled") {
+		if(PBBOHSpawner.HasBaronOverride()) {
 				toSpawn = pb_baronofhell_override;
 				return;
 		}
-		if(pb_NoInfernus && toSpawn == "PB_Infernus")
-			toSpawn = "PB_CyberBaron";
-			
 		if(pb_NoCyberBaron && toSpawn == "PB_CyberBaron")
 			toSpawn = "PB_Baron1";
 	}
@@ -107,14 +122,11 @@ Class PB_BaronSpawner_T4 : PB_MonsterSpawner
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
 	{
-		if(pb_baronofhell_override != "Disabled") {
+		if(PBBOHSpawner.HasBaronOverride()) {
 				toSpawn = pb_baronofhell_override;
 				return;
 		}
 		if(pb_NoBelphegor && toSpawn == "PB_Belphegor")
-			toSpawn = "PB_Infernus";
-			
-		if(pb_NoInfernus && toSpawn == "PB_Infernus")
 			toSpawn = "PB_CyberBaron";
 			
 		if(pb_NoCyberBaron && toSpawn == "PB_CyberBaron")

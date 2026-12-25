@@ -94,7 +94,6 @@ OptionString "PB_MonsterOverride"
 	"PB_Baron1", "Baron of Hell"
 	"PB_Belphegor", "Belphegor"
 	"PB_CyberBaron", "Cyber Baron"
-	"PB_Infernus", "Infernus"
 	
 	//Archviles
 	"PB_Archvile", "Archvile"
@@ -676,7 +675,6 @@ OptionMenu "MonsterSpawns"
 	StaticText " "
 	Option "T1 - Buff Baron", "pb_NoBuffBaron", "OffOn"
 	Option "T2 - Cyber Baron", "pb_NoCyberBaron", "OffOn"
-	Option "T3 - Infernus", "pb_NoInfernus", "OffOn"
 	Option "T4 - Belphegor", "pb_NoBelphegor", "OffOn"
 	StaticText " "
 	StaticText "---------------Mancubus Variants---------------", gold

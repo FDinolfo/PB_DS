@@ -581,7 +581,7 @@ class PB_EventHandler : EventHandler
 				e.replacee = 'SpiderMastermind'; Break;
 			
 			//barons
-			case 'PB_Infernus': case 'PB_CyberBaron':
+			case 'PB_CyberBaron':
 			case 'PB_Belphegor': case 'PB_Baron1': e.replacee = 'BaronofHell'; Break;
 			
 			//spiders

@@ -520,6 +520,7 @@ States
 	}
 }
 
+/* Retired Infernus form. Compatibility actor is in DECORATE.
 ACTOR FrozenInfernus: FrozenHellKnight
 {
 Radius 24
@@ -606,3 +607,4 @@ States
 	Stop
 	}
 }
+*/
