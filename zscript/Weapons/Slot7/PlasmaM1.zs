@@ -222,6 +222,13 @@ Class PB_M1Plasma : PB_WeaponBase
 		AltFire:
 			TNT1 A 0 PB_jumpIfHasBarrel("PlaceBarrel","PlaceFlameBarrel","PlaceIceBarrel");
 			Goto FireBolt;
+		DischargeN:
+			M1DI A 1 Bright;
+			Stop;
+		DischargeH:
+			M1DI B 1 Bright;
+			Stop;
+
 		Fire:
 			TNT1 A 0 PB_jumpIfHasBarrel("ThrowBarrel","ThrowFlameBarrel","ThrowIceBarrel");
 		FireBolt:
@@ -238,7 +245,13 @@ Class PB_M1Plasma : PB_WeaponBase
 				A_AlertMonsters();
 				A_StartSound("PLSM9", CHAN_WEAPON, CHANF_OVERLAP);
 				int cost = invoker.bAltFire ? SeekCost : 1;
-				A_FireProjectile(invoker.bAltFire ? "M1_SeekingPlasmaBall" : "Plasma_Ball", 0, false);
+				Actor missile, spawned;
+				[missile, spawned] = A_FireProjectile(invoker.bAltFire ? "M1_SeekingPlasmaBall" : "Plasma_Ball", 0, false);
+				if (missile || spawned)
+				{
+					if (invoker.bAltFire) A_Overlay(60, "DischargeH");
+					else A_Overlay(60, "DischargeN");
+				}
 				PB_GunSmoke(0,0,0);
                 PB_MuzzleFlashEffects(0, 0, 0, "1265ff");
 				A_TakeInventory("PB_Cell", cost);
