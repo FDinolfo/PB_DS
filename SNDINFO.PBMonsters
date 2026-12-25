@@ -328,14 +328,6 @@ HeavyTank/HVYEXPL4		HVYEXPL4
 $attenuation HeavyExplosion 0.5
 
 OrganThrough ORGTHRU
-//BRUISER
-superbaron/scream dssbsit
-superbaron/pain dssbpain
-superbaron/death dssbdth
-superbaron/act dssbact
-superbaron/spike BRUSPOL
-superbaron/pound BRUSBOM
-superbaron/smash BRUSMAS
 DSTELEPT DSTELEPT
 //CYBER NOBLES
 cbaron/sight	 cbarnsit

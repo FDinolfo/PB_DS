@@ -180,8 +180,6 @@ Actor IsTacticalClass : Inventory {} //Fake item to fix the lag.
 #include "actors/Monsters/T3-Floaters/SufferingElemental.dec"
 #include "actors/Monsters/T4-Nobles/CyberBaron.dec"
 // Retired Infernus. Keep editor number 23122 and SpawnID 2270 inert.
-// #include "actors/Monsters/T4-Nobles/Infernus.dec"
-// #include "actors/Monsters/T4-Nobles/DyingBruiser.dec"
 Actor PB_Infernus
 {
     SpawnID 2270
@@ -199,10 +197,6 @@ Actor FrozenInfernus : PB_Infernus {}
 Actor LilBruiser : PB_Infernus {}
 Actor DyingBruiser1 : PB_Infernus {}
 Actor DyingBruiser2 : PB_Infernus {}
-// Retain names referenced by GLDEFS.
-Actor BruiserBall : PB_Infernus {}
-Actor BruiserBallBig : PB_Infernus {}
-Actor BruiserFire : PB_Infernus {}
 #include "actors/Monsters/T4-Nobles/DyingHellKnight.dec"
 #include "actors/Monsters/T4-Nobles/DyingBaron.dec"
 

@@ -1483,11 +1483,6 @@ ACTOR InfernusHeadPiece: BaronHeadPiece
     }
 }
 
-ACTOR InfernusHeadPiece2: InfernusHeadPiece
-{
-	XScale -1.0
-}
-
 ACTOR BelphegorHeadPiece: InfernusHeadPiece
 {
 	Scale 1.0
