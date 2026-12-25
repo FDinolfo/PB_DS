@@ -10,6 +10,9 @@ Class PBShotgunGuySpawner : PB_SpawnerBase //replaces ShotgunGuy
 			case 'PB_QSGZombie':
 			case 'PB_DemonTechZombie':
 			case 'PB_SuicideBomber':
+			case 'PB_RiotShieldGuy':
+			case 'RiotShieldGuy':
+			case 'FrozenRiotShieldGuy':
 			case 'Vanilla_QuadShotgunZombie':
 			case 'LilQuadShotgunZombie':
 			case 'FrozenQuadShotgunguy':
@@ -88,7 +91,6 @@ Class PB_ShotGuySpawner_T2 : PB_MonsterSpawner
 	{
 		dropitem "PB_ShotgunGuy",255,1;
 		dropitem "PB_ShotgunGuyHelmet",255,1;
-		dropitem "PB_RiotShieldGuy",255,1;
 		dropitem "ASGGuy",255,1;
 	}
 	override void HandleSpawnExeptions(in out name toSpawn)
@@ -97,9 +99,6 @@ Class PB_ShotGuySpawner_T2 : PB_MonsterSpawner
 				toSpawn = pb_sergeant_override;
 				return;
 		}
-		if(pb_NoRiotShieldGuy && toSpawn == "PB_RiotShieldGuy")
-			toSpawn = "ASGGuy";
-			
 		if(pb_NoAutoshotgunSergeant && toSpawn == "ASGGuy")
 			toSpawn = "PB_ShotgunGuyHelmet";
 			
@@ -115,7 +114,6 @@ Class PB_ShotGuySpawner_T3 : PB_MonsterSpawner
 	{
 		dropitem "PB_ShotgunGuy",255,1;
 		dropitem "PB_ShotgunGuyHelmet",255,1;
-		dropitem "PB_RiotShieldGuy",255,1;
 		dropitem "ASGGuy",255,1;
 		dropitem "PB_PyroSergeant",255,1;
 // 		dropitem "PB_QSGZombie",255,1;
@@ -126,12 +124,7 @@ Class PB_ShotGuySpawner_T3 : PB_MonsterSpawner
 				toSpawn = pb_sergeant_override;
 				return;
 		}
-// 		if(pb_NoQuadSergeant && toSpawn == "PB_QSGZombie")
-// 			toSpawn = "PB_RiotShieldGuy";
 		
-		if(pb_NoRiotShieldGuy && toSpawn == "PB_RiotShieldGuy")
-			toSpawn = "ASGGuy";
-			
 		if(pb_NoAutoshotgunSergeant && toSpawn == "ASGGuy")
 			toSpawn = "PB_PyroSergeant";
 			
@@ -150,7 +143,6 @@ Class PB_ShotGuySpawner_T4 : PB_MonsterSpawner
 	{
 		dropitem "PB_ShotgunGuy",255,1;
 		dropitem "PB_ShotgunGuyHelmet",255,1;
-		dropitem "PB_RiotShieldGuy",255,1;
 		dropitem "ASGGuy",255,1;
 		dropitem "PB_PyroSergeant",255,1;
 // 		dropitem "PB_QSGZombie",255,1;
@@ -163,15 +155,8 @@ Class PB_ShotGuySpawner_T4 : PB_MonsterSpawner
 				return;
 		}
 		if(pb_NoRocketSergeant && toSpawn == "PB_RocketZombie")
-			toSpawn = "PB_RiotShieldGuy";
-// 			toSpawn = "PB_QSGZombie";
-		
-// 		if(pb_NoQuadSergeant && toSpawn == "PB_QSGZombie")
-// 			toSpawn = "PB_RiotShieldGuy";
-		
-		if(pb_NoRiotShieldGuy && toSpawn == "PB_RiotShieldGuy")
 			toSpawn = "ASGGuy";
-			
+
 		if(pb_NoAutoshotgunSergeant && toSpawn == "ASGGuy")
 			toSpawn = "PB_PyroSergeant";
 			

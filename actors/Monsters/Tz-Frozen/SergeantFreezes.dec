@@ -63,6 +63,9 @@ States
 	}
 }
 
+ACTOR FrozenRiotShieldGuy : PB_RiotShieldGuy {}
+
+/* Retired frozen form and thaw paths.
 ACTOR FrozenRiotShieldGuy: FrozenEnemyBase //FrozenShotgunguy
 {
 States
@@ -127,6 +130,7 @@ States
 	}
 }
 
+*/
 ACTOR FrozenZSpecOp: FrozenEnemyBase //FrozenShotgunguy
 {
 States

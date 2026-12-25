@@ -182,7 +182,17 @@ const MAXITERATIONS = 32676;
 
 #include "zscript/Monsters/Sergeants/ZombieSergeant.zc"
 #include "zscript/Monsters/Sergeants/ZombieSergeantHelmet.zc"
-#include "zscript/Monsters/Sergeants/ZombieSergeantShield.zc"
+// Keep editor number 23072 and the RiotShieldGuy alias (SpawnID 1220) inert.
+// #include "zscript/Monsters/Sergeants/ZombieSergeantShield.zc"
+class PB_RiotShieldGuy : Actor
+{
+    States
+    {
+    Spawn:
+        TNT1 A 0;
+        Stop;
+    }
+}
 
 #include "zscript/Monsters/Chaingunner/Commando.zc"
 #include "zscript/Monsters/Chaingunner/HelmetCommando.zc"
