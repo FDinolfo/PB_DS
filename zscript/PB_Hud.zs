@@ -531,7 +531,7 @@ class PB_Hud_ZS : BaseStatusBar
 		return ( flags & flag ) == flag;
 	}
 	
-	void PBHud_DrawString(HUDFont font, String string, Vector2 pos, int flags = 0, int translation = Font.CR_UNTRANSLATED, double Alpha = 1., int wrapwidth = -1, int linespacing = 4, Vector2 scale = (1, 1), double Parallax = 0.75, double Parallax2 = 0.25, bool fuckFading = false) 
+	void PBHud_DrawString(HUDFont font, String string, Vector2 pos, int flags = 0, int translation = Font.CR_UNTRANSLATED, double Alpha = 1., int wrapwidth = -1, int linespacing = 4, Vector2 scale = (1, 1), double Parallax = 0.75, double Parallax2 = 0.25) 
 	{	   
 		int fakeflags; //because my dumb ass didn't add screen alignment flags when i made this
 		
@@ -576,7 +576,7 @@ class PB_Hud_ZS : BaseStatusBar
             string = stringBuffer;
         }
 
-		DrawString(font, string, pos, flags, translation, fuckFading ? Alpha : (m0to1Float * Alpha), wrapwidth, linespacing, scale);
+		DrawString(font, string, pos, flags, translation, m0to1Float * Alpha, wrapwidth, linespacing, scale);
 	}
 
 	void PBHUD_DrawSlantedBar(String ongfx, String offgfx, double curval, double maxval, vector2 position, int border, int vertical, int flags = 0, double alpha = 1.0)
