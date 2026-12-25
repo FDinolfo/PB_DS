@@ -134,7 +134,6 @@ Actor IsTacticalClass : Inventory {} //Fake item to fix the lag.
 
 #include "actors/Monsters/T1-Grunts/SergeantVariant.dec"
 #include "actors/Monsters/T1-Grunts/RocketZombie.dec"
-#include "actors/Monsters/T1-Grunts/Kamikaze.dec"
 #include "actors/Monsters/T1-Grunts/DemonTechTroop.dec"
 #include "actors/Monsters/T1-Grunts/QuadSGGuy.dec"
 #include "actors/Monsters/T1-Grunts/ZSpecOps.dec"

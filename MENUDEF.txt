@@ -33,7 +33,6 @@ OptionString "PB_MonsterOverride"
 	"PB_RocketZombie", "Rocket Launcher Sergeant"
 // 	"PB_QSGZombie", "Quad Shotgun Sergeant"
 // 	"PB_DemonTechZombie", "Demon Tech Rifle Sergeant"
-	"PB_SuicideBomber", "Suicide Bomber Sergeant"
 	
 	//Chaingunners
 	"PB_Commando", "Minigun Commando"

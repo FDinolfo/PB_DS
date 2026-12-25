@@ -666,8 +666,6 @@ skeleton/xdeath REVXDETH
 skeleton/fistimpact "SOUNDS/MONSTERS/Revenants/Revenant/fistpnch.mp3"
 //ZOMBIES
 //BOMBER ZOMBIE
-suicide/scream dssuscrm
-suicide/sit dssusit
 //ZSPECOPS
 $Random ZSpecOps/Sight	{ ZSPCSIG1 ZSPCSIG2 ZSPCSIG3 ZSPCSIG4 ZSPCSIG5 ZSPCSIG6 ZSPCSIG7 ZSPCSIG8 ZSPCSIG9 }
 ZSPCSIG1	ZSPCSIG1
