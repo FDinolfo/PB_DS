@@ -365,11 +365,6 @@ Actor HellionFatality : Inventory
 inventory.maxamount 1
 }
 
-Actor RiotSergeantFatality1 : Inventory
-{
-inventory.maxamount 1
-}
-
 Actor PistolZombiemanFatality1 : Inventory
 {
 inventory.maxamount 1
