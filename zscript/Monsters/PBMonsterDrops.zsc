@@ -240,18 +240,6 @@ class PB_QSGZombieDrop : Actor
 // }
 
 
-Class PB_RocketZombieDrop : PB_MonsterDropBase
-{
-	default
-	{
-		PB_MonsterDropBase.weaponDrop "";
-		PB_MonsterDropBase.upgradeDrop "PB_RocketLauncher";
-		PB_MonsterDropBase.ammoDrop "PB_RocketAmmo";
-		PB_MonsterDropBase.weaponCvar "";
-		PB_MonsterDropBase.UpgradeCvar "";
-	}
-}
-
 Class PB_PyroGuyDrop : PB_MonsterDropBase
 {
 	default
