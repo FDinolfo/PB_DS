@@ -1131,47 +1131,6 @@ actor IceDust
 	}
 }
 
-Actor EnemyIceSpear {
-	Projectile
-	Radius 3
-	Height 6
-	Speed 60
-	Damage 8	
-	Damagetype "Nailgun"
-	Scale 0.75
-	+BloodSplatter
-	+Ripper
-	-NOGRAVITY
-	+MISSILE	
-	SeeSound ""
-	DeathSound "weapons/CryoRifle/speardeath"
-	Decal BulletChip
-	Gravity 0.1
-		States {
-			Spawn:
-				ISPR A 1 A_CustomMissile ("Icetracer", 0, 0, random (0, 360), 2, random (0, 360))
-				Loop
-			Crash:
-			Death:
-				TNT1 A 0 { 
-					A_ChangeFlag("NOGRAVITY",1);
-					A_SpawnItem("HitPuff");
-					A_Stop;
-					}
-				TNT1 AAAAA 0 Bright A_SpawnItemEx("CryoSmoke", 0, 0, 0, random(10, 30)*0.1, 0, random(0, 10)*0.1, random(1,360), SXF_NOCHECKPOSITION)
-				TNT1 AAAAA 0 Bright A_SpawnItemEx("CryoSmoke3", 0, 0, 0, random(10, 30)*0.04, 0, random(0, 10)*0.04, random(1,360), SXF_NOCHECKPOSITION,64)
-				TNT1 AAAAA 0 Bright A_SpawnItemEx("CryoRifleTrailSparksSmall", random(5,-5), random(5,-5), random(5,-5), random(10, 30)*0.04, 0, random(0, 10)*0.04, random(1,360), SXF_NOCHECKPOSITION,64)
-				TNT1 AAAAA 0 Bright A_SpawnItemEx("CryoSmoke2", 0, 0, 0, random(10, 30)*0.04, 0, random(0, 10)*0.04, random(1,360), SXF_NOCHECKPOSITION,64)
-				ISPR A 70 
-				ISPR AAAAA 1 A_FadeOut(0.02)
-				Stop
-			Disappear:
-				TNT1 A 0 A_SpawnItem("HitPuff")
-				Stop
-			XDeath:
-				NLPJ B 0 A_PlaySound("Weapons/NailHitBleed")
-				Stop	}}
-	
 ACTOR EnemyIceFlak1 {
 	Radius 3
 	Height 4

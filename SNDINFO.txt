@@ -749,9 +749,6 @@ weapons/CryoRifle/missiledeath2		"sounds/Combat/Weapons/CryoRifle/FZR_MISSILEDEA
 weapons/CryoRifle/missiledeath3		"sounds/Combat/Weapons/CryoRifle/FZR_MISSILEDEATH3.ogg"
 weapons/CryoRifle/missiledeath4		"sounds/Combat/Weapons/CryoRifle/FZR_MISSILEDEATH4.ogg"
 
-$random weapons/CryoRifle/speardeath { weapons/CryoRifle/speardeath1  weapons/CryoRifle/speardeath2 }
-weapons/CryoRifle/speardeath1		"sounds/Combat/Weapons/CryoRifle/FZR_SPEARDEATH1.ogg"
-weapons/CryoRifle/speardeath2		"sounds/Combat/Weapons/CryoRifle/FZR_SPEARDEATH2.ogg"
 
 $random weapons/CryoRifle/freezeobject { weapons/CryoRifle/freezeobject1  weapons/CryoRifle/freezeobject2 }
 weapons/CryoRifle/freezeobject1		"sounds/Combat/Weapons/CryoRifle/FZR_FREEZEOBJECT1.ogg"
