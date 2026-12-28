@@ -15,26 +15,6 @@ brightmap sprite H3F0C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H3F0C0.png"}
 brightmap sprite H3F0D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H3F0D0.png"}
 brightmap sprite H3F0E0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H3F0E0.png"}
 
-//Draw Dual Wield
-
-//Holster Dual Wield Sniper mode
-
-//Dual Idles
-brightmap sprite H7F2A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Idle/H7F2A0.png"}
-brightmap sprite H7F2B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Idle/H7F2B0.png"}
-
-//Dual Idles Sniper Mode
-brightmap sprite H7F3A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Idle/H7F3A0.png"}
-brightmap sprite H7F3B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Idle/H7F3B0.png"}
-
-//Switch To Dual Wield
-
-//Switch From Dual Wield
-
-//Switch To Dual Wield Sniper Mode
-
-//Switch From Dual Wield Sniper Mode
-
 //Holster
 brightmap sprite H0F4A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H0F4A0.png"}
 brightmap sprite H0F4B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H0F4B0.png"}
@@ -46,10 +26,6 @@ brightmap sprite H3F4A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H3F4A0.png"}
 brightmap sprite H3F4B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H3F4B0.png"}
 brightmap sprite H3F4C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H3F4C0.png"}
 brightmap sprite H3F4D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Draw/H3F4D0.png"}
-
-//Holster Dual Wield
-
-//Holster Dual Wield Sniper mode
 
 //Kick
 brightmap sprite H1F0A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/H1F0A0.png"}
@@ -80,10 +56,6 @@ brightmap sprite H6F0J0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F0J0.p
 brightmap sprite H6F0K0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F0K0.png"}
 brightmap sprite H6F0L0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F0L0.png"}
 brightmap sprite H6F0M0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F0M0.png"}
-
-//Kick Dual Wield
-
-//Kick Dual Wield Sniper
 
 //Slide Kick
 brightmap sprite H1F1A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/H1F1A0.png"}
@@ -136,57 +108,6 @@ brightmap sprite H6F1U0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F1U0.p
 brightmap sprite H6F1V0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F1V0.png"}
 brightmap sprite H6F1W0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F1W0.png"}
 brightmap sprite H6F1X0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/Sniper/H6F1X0.png"}
-
-//Slide Kick Dual Wield
-brightmap sprite H34FA0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FA0.png"}
-brightmap sprite H34FB0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FB0.png"}
-brightmap sprite H34FC0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FC0.png"}
-brightmap sprite H34FD0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FD0.png"}
-brightmap sprite H34FE0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FE0.png"}
-brightmap sprite H34FF0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FF0.png"}
-brightmap sprite H34FH0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FH0.png"}
-brightmap sprite H34FI0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FI0.png"}
-brightmap sprite H34FJ0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FJ0.png"}
-brightmap sprite H34FK0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FK0.png"}
-brightmap sprite H34FL0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FL0.png"}
-brightmap sprite H34FM0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FM0.png"}
-brightmap sprite H34FN0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FN0.png"}
-brightmap sprite H34FO0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FO0.png"}
-brightmap sprite H34FP0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FP0.png"}
-brightmap sprite H34FQ0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FQ0.png"}
-brightmap sprite H34FR0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FR0.png"}
-brightmap sprite H34FS0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FS0.png"}
-brightmap sprite H34FT0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FT0.png"}
-brightmap sprite H34FU0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FU0.png"}
-brightmap sprite H34FV0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FV0.png"}
-brightmap sprite H34FW0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FW0.png"}
-brightmap sprite H34FX0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/H34FX0.png"}
-
-//Slide Kick Dual Wield Sniper Mode
-brightmap sprite H35FA0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FA0.png"}
-brightmap sprite H35FB0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FB0.png"}
-brightmap sprite H35FC0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FC0.png"}
-brightmap sprite H35FD0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FD0.png"}
-brightmap sprite H35FE0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FE0.png"}
-brightmap sprite H35FF0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FF0.png"}
-brightmap sprite H35FG0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FG0.png"}
-brightmap sprite H35FH0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FH0.png"}
-brightmap sprite H35FI0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FI0.png"}
-brightmap sprite H35FJ0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FJ0.png"}
-brightmap sprite H35FK0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FK0.png"}
-brightmap sprite H35FL0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FL0.png"}
-brightmap sprite H35FM0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FM0.png"}
-brightmap sprite H35FN0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FN0.png"}
-brightmap sprite H35FO0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FO0.png"}
-brightmap sprite H35FP0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FP0.png"}
-brightmap sprite H35FQ0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FQ0.png"}
-brightmap sprite H35FR0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FR0.png"}
-brightmap sprite H35FS0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FS0.png"}
-brightmap sprite H35FT0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FT0.png"}
-brightmap sprite H35FU0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FU0.png"}
-brightmap sprite H35FV0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FV0.png"}
-brightmap sprite H35FW0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FW0.png"}
-brightmap sprite H35FX0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Kick/DW/Sniper/H35FX0.png"}
 
 //Quick Melee
 brightmap sprite H1F2A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Melee/H1F2A0.png"}
@@ -337,45 +258,12 @@ brightmap sprite H4F8J0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Fire/H4F8J0.png"}
 brightmap sprite H4F8K0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Fire/H4F8K0.png"}
 
 //DW Fire Left
-brightmap sprite H7F4A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F4A0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F4B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F4b0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F4C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F4C0.png"}
-brightmap sprite H7F4D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F4D0.png"}
-brightmap sprite H7F4E0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F4E0.png"}
 
 //DW Fire Right
-brightmap sprite H7F5A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F5A0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F5B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F5b0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F5C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F5C0.png"}
-brightmap sprite H7F5D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F5D0.png"}
-brightmap sprite H7F5E0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F5E0.png"}
 
 //DW Fire Left Sniper Mode
-brightmap sprite H7F6A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6A0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F6B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6b0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F6C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6C0.png"}
-brightmap sprite H7F6D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6D0.png"}
-brightmap sprite H7F6E0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6E0.png"}
-brightmap sprite H7F6F0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6F0.png"}
-brightmap sprite H7F6G0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6G0.png"}
-brightmap sprite H7F6H0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6H0.png"}
-brightmap sprite H7F6I0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6I0.png"}
-brightmap sprite H7F6J0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6J0.png"}
-brightmap sprite H7F6K0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6K0.png"}
-brightmap sprite H7F6L0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F6L0.png"}
 
 //DW Fire Right Sniper Mode
-brightmap sprite H7F7A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7A0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F7B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7b0.png" DISABLEFULLBRIGHT}
-brightmap sprite H7F7C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7C0.png"}
-brightmap sprite H7F7D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7D0.png"}
-brightmap sprite H7F7E0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7E0.png"}
-brightmap sprite H7F7F0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7F0.png"}
-brightmap sprite H7F7G0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7G0.png"}
-brightmap sprite H7F7H0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7H0.png"}
-brightmap sprite H7F7I0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7I0.png"}
-brightmap sprite H7F7J0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7J0.png"}
-brightmap sprite H7F7K0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_Fire/H7F7K0.png"}
 
 //Weapon Respect
 brightmap sprite R5F4D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Inspect/R5F4D0.png"}
@@ -738,14 +626,6 @@ brightmap sprite H5F3T0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/Sniper/H5F3T0
 brightmap sprite H5F3U0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/Sniper/H5F3U0.png"}
 brightmap sprite H5F3V0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/Sniper/H5F3V0.png"}
 
-//Dual Wield Reload
-
-//Dual Wield Reload Sniper Mode
-
-//Dual Wield Reload From Unloaded
-
-//Dual Wield Reload From Unloaded Sniper Mode
-
 //Mode Swap To Sniper
 brightmap sprite H2F0A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/H0F5A0.png"}
 brightmap sprite H2F0B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/H0F5B0.png"}
@@ -936,22 +816,6 @@ brightmap sprite H4F3X0{map "Brightmaps/WEAPONS/Slot 4/HDMR/ModeSwap/SniperToNor
 brightmap sprite H4F3Y0{map "Brightmaps/WEAPONS/Slot 4/HDMR/ModeSwap/SniperToNormal/H4F3Y0.png"}
 brightmap sprite H4F3Z0{map "Brightmaps/WEAPONS/Slot 4/HDMR/ModeSwap/SniperToNormal/H4F3Z0.png"}
 
-//Mode Swap To Sniper Dual Wield
-brightmap sprite H9F0A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F0A0.png"}
-brightmap sprite H9F0B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F0B0.png"}
-brightmap sprite H9F0C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F0C0.png"}
-brightmap sprite H9F0D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F0D0.png"}
-brightmap sprite H9F0E0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F0E0.png"}
-brightmap sprite H9F0F0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F0F0.png"}
-
-//Mode Swap To Normal Dual Wield
-brightmap sprite H9F2A0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F2A0.png"}
-brightmap sprite H9F2B0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F2B0.png"}
-brightmap sprite H9F2C0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F2C0.png"}
-brightmap sprite H9F2D0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F2D0.png"}
-brightmap sprite H9F2E0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F2E0.png"}
-brightmap sprite H9F2F0{map "Brightmaps/WEAPONS/Slot 4/HDMR/DW_ModeSwap/H9F2F0.png"}
-
 //Unload
 brightmap sprite H94FA0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/H0F5A0.png"}
 brightmap sprite H94FB0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Reload/H0F5B0.png"}
@@ -1059,7 +923,3 @@ brightmap sprite H97FW0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Unload/H97FW0.png"}
 brightmap sprite H97FX0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Unload/H97FX0.png"}
 brightmap sprite H97FY0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Unload/H97FY0.png"}
 brightmap sprite H97FZ0{map "Brightmaps/WEAPONS/Slot 4/HDMR/Unload/H97FZ0.png"}
-
-//Unload Dual Wield
-
-//Unload Dual Wield Sniper
