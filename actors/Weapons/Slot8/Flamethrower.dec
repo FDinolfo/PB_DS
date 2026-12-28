@@ -457,18 +457,14 @@ ACTOR PB_Flamethrower : PB_Weapon
 		TNT1 A 0 A_JumpIfInventory("FlamerDMRAkimbo", 1, 2)
 		Goto ToggleUpgraded
 		TNT1 A 0
-		FDS2 A 0 A_JumpIfInventory("DMRUpgraded", 1, 2)
-		FDS1 A 0
-		"####" A 0
+		FDS2 A 0
 		"####" HGFEDC 1
 		TNT1 A 0 A_SetInventory("FlamerDMRAkimbo",0)
 		FDS1 BA 1	
 		Goto ToggleUpgraded
 	
 	Unwield:
-		FDS2 A 0 A_JumpIfInventory("DMRUpgraded", 1, 2)
-		FDS1 A 0
-		"####" A 0
+		FDS2 A 0
 		"####" HGFEDC 1
 		TNT1 A 0 A_SetInventory("FlamerDMRAkimbo",0)
 		FDS1 BA 1	
@@ -813,9 +809,7 @@ ACTOR PB_Flamethrower : PB_Weapon
 		Wait
 	DeselectAkimbo:
 		TNT1 A 0 A_ClearOverlays(10, 11)
-		FDS2 A 0 A_JumpIfInventory("DMRUpgraded", 1, 2)
-		FDS1 A 0
-		"####" A 0
+		FDS2 A 0
 		"####" HGFEDC 1
 		FDS1 BA 1
 		FLT2 DCBA 1
