@@ -148,6 +148,11 @@ GameInfo
 
 //[inkoalawetrust] These are all the editor numbers Project Brutality's custom actors use.
 
+SpawnNums
+{
+	9420 = PB_HDMR
+}
+
 DoomEdNums
 {
 	//Ammunition

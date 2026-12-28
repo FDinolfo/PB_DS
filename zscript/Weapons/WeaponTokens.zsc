@@ -1,0 +1,22 @@
+// Inventory tokens shared by several weapons. Tokens for one weapon belong in that weapon's file.
+
+class Reloading : Inventory { Default { Inventory.MaxAmount 1; } }
+class Unloading : Inventory { Default { Inventory.MaxAmount 1; } }
+class Zoomed : Inventory { Default { Inventory.MaxAmount 1; } }
+class ADSMode : Inventory { Default { Inventory.MaxAmount 1; } }
+
+// Base for per-weapon "has been unloaded" tokens.
+class HasUnloaded : Inventory { Default { Inventory.MaxAmount 1; } }
+
+// Placing the helmet on Doomguy's head
+class IntroductionSequence : Inventory
+{
+	Default
+	{
+		Inventory.MaxAmount 1;
+		Inventory.InterHubAmount 1;
+		+INVENTORY.UNTOSSABLE
+		+INVENTORY.UNCLEARABLE
+		+INVENTORY.PERSISTENTPOWER
+	}
+}
