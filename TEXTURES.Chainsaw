@@ -1,0 +1,2380 @@
+// Chainsaw: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashDown
+Sprite "C8S1A0", 188, 263
+{
+	Offset -153, 50
+	Patch "C7S1G0", 0, 0
+}
+Sprite "C8S1B0", 188, 263
+{
+	Offset -118, 42
+	Patch "C7S1G0", 0, 0
+}
+Sprite "C8S1C0", 188, 263
+{
+	Offset -80, 24
+	Patch "C7S1G0", 0, 0
+}
+Sprite "C8S1E0", 188, 263
+{
+	Offset -91, 15
+	Patch "C8S1D0", 0, 0
+}
+Sprite "C8S1F0", 188, 263
+{
+	Offset -75, -27
+	Patch "C8S1D0", 0, 0
+}
+Sprite "C8S1G0", 188, 263
+{
+	Offset -63, -64
+	Patch "C8S1D0", 0, 0
+}
+Sprite "C8S1H0", 188, 263
+{
+	Offset -53, -97
+	Patch "C8S1D0", 0, 0
+}
+Sprite "C8S1I0", 162, 135
+{
+	Offset -26, -137
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C8S1J0", 162, 135
+{
+	Offset -11, -153
+	Patch "C4S1N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashDown/Blue
+Sprite "C8S3A0", 188, 263
+{
+	Offset -153, 50
+	Patch "C7S3G0", 0, 0
+}
+Sprite "C8S3B0", 188, 263
+{
+	Offset -118, 41
+	Patch "C7S3G0", 0, 0
+}
+Sprite "C8S3C0", 188, 263
+{
+	Offset -80, 24
+	Patch "C7S3G0", 0, 0
+}
+Sprite "C8S3E0", 188, 263
+{
+	Offset -91, 15
+	Patch "C8S3D0", 0, 0
+}
+Sprite "C8S3F0", 188, 263
+{
+	Offset -75, -27
+	Patch "C8S3D0", 0, 0
+}
+Sprite "C8S3G0", 188, 263
+{
+	Offset -63, -64
+	Patch "C8S3D0", 0, 0
+}
+Sprite "C8S3H0", 188, 263
+{
+	Offset -53, -97
+	Patch "C8S3D0", 0, 0
+}
+Sprite "C8S3I0", 162, 135
+{
+	Offset -25, -126
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C8S3J0", 162, 135
+{
+	Offset -13, -141
+	Patch "C4S3N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashDown/Green
+Sprite "C8S4A0", 188, 263
+{
+	Offset -153, 50
+	Patch "C7S4G0", 0, 0
+}
+Sprite "C8S4B0", 188, 263
+{
+	Offset -118, 42
+	Patch "C7S4G0", 0, 0
+}
+Sprite "C8S4C0", 188, 263
+{
+	Offset -80, 24
+	Patch "C7S4G0", 0, 0
+}
+Sprite "C8S4E0", 188, 263
+{
+	Offset -91, 15
+	Patch "C8S4D0", 0, 0
+}
+Sprite "C8S4F0", 188, 263
+{
+	Offset -75, -27
+	Patch "C8S4D0", 0, 0
+}
+Sprite "C8S4G0", 188, 263
+{
+	Offset -63, -64
+	Patch "C8S4D0", 0, 0
+}
+Sprite "C8S4H0", 188, 263
+{
+	Offset -53, -97
+	Patch "C8S4D0", 0, 0
+}
+Sprite "C8S4I0", 162, 135
+{
+	Offset -25, -126
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C8S4J0", 162, 135
+{
+	Offset -13, -141
+	Patch "C4S4N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashDown/Red
+Sprite "C8S2A0", 188, 263
+{
+	Offset -153, 50
+	Patch "C7S2G0", 0, 0
+}
+Sprite "C8S2B0", 188, 263
+{
+	Offset -118, 42
+	Patch "C7S2G0", 0, 0
+}
+Sprite "C8S2C0", 188, 263
+{
+	Offset -80, 24
+	Patch "C7S2G0", 0, 0
+}
+Sprite "C8S2E0", 188, 263
+{
+	Offset -91, 15
+	Patch "C8S2D0", 0, 0
+}
+Sprite "C8S2F0", 188, 263
+{
+	Offset -75, -27
+	Patch "C8S2D0", 0, 0
+}
+Sprite "C8S2G0", 188, 263
+{
+	Offset -63, -64
+	Patch "C8S2D0", 0, 0
+}
+Sprite "C8S2H0", 188, 263
+{
+	Offset -53, -97
+	Patch "C8S2D0", 0, 0
+}
+Sprite "C8S2I0", 162, 135
+{
+	Offset -25, -126
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C8S2J0", 162, 135
+{
+	Offset -13, -141
+	Patch "C4S2N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashLeft
+Sprite "C7S1A0", 300, 277
+{
+	Offset 35, -61
+	Patch "C6S1J0", 0, 0
+}
+Sprite "C7S1B0", 300, 277
+{
+	Offset 15, -65
+	Patch "C6S1J0", 0, 0
+}
+Sprite "C7S1C0", 300, 277
+{
+	Offset 3, -62
+	Patch "C6S1J0", 0, 0
+}
+Sprite "C7S1D0", 188, 263
+{
+	Offset -111, -39
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C7S1E0", 188, 263
+{
+	Offset -126, -36
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C7S1F0", 188, 263
+{
+	Offset -156, -22
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C7S1H0", 569, 281
+{
+	Offset 154, 21
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C7S1I0", 569, 281
+{
+	Offset 136, 39
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C7S1J0", 569, 281
+{
+	Offset 114, 61
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C7S1K0", 569, 281
+{
+	Offset 86, 91
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C7S1L0", 569, 281
+{
+	Offset 66, 104
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C7S1M0", 569, 281
+{
+	Offset 55, 107
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C7S1O0", 569, 281
+{
+	Offset 55, 106
+	Patch "C6S1Q0", 0, 0
+}
+Sprite "C7S1P0", 569, 281
+{
+	Offset 55, 105
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C7S1Q0", 569, 281
+{
+	Offset 55, 106
+	Patch "C7S1N0", 0, 0
+}
+Sprite "C7S1R0", 569, 281
+{
+	Offset 77, 94
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C7S1S0", 569, 281
+{
+	Offset 99, 84
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C7S1T0", 569, 281
+{
+	Offset 143, 58
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C7S1U0", 569, 281
+{
+	Offset 165, 44
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C7S1V0", 569, 281
+{
+	Offset 193, 33
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C7S1W0", 569, 281
+{
+	Offset 230, 32
+	Patch "C5S1E0", 0, 0
+}
+Sprite "C7S1X0", 162, 135
+{
+	Offset -8, -80
+	Patch "C5S1G0", 0, 0
+}
+Sprite "C7S1Y0", 162, 135
+{
+	Offset 19, -101
+	Patch "C5S1G0", 0, 0
+}
+Sprite "C7S1Z0", 162, 135
+{
+	Offset 51, -125
+	Patch "C4S1N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashLeft/Blue
+Sprite "C7S3B0", 300, 277
+{
+	Offset 15, -65
+	Patch "C7S3A0", 0, 0
+}
+Sprite "C7S3C0", 300, 277
+{
+	Offset 3, -62
+	Patch "C7S3A0", 0, 0
+}
+Sprite "C7S3D0", 188, 263
+{
+	Offset -111, -39
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C7S3E0", 188, 263
+{
+	Offset -126, -36
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C7S3F0", 188, 263
+{
+	Offset -156, -22
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C7S3H0", 569, 281
+{
+	Offset 154, 21
+	Patch "C6S3F0", 0, 0
+}
+Sprite "C7S3I0", 569, 281
+{
+	Offset 136, 39
+	Patch "C6S3F0", 0, 0
+}
+Sprite "C7S3J0", 569, 281
+{
+	Offset 114, 61
+	Patch "C6S3F0", 0, 0
+}
+Sprite "C7S3K0", 569, 281
+{
+	Offset 86, 91
+	Patch "C6S3F0", 0, 0
+}
+Sprite "C7S3L0", 569, 281
+{
+	Offset 66, 104
+	Patch "C6S3F0", 0, 0
+}
+Sprite "C7S3M0", 569, 281
+{
+	Offset 55, 107
+	Patch "C6S3F0", 0, 0
+}
+Sprite "C7S3N0", 569, 281
+{
+	Offset 55, 107
+	Patch "C6S3P0", 0, 0
+}
+Sprite "C7S3O0", 569, 281
+{
+	Offset 55, 106
+	Patch "C6S3Q0", 0, 0
+}
+Sprite "C7S3P0", 569, 281
+{
+	Offset 55, 105
+	Patch "C6S3S0", 0, 0
+}
+Sprite "C7S3Q0", 569, 281
+{
+	Offset 55, 106
+	Patch "C6S3F0", 0, 0
+}
+Sprite "C7S3R0", 569, 281
+{
+	Offset 77, 94
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C7S3S0", 569, 281
+{
+	Offset 99, 84
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C7S3T0", 569, 281
+{
+	Offset 143, 58
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C7S3U0", 569, 281
+{
+	Offset 165, 44
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C7S3V0", 569, 281
+{
+	Offset 193, 33
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C7S3W0", 569, 281
+{
+	Offset 233, 33
+	Patch "C5S3E0", 0, 0
+}
+Sprite "C7S3X0", 162, 135
+{
+	Offset -15, -70
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C7S3Y0", 162, 135
+{
+	Offset 9, -87
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C7S3Z0", 162, 135
+{
+	Offset 53, -117
+	Patch "C4S3N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashLeft/Green
+Sprite "C7S4B0", 300, 277
+{
+	Offset 15, -65
+	Patch "C7S4A0", 0, 0
+}
+Sprite "C7S4C0", 300, 277
+{
+	Offset 3, -62
+	Patch "C7S4A0", 0, 0
+}
+Sprite "C7S4D0", 188, 263
+{
+	Offset -111, -39
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C7S4E0", 188, 263
+{
+	Offset -126, -26
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C7S4F0", 188, 263
+{
+	Offset -156, -22
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C7S4H0", 569, 281
+{
+	Offset 154, 21
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4I0", 569, 281
+{
+	Offset 136, 39
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4J0", 569, 281
+{
+	Offset 114, 61
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4K0", 569, 281
+{
+	Offset 86, 91
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4L0", 569, 281
+{
+	Offset 66, 104
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4M0", 569, 281
+{
+	Offset 55, 107
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4N0", 569, 281
+{
+	Offset 55, 107
+	Patch "C6S4P0", 0, 0
+}
+Sprite "C7S4O0", 569, 281
+{
+	Offset 55, 106
+	Patch "C6S4Q0", 0, 0
+}
+Sprite "C7S4P0", 569, 281
+{
+	Offset 55, 105
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4Q0", 569, 281
+{
+	Offset 55, 106
+	Patch "C6S4S0", 0, 0
+}
+Sprite "C7S4R0", 569, 281
+{
+	Offset 77, 94
+	Patch "C6S4F0", 0, 0
+}
+Sprite "C7S4S0", 569, 281
+{
+	Offset 94, 84
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C7S4T0", 569, 281
+{
+	Offset 143, 58
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C7S4U0", 569, 281
+{
+	Offset 165, 44
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C7S4V0", 569, 281
+{
+	Offset 193, 33
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C7S4W0", 569, 281
+{
+	Offset 123, 41
+	Patch "C5S4E0", 0, 0
+}
+Sprite "C7S4X0", 162, 135
+{
+	Offset -15, -70
+	Patch "C5S4G0", 0, 0
+}
+Sprite "C7S4Y0", 162, 135
+{
+	Offset 9, -87
+	Patch "C5S4G0", 0, 0
+}
+Sprite "C7S4Z0", 162, 135
+{
+	Offset 50, -113
+	Patch "C5S4G0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashLeft/Red
+Sprite "C7S2B0", 300, 277
+{
+	Offset 15, -65
+	Patch "C7S2A0", 0, 0
+}
+Sprite "C7S2C0", 300, 277
+{
+	Offset 3, -62
+	Patch "C7S2A0", 0, 0
+}
+Sprite "C7S2D0", 188, 263
+{
+	Offset -111, -39
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C7S2E0", 188, 263
+{
+	Offset -126, -36
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C7S2F0", 188, 263
+{
+	Offset -156, -22
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C7S2H0", 569, 281
+{
+	Offset 154, 21
+	Patch "C6S2F0", 0, 0
+}
+Sprite "C7S2I0", 569, 281
+{
+	Offset 136, 39
+	Patch "C6S2F0", 0, 0
+}
+Sprite "C7S2J0", 569, 281
+{
+	Offset 114, 61
+	Patch "C6S2F0", 0, 0
+}
+Sprite "C7S2K0", 569, 281
+{
+	Offset 86, 91
+	Patch "C6S2F0", 0, 0
+}
+Sprite "C7S2L0", 569, 281
+{
+	Offset 66, 104
+	Patch "C6S2F0", 0, 0
+}
+Sprite "C7S2M0", 569, 281
+{
+	Offset 55, 107
+	Patch "C6S2F0", 0, 0
+}
+Sprite "C7S2N0", 569, 281
+{
+	Offset 55, 107
+	Patch "C6S2P0", 0, 0
+}
+Sprite "C7S2O0", 569, 281
+{
+	Offset 55, 106
+	Patch "C6S2Q0", 0, 0
+}
+Sprite "C7S2P0", 569, 281
+{
+	Offset 55, 105
+	Patch "C6S2S0", 0, 0
+}
+Sprite "C7S2Q0", 569, 281
+{
+	Offset 55, 106
+	Patch "C6S2F0", 0, 0
+}
+Sprite "C7S2R0", 569, 281
+{
+	Offset 77, 94
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C7S2S0", 569, 281
+{
+	Offset 99, 84
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C7S2T0", 569, 281
+{
+	Offset 143, 58
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C7S2U0", 569, 281
+{
+	Offset 165, 44
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C7S2V0", 569, 281
+{
+	Offset 193, 33
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C7S2W0", 569, 281
+{
+	Offset 233, 33
+	Patch "C5S2E0", 0, 0
+}
+Sprite "C7S2X0", 162, 135
+{
+	Offset -15, -70
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C7S2Y0", 162, 135
+{
+	Offset 9, -87
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C7S2Z0", 162, 135
+{
+	Offset 52, -116
+	Patch "C4S2N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashUp
+Sprite "C9S1A0", 162, 135
+{
+	Offset -6, -138
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C9S1B0", 162, 135
+{
+	Offset -24, -121
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C9S1C0", 188, 263
+{
+	Offset -58, -96
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C9S1D0", 569, 281
+{
+	Offset 195, -15
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C9S1E0", 569, 281
+{
+	Offset 174, 24
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C9S1F0", 569, 281
+{
+	Offset 156, 60
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C9S1G0", 569, 281
+{
+	Offset 135, 96
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C9S1H0", 569, 281
+{
+	Offset 114, 112
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C9S1I0", 188, 263
+{
+	Offset -138, 52
+	Patch "C7S1G0", 0, 0
+}
+Sprite "C9S1J0", 188, 263
+{
+	Offset -160, 44
+	Patch "C7S1G0", 0, 0
+}
+Sprite "C9S1K0", 188, 263
+{
+	Offset -175, 27
+	Patch "C7S1G0", 0, 0
+}
+Sprite "C9S1L0", 188, 263
+{
+	Offset -205, 22
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C9S1M0", 188, 263
+{
+	Offset -187, 5
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C9S1N0", 188, 263
+{
+	Offset -161, -17
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C9S1O0", 188, 263
+{
+	Offset -125, -43
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C9S1P0", 188, 263
+{
+	Offset -93, -69
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C9S1Q0", 162, 135
+{
+	Offset -52, -113
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C9S1R0", 162, 135
+{
+	Offset -31, -138
+	Patch "C4S1N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashUp/Blue
+Sprite "C9S3A0", 162, 135
+{
+	Offset -6, -138
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C9S3B0", 162, 135
+{
+	Offset -24, -121
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C9S3C0", 188, 263
+{
+	Offset -58, -96
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C9S3D0", 569, 281
+{
+	Offset 197, -14
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C9S3E0", 569, 281
+{
+	Offset 176, 24
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C9S3F0", 569, 281
+{
+	Offset 156, 60
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C9S3G0", 569, 281
+{
+	Offset 135, 96
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C9S3H0", 569, 281
+{
+	Offset 114, 112
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C9S3I0", 188, 263
+{
+	Offset -138, 52
+	Patch "C7S3G0", 0, 0
+}
+Sprite "C9S3J0", 188, 263
+{
+	Offset -160, 44
+	Patch "C7S3G0", 0, 0
+}
+Sprite "C9S3K0", 188, 263
+{
+	Offset -175, 27
+	Patch "C7S3G0", 0, 0
+}
+Sprite "C9S3L0", 188, 263
+{
+	Offset -205, 22
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C9S3M0", 188, 263
+{
+	Offset -187, 5
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C9S3N0", 188, 263
+{
+	Offset -161, -17
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C9S3O0", 188, 263
+{
+	Offset -125, -43
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C9S3P0", 188, 263
+{
+	Offset -93, -69
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C9S3Q0", 162, 135
+{
+	Offset -52, -113
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C9S3R0", 162, 135
+{
+	Offset -31, -138
+	Patch "C4S3N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashUp/Green
+Sprite "C9S4A0", 162, 135
+{
+	Offset -6, -138
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C9S4B0", 162, 135
+{
+	Offset -24, -121
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C9S4C0", 188, 263
+{
+	Offset -58, -96
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C9S4D0", 569, 281
+{
+	Offset 197, -14
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C9S4E0", 569, 281
+{
+	Offset 176, 24
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C9S4F0", 569, 281
+{
+	Offset 156, 60
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C9S4G0", 569, 281
+{
+	Offset 135, 96
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C9S4H0", 569, 281
+{
+	Offset 114, 112
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C9S4I0", 188, 263
+{
+	Offset -138, 52
+	Patch "C7S4G0", 0, 0
+}
+Sprite "C9S4J0", 188, 263
+{
+	Offset -160, 44
+	Patch "C7S4G0", 0, 0
+}
+Sprite "C9S4K0", 188, 263
+{
+	Offset -175, 27
+	Patch "C7S4G0", 0, 0
+}
+Sprite "C9S4L0", 188, 263
+{
+	Offset -205, 22
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C9S4M0", 188, 263
+{
+	Offset -187, 5
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C9S4N0", 188, 263
+{
+	Offset -161, -17
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C9S4O0", 188, 263
+{
+	Offset -125, -43
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C9S4P0", 188, 263
+{
+	Offset -93, -69
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C9S4Q0", 162, 135
+{
+	Offset -52, -113
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C9S4R0", 162, 135
+{
+	Offset -31, -138
+	Patch "C4S4N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Altfire/SlashUp/Red
+Sprite "C9S2A0", 162, 135
+{
+	Offset -6, -138
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C9S2B0", 162, 135
+{
+	Offset -24, -121
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C9S2C0", 188, 263
+{
+	Offset -59, -96
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C9S2D0", 569, 281
+{
+	Offset 197, -14
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C9S2E0", 569, 281
+{
+	Offset 176, 24
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C9S2F0", 569, 281
+{
+	Offset 156, 60
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C9S2G0", 569, 281
+{
+	Offset 135, 96
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C9S2H0", 569, 281
+{
+	Offset 114, 112
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C9S2I0", 188, 263
+{
+	Offset -138, 52
+	Patch "C7S2G0", 0, 0
+}
+Sprite "C9S2J0", 188, 263
+{
+	Offset -160, 44
+	Patch "C7S2G0", 0, 0
+}
+Sprite "C9S2K0", 188, 263
+{
+	Offset -175, 27
+	Patch "C7S2G0", 0, 0
+}
+Sprite "C9S2L0", 188, 263
+{
+	Offset -205, 22
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C9S2M0", 188, 263
+{
+	Offset -187, 5
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C9S2N0", 188, 263
+{
+	Offset -161, -17
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C9S2O0", 188, 263
+{
+	Offset -125, -43
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C9S2P0", 188, 263
+{
+	Offset -93, -69
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C9S2Q0", 162, 135
+{
+	Offset -52, -113
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C9S2R0", 162, 135
+{
+	Offset -31, -138
+	Patch "C4S2N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/BackAttack
+Sprite "C6S1G0", 569, 281
+{
+	Offset 112, 64
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C6S1H0", 569, 281
+{
+	Offset 96, 28
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C6S1I0", 569, 281
+{
+	Offset 116, 14
+	Patch "C6S1E0", 0, 0
+}
+Sprite "C6S1K0", 300, 277
+{
+	Offset -18, -90
+	Patch "C6S1J0", 0, 0
+}
+Sprite "C6S1M0", 188, 263
+{
+	Offset -62, -78
+	Patch "C6S1L0", 0, 0
+}
+Sprite "C6S1N0", 162, 135
+{
+	Offset -29, -113
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C6S1O0", 162, 135
+{
+	Offset 1, -132
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C6S1P0", 569, 281
+{
+	Offset 249, -3
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C6S1R0", 569, 281
+{
+	Offset 250, -2
+	Patch "C6S1F0", 0, 0
+}
+Sprite "C6S1S0", 569, 281
+{
+	Offset 249, -4
+	Patch "C6S1Q0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/BackAttack/Blue
+Sprite "C6S3G0", 569, 281
+{
+	Offset 112, 64
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C6S3H0", 569, 281
+{
+	Offset 96, 28
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C6S3I0", 569, 281
+{
+	Offset 116, 14
+	Patch "C6S3E0", 0, 0
+}
+Sprite "C6S3K0", 178, 220
+{
+	Offset -58, -91
+	Patch "C6S3J0", 0, 0
+}
+Sprite "C6S3M0", 188, 263
+{
+	Offset -62, -78
+	Patch "C6S3L0", 0, 0
+}
+Sprite "C6S3N0", 162, 135
+{
+	Offset -29, -113
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C6S3O0", 162, 135
+{
+	Offset 1, -132
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C6S3R0", 569, 281
+{
+	Offset 250, -3
+	Patch "C6S3F0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/BackAttack/Green
+Sprite "C6S4G0", 569, 281
+{
+	Offset 112, 64
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C6S4H0", 569, 281
+{
+	Offset 96, 28
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C6S4I0", 569, 281
+{
+	Offset 116, 14
+	Patch "C6S4E0", 0, 0
+}
+Sprite "C6S4J0", 178, 220
+{
+	Offset -84, -90
+	Patch "C4S4U0", 0, 0
+}
+Sprite "C6S4K0", 178, 220
+{
+	Offset -58, -92
+	Patch "C4S4U0", 0, 0
+}
+Sprite "C6S4M0", 188, 263
+{
+	Offset -62, -78
+	Patch "C6S4L0", 0, 0
+}
+Sprite "C6S4N0", 162, 135
+{
+	Offset -29, -113
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C6S4O0", 162, 135
+{
+	Offset 1, -132
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C6S4R0", 569, 281
+{
+	Offset 248, -4
+	Patch "C6S4F0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/BackAttack/Red
+Sprite "C6S2G0", 569, 281
+{
+	Offset 112, 64
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C6S2H0", 569, 281
+{
+	Offset 96, 28
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C6S2I0", 569, 281
+{
+	Offset 116, 14
+	Patch "C6S2E0", 0, 0
+}
+Sprite "C6S2K0", 178, 220
+{
+	Offset -59, -94
+	Patch "C6S2J0", 0, 0
+}
+Sprite "C6S2M0", 188, 263
+{
+	Offset -62, -78
+	Patch "C6S2L0", 0, 0
+}
+Sprite "C6S2N0", 162, 135
+{
+	Offset -29, -113
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C6S2O0", 162, 135
+{
+	Offset 1, -132
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C6S2R0", 569, 281
+{
+	Offset 251, -3
+	Patch "C6S2F0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ClassicAttack
+Sprite "CSA1C0", 178, 220
+{
+	Offset -18, -16
+	Patch "C4S1Q0", 0, 0
+}
+Sprite "CSA1D0", 178, 220
+{
+	Offset -20, -3
+	Patch "C4S1P0", 0, 0
+}
+Sprite "CSA1E0", 162, 135
+{
+	Offset -44, -54
+	Patch "C5S1L0", 0, 0
+}
+Sprite "CSA1F0", 162, 135
+{
+	Offset -45, -55
+	Patch "C5S1M0", 0, 0
+}
+Sprite "CSA1G0", 162, 135
+{
+	Offset -43, -56
+	Patch "C5S1M0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ClassicAttack/Blue
+Sprite "CSA3B0", 178, 220
+{
+	Offset -12, -46
+	Patch "C6S3J0", 0, 0
+}
+Sprite "CSA3C0", 178, 220
+{
+	Offset -18, -16
+	Patch "C4S3Q0", 0, 0
+}
+Sprite "CSA3D0", 178, 220
+{
+	Offset -20, -3
+	Patch "C4S3P0", 0, 0
+}
+Sprite "CSA3E0", 162, 135
+{
+	Offset -44, -54
+	Patch "C5S3L0", 0, 0
+}
+Sprite "CSA3F0", 162, 135
+{
+	Offset -45, -55
+	Patch "C5S3M0", 0, 0
+}
+Sprite "CSA3G0", 162, 135
+{
+	Offset -43, -56
+	Patch "C5S3L0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ClassicAttack/Green
+Sprite "CSA4B0", 178, 220
+{
+	Offset -12, -46
+	Patch "C4S4U0", 0, 0
+}
+Sprite "CSA4C0", 178, 220
+{
+	Offset -18, -16
+	Patch "C4S4Q0", 0, 0
+}
+Sprite "CSA4D0", 178, 220
+{
+	Offset -20, -3
+	Patch "C4S4P0", 0, 0
+}
+Sprite "CSA4E0", 162, 135
+{
+	Offset -44, -54
+	Patch "C5S4L0", 0, 0
+}
+Sprite "CSA4F0", 162, 135
+{
+	Offset -45, -55
+	Patch "C5S4M0", 0, 0
+}
+Sprite "CSA4G0", 162, 135
+{
+	Offset -43, -56
+	Patch "C5S4L0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ClassicAttack/Red
+Sprite "CSA2A0", 178, 220
+{
+	Offset -8, -51
+	Patch "C6S2J0", 0, 0
+}
+Sprite "CSA2C0", 178, 220
+{
+	Offset -19, -16
+	Patch "C4S2Q0", 0, 0
+}
+Sprite "CSA2D0", 178, 220
+{
+	Offset -20, -3
+	Patch "C4S2P0", 0, 0
+}
+Sprite "CSA2E0", 162, 135
+{
+	Offset -44, -54
+	Patch "C5S2L0", 0, 0
+}
+Sprite "CSA2F0", 162, 135
+{
+	Offset -45, -55
+	Patch "C5S2M0", 0, 0
+}
+Sprite "CSA2G0", 162, 135
+{
+	Offset -43, -56
+	Patch "C5S2M0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ForwardAttack
+Sprite "CSS1A0", 188, 263
+{
+	Offset -40, -41
+	Patch "C7S1G0", 0, 0
+}
+Sprite "CSS1B0", 188, 263
+{
+	Offset -107, -12
+	Patch "C7S1G0", 0, 0
+}
+Sprite "CSS1C0", 188, 263
+{
+	Offset -138, 6
+	Patch "C7S1G0", 0, 0
+}
+Sprite "CSS1D0", 188, 263
+{
+	Offset -161, 39
+	Patch "C7S1G0", 0, 0
+}
+Sprite "CSS1E0", 188, 263
+{
+	Offset -170, 73
+	Patch "C7S1G0", 0, 0
+}
+Sprite "CSS1F0", 188, 263
+{
+	Offset -154, 63
+	Patch "C7S1G0", 0, 0
+}
+Sprite "CSS1G0", 188, 263
+{
+	Offset -167, 67
+	Patch "C6S1L0", 0, 0
+}
+Sprite "CSS1H0", 188, 263
+{
+	Offset -147, 49
+	Patch "C6S1L0", 0, 0
+}
+Sprite "CSS1I0", 188, 263
+{
+	Offset -127, 20
+	Patch "C6S1L0", 0, 0
+}
+Sprite "CSS1J0", 188, 263
+{
+	Offset -108, -14
+	Patch "C6S1L0", 0, 0
+}
+Sprite "CSS1K0", 188, 263
+{
+	Offset -110, -17
+	Patch "C6S1L0", 0, 0
+}
+Sprite "CSS1L0", 188, 263
+{
+	Offset -113, -13
+	Patch "C6S1L0", 0, 0
+}
+Sprite "CSS1M0", 162, 135
+{
+	Offset -83, -66
+	Patch "C4S1N0", 0, 0
+}
+Sprite "CSS1N0", 162, 135
+{
+	Offset -68, -88
+	Patch "C4S1N0", 0, 0
+}
+Sprite "CSS1O0", 162, 135
+{
+	Offset -45, -100
+	Patch "C4S1N0", 0, 0
+}
+Sprite "CSS1P0", 178, 220
+{
+	Offset 20, -59
+	Patch "C4S1P0", 0, 0
+}
+Sprite "CSS1Q0", 178, 220
+{
+	Offset 1, -52
+	Patch "C4S1Q0", 0, 0
+}
+Sprite "CSS1R0", 300, 277
+{
+	Offset 25, -71
+	Patch "C6S1J0", 0, 0
+}
+Sprite "CSS1S0", 300, 277
+{
+	Offset 11, -53
+	Patch "C6S1J0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ForwardAttack/Blue
+Sprite "CSS3A0", 188, 263
+{
+	Offset -40, -41
+	Patch "C7S3G0", 0, 0
+}
+Sprite "CSS3B0", 188, 263
+{
+	Offset -107, -12
+	Patch "C7S3G0", 0, 0
+}
+Sprite "CSS3C0", 188, 263
+{
+	Offset -138, 6
+	Patch "C7S3G0", 0, 0
+}
+Sprite "CSS3D0", 188, 263
+{
+	Offset -161, 39
+	Patch "C7S3G0", 0, 0
+}
+Sprite "CSS3E0", 188, 263
+{
+	Offset -170, 73
+	Patch "C7S3G0", 0, 0
+}
+Sprite "CSS3F0", 188, 263
+{
+	Offset -154, 63
+	Patch "C7S3G0", 0, 0
+}
+Sprite "CSS3G0", 188, 263
+{
+	Offset -167, 67
+	Patch "C6S3L0", 0, 0
+}
+Sprite "CSS3H0", 188, 263
+{
+	Offset -147, 49
+	Patch "C6S3L0", 0, 0
+}
+Sprite "CSS3I0", 188, 263
+{
+	Offset -127, 20
+	Patch "C6S3L0", 0, 0
+}
+Sprite "CSS3J0", 188, 263
+{
+	Offset -108, -14
+	Patch "C6S3L0", 0, 0
+}
+Sprite "CSS3K0", 188, 263
+{
+	Offset -110, -17
+	Patch "C6S3L0", 0, 0
+}
+Sprite "CSS3L0", 188, 263
+{
+	Offset -113, -13
+	Patch "C6S3L0", 0, 0
+}
+Sprite "CSS3M0", 162, 135
+{
+	Offset -83, -66
+	Patch "C4S3N0", 0, 0
+}
+Sprite "CSS3N0", 162, 135
+{
+	Offset -68, -88
+	Patch "C4S3N0", 0, 0
+}
+Sprite "CSS3O0", 162, 135
+{
+	Offset -45, -100
+	Patch "C4S3N0", 0, 0
+}
+Sprite "CSS3R0", 178, 220
+{
+	Offset -16, -68
+	Patch "C6S3J0", 0, 0
+}
+Sprite "CSS3S0", 188, 263
+{
+	Offset -24, -53
+	Patch "C7S3G0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ForwardAttack/Green
+Sprite "CSS4A0", 188, 263
+{
+	Offset -42, -41
+	Patch "C7S4G0", 0, 0
+}
+Sprite "CSS4B0", 188, 263
+{
+	Offset -107, -12
+	Patch "C7S4G0", 0, 0
+}
+Sprite "CSS4C0", 188, 263
+{
+	Offset -138, 6
+	Patch "C7S4G0", 0, 0
+}
+Sprite "CSS4D0", 188, 263
+{
+	Offset -161, 39
+	Patch "C7S4G0", 0, 0
+}
+Sprite "CSS4E0", 188, 263
+{
+	Offset -170, 73
+	Patch "C7S4G0", 0, 0
+}
+Sprite "CSS4F0", 188, 263
+{
+	Offset -154, 63
+	Patch "C7S4G0", 0, 0
+}
+Sprite "CSS4G0", 188, 263
+{
+	Offset -167, 67
+	Patch "C6S4L0", 0, 0
+}
+Sprite "CSS4H0", 188, 263
+{
+	Offset -147, 49
+	Patch "C6S4L0", 0, 0
+}
+Sprite "CSS4I0", 188, 263
+{
+	Offset -127, 20
+	Patch "C6S4L0", 0, 0
+}
+Sprite "CSS4J0", 188, 263
+{
+	Offset -108, -14
+	Patch "C6S4L0", 0, 0
+}
+Sprite "CSS4K0", 188, 263
+{
+	Offset -110, -17
+	Patch "C6S4L0", 0, 0
+}
+Sprite "CSS4L0", 188, 263
+{
+	Offset -113, -13
+	Patch "C6S4L0", 0, 0
+}
+Sprite "CSS4M0", 162, 135
+{
+	Offset -83, -66
+	Patch "C4S4N0", 0, 0
+}
+Sprite "CSS4N0", 162, 135
+{
+	Offset -68, -88
+	Patch "C4S4N0", 0, 0
+}
+Sprite "CSS4O0", 162, 135
+{
+	Offset -45, -100
+	Patch "C4S4N0", 0, 0
+}
+Sprite "CSS4P0", 178, 220
+{
+	Offset 20, -59
+	Patch "C4S4P0", 0, 0
+}
+Sprite "CSS4Q0", 178, 220
+{
+	Offset 1, -52
+	Patch "C4S4Q0", 0, 0
+}
+Sprite "CSS4R0", 178, 220
+{
+	Offset -18, -70
+	Patch "C4S4U0", 0, 0
+}
+Sprite "CSS4S0", 188, 263
+{
+	Offset -32, -57
+	Patch "C7S4G0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/ForwardAttack/Red
+Sprite "CSS2A0", 188, 263
+{
+	Offset -40, -41
+	Patch "C7S2G0", 0, 0
+}
+Sprite "CSS2B0", 188, 263
+{
+	Offset -107, -12
+	Patch "C7S2G0", 0, 0
+}
+Sprite "CSS2C0", 188, 263
+{
+	Offset -138, 6
+	Patch "C7S2G0", 0, 0
+}
+Sprite "CSS2D0", 188, 263
+{
+	Offset -161, 39
+	Patch "C7S2G0", 0, 0
+}
+Sprite "CSS2E0", 188, 263
+{
+	Offset -170, 73
+	Patch "C7S2G0", 0, 0
+}
+Sprite "CSS2F0", 188, 263
+{
+	Offset -154, 63
+	Patch "C7S2G0", 0, 0
+}
+Sprite "CSS2G0", 188, 263
+{
+	Offset -167, 67
+	Patch "C6S2L0", 0, 0
+}
+Sprite "CSS2H0", 188, 263
+{
+	Offset -147, 49
+	Patch "C6S2L0", 0, 0
+}
+Sprite "CSS2I0", 188, 263
+{
+	Offset -127, 20
+	Patch "C6S2L0", 0, 0
+}
+Sprite "CSS2J0", 188, 263
+{
+	Offset -108, -14
+	Patch "C6S2L0", 0, 0
+}
+Sprite "CSS2K0", 188, 263
+{
+	Offset -110, -17
+	Patch "C6S2L0", 0, 0
+}
+Sprite "CSS2L0", 188, 263
+{
+	Offset -113, -8
+	Patch "C6S2L0", 0, 0
+}
+Sprite "CSS2M0", 162, 135
+{
+	Offset -83, -66
+	Patch "C4S2N0", 0, 0
+}
+Sprite "CSS2N0", 162, 135
+{
+	Offset -68, -88
+	Patch "C4S2N0", 0, 0
+}
+Sprite "CSS2O0", 162, 135
+{
+	Offset -45, -100
+	Patch "C4S2N0", 0, 0
+}
+Sprite "CSS2P0", 178, 220
+{
+	Offset 20, -59
+	Patch "C4S2P0", 0, 0
+}
+Sprite "CSS2Q0", 178, 220
+{
+	Offset 8, -82
+	Patch "C6S2J0", 0, 0
+}
+Sprite "CSS2R0", 178, 220
+{
+	Offset -19, -71
+	Patch "C6S2J0", 0, 0
+}
+Sprite "CSS2S0", 188, 263
+{
+	Offset -26, -51
+	Patch "C7S2G0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/KickAnimation
+Sprite "CSK1A0", 300, 277
+{
+	Offset 63, -61
+	Patch "C6S1J0", 0, 0
+}
+Sprite "CSK1B0", 300, 277
+{
+	Offset 78, -67
+	Patch "C6S1J0", 0, 0
+}
+Sprite "CSK1C0", 162, 135
+{
+	Offset 30, -99
+	Patch "C5S1C0", 0, 0
+}
+Sprite "CSK1D0", 162, 135
+{
+	Offset 21, -90
+	Patch "C5S1G0", 0, 0
+}
+Sprite "CSK1E0", 162, 135
+{
+	Offset 30, -100
+	Patch "C5S1G0", 0, 0
+}
+Sprite "CSK2A0", 178, 220
+{
+	Offset 22, -65
+	Patch "C6S2J0", 0, 0
+}
+Sprite "CSK2B0", 178, 220
+{
+	Offset 37, -71
+	Patch "C6S2J0", 0, 0
+}
+Sprite "CSK2C0", 178, 220
+{
+	Offset 53, -56
+	Patch "C4S2Q0", 0, 0
+}
+Sprite "CSK2D0", 178, 220
+{
+	Offset 75, -51
+	Patch "C4S2P0", 0, 0
+}
+Sprite "CSK2E0", 162, 135
+{
+	Offset 30, -100
+	Patch "C4S2N0", 0, 0
+}
+Sprite "CSK3A0", 178, 220
+{
+	Offset 22, -65
+	Patch "C6S3J0", 0, 0
+}
+Sprite "CSK3B0", 178, 220
+{
+	Offset 32, -56
+	Patch "C4S3Q0", 0, 0
+}
+Sprite "CSK3C0", 178, 220
+{
+	Offset 44, -42
+	Patch "C4S3P0", 0, 0
+}
+Sprite "CSK3D0", 162, 135
+{
+	Offset 21, -90
+	Patch "C4S3N0", 0, 0
+}
+Sprite "CSK3E0", 162, 135
+{
+	Offset 30, -100
+	Patch "C4S3N0", 0, 0
+}
+Sprite "CSK4A0", 178, 220
+{
+	Offset 22, -65
+	Patch "C4S4U0", 0, 0
+}
+Sprite "CSK4B0", 178, 220
+{
+	Offset 32, -56
+	Patch "C4S4Q0", 0, 0
+}
+Sprite "CSK4C0", 178, 220
+{
+	Offset 44, -42
+	Patch "C4S4P0", 0, 0
+}
+Sprite "CSK4D0", 162, 135
+{
+	Offset 21, -90
+	Patch "C4S4N0", 0, 0
+}
+Sprite "CSK4E0", 162, 135
+{
+	Offset 30, -100
+	Patch "C4S4N0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/LeftAttack
+Sprite "C5S1B0", 180, 135
+{
+	Offset -169, -55
+	Patch "C5S1A0", 0, 0
+}
+Sprite "C5S1H0", 162, 135
+{
+	Offset 28, -78
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C5S1I0", 162, 135
+{
+	Offset 46, -87
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C5S1J0", 162, 135
+{
+	Offset 54, -92
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C5S1K0", 162, 135
+{
+	Offset 84, -106
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C5S1N0", 162, 135
+{
+	Offset -45, -56
+	Patch "C5S1M0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/LeftAttack/Blue
+Sprite "C5S3B0", 180, 135
+{
+	Offset -169, -55
+	Patch "C5S3A0", 0, 0
+}
+Sprite "C5S3H0", 162, 135
+{
+	Offset 28, -77
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C5S3I0", 162, 135
+{
+	Offset 46, -87
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C5S3J0", 162, 135
+{
+	Offset 54, -92
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C5S3K0", 162, 135
+{
+	Offset 84, -106
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C5S3N0", 162, 135
+{
+	Offset -43, -56
+	Patch "C5S3L0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/LeftAttack/Green
+Sprite "C5S4B0", 180, 135
+{
+	Offset -169, -55
+	Patch "C5S4A0", 0, 0
+}
+Sprite "C5S4H0", 162, 135
+{
+	Offset 28, -78
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C5S4I0", 162, 135
+{
+	Offset 46, -87
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C5S4J0", 162, 135
+{
+	Offset 54, -92
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C5S4K0", 162, 135
+{
+	Offset 84, -106
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C5S4N0", 162, 135
+{
+	Offset -43, -56
+	Patch "C5S4L0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/LeftAttack/Red
+Sprite "C5S2B0", 180, 135
+{
+	Offset -169, -55
+	Patch "C5S2A0", 0, 0
+}
+Sprite "C5S2G0", 162, 135
+{
+	Offset 4, -66
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C5S2H0", 162, 135
+{
+	Offset 28, -77
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C5S2I0", 162, 135
+{
+	Offset 46, -87
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C5S2J0", 162, 135
+{
+	Offset 54, -92
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C5S2K0", 162, 135
+{
+	Offset 84, -106
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C5S2N0", 162, 135
+{
+	Offset -43, -56
+	Patch "C5S2M0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Ready
+Sprite "SAWGA0", 300, 277
+{
+	Offset 45, -55
+	Patch "C6S1J0", 0, 0
+}
+Sprite "SAWGB0", 300, 277
+{
+	Offset 45, -56
+	Patch "C6S1J0", 0, 0
+}
+Sprite "SAWGD0", 300, 277
+{
+	Offset 45, -58
+	Patch "SAWGC0", 0, 0
+}
+Sprite "SAWGE0", 300, 277
+{
+	Offset 45, -59
+	Patch "C6S1J0", 0, 0
+}
+Sprite "SAWGF0", 300, 277
+{
+	Offset 45, -60
+	Patch "C6S1J0", 0, 0
+}
+Sprite "SAWGG0", 300, 277
+{
+	Offset 45, -61
+	Patch "SAWGC0", 0, 0
+}
+Sprite "SAWGH0", 300, 277
+{
+	Offset 45, -61
+	Patch "C6S1J0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Ready/Blue
+Sprite "SAW3A0", 300, 277
+{
+	Offset 45, -55
+	Patch "C7S3A0", 0, 0
+}
+Sprite "SAW3B0", 300, 277
+{
+	Offset 45, -56
+	Patch "C7S3A0", 0, 0
+}
+Sprite "SAW3D0", 300, 277
+{
+	Offset 45, -58
+	Patch "SAW3C0", 0, 0
+}
+Sprite "SAW3E0", 300, 277
+{
+	Offset 45, -59
+	Patch "C7S3A0", 0, 0
+}
+Sprite "SAW3F0", 300, 277
+{
+	Offset 45, -60
+	Patch "C7S3A0", 0, 0
+}
+Sprite "SAW3G0", 300, 277
+{
+	Offset 45, -61
+	Patch "SAW3C0", 0, 0
+}
+Sprite "SAW3H0", 300, 277
+{
+	Offset 45, -61
+	Patch "C7S3A0", 0, 0
+}
+Sprite "SSW3B0", 162, 230
+{
+	Offset -5, -54
+	Patch "SSW3A0", 0, 0
+}
+Sprite "SSW3C0", 162, 230
+{
+	Offset -6, -56
+	Patch "SSW3A0", 0, 0
+}
+Sprite "SSW3K0", 162, 230
+{
+	Offset -6, -91
+	Patch "SSW3H0", 0, 0
+}
+Sprite "SSW3L0", 162, 230
+{
+	Offset -5, -92
+	Patch "SSW3I0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Ready/Green
+Sprite "SAW4A0", 300, 277
+{
+	Offset 45, -55
+	Patch "C7S4A0", 0, 0
+}
+Sprite "SAW4B0", 300, 277
+{
+	Offset 45, -56
+	Patch "C7S4A0", 0, 0
+}
+Sprite "SAW4D0", 300, 277
+{
+	Offset 45, -58
+	Patch "SAW4C0", 0, 0
+}
+Sprite "SAW4E0", 300, 277
+{
+	Offset 45, -59
+	Patch "C7S4A0", 0, 0
+}
+Sprite "SAW4F0", 300, 277
+{
+	Offset 45, -60
+	Patch "C7S4A0", 0, 0
+}
+Sprite "SAW4G0", 300, 277
+{
+	Offset 45, -61
+	Patch "SAW4C0", 0, 0
+}
+Sprite "SAW4H0", 300, 277
+{
+	Offset 45, -61
+	Patch "C7S4A0", 0, 0
+}
+Sprite "SSW4B0", 162, 230
+{
+	Offset -5, -54
+	Patch "SSW4A0", 0, 0
+}
+Sprite "SSW4C0", 162, 230
+{
+	Offset -6, -56
+	Patch "SSW4A0", 0, 0
+}
+Sprite "SSW4K0", 162, 230
+{
+	Offset -6, -91
+	Patch "SSW4H0", 0, 0
+}
+Sprite "SSW4L0", 162, 230
+{
+	Offset -5, -92
+	Patch "SSW4I0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Ready/Red
+Sprite "SAW2A0", 300, 277
+{
+	Offset 45, -55
+	Patch "C7S2A0", 0, 0
+}
+Sprite "SAW2B0", 300, 277
+{
+	Offset 45, -56
+	Patch "C7S2A0", 0, 0
+}
+Sprite "SAW2D0", 300, 277
+{
+	Offset 45, -58
+	Patch "SAW2C0", 0, 0
+}
+Sprite "SAW2E0", 300, 277
+{
+	Offset 45, -59
+	Patch "C7S2A0", 0, 0
+}
+Sprite "SAW2F0", 300, 277
+{
+	Offset 45, -60
+	Patch "C7S2A0", 0, 0
+}
+Sprite "SAW2G0", 300, 277
+{
+	Offset 45, -61
+	Patch "SAW2C0", 0, 0
+}
+Sprite "SAW2H0", 300, 277
+{
+	Offset 45, -61
+	Patch "C7S2A0", 0, 0
+}
+Sprite "SSW2B0", 162, 230
+{
+	Offset -5, -54
+	Patch "SSW2A0", 0, 0
+}
+Sprite "SSW2C0", 162, 230
+{
+	Offset -6, -56
+	Patch "SSW2A0", 0, 0
+}
+Sprite "SSW2K0", 162, 230
+{
+	Offset -6, -91
+	Patch "SSW2H0", 0, 0
+}
+Sprite "SSW2L0", 162, 230
+{
+	Offset -5, -92
+	Patch "SSW2I0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/RightAttack
+Sprite "C4S1O0", 162, 135
+{
+	Offset -62, -117
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C4S1R0", 162, 135
+{
+	Offset 59, -134
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C4S1S0", 162, 135
+{
+	Offset 25, -110
+	Patch "C4S1N0", 0, 0
+}
+Sprite "C4S1T0", 178, 220
+{
+	Offset 52, -52
+	Patch "C4S1P0", 0, 0
+}
+Sprite "C4S1U0", 178, 220
+{
+	Offset 37, -45
+	Patch "C4S1Q0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/RightAttack/Blue
+Sprite "C4S3O0", 162, 135
+{
+	Offset -62, -117
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C4S3R0", 162, 135
+{
+	Offset 59, -134
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C4S3S0", 162, 135
+{
+	Offset 25, -110
+	Patch "C4S3N0", 0, 0
+}
+Sprite "C4S3T0", 178, 220
+{
+	Offset 52, -52
+	Patch "C4S3P0", 0, 0
+}
+Sprite "C4S3U0", 178, 220
+{
+	Offset 37, -45
+	Patch "C4S3Q0", 0, 0
+}
+Sprite "CSS3P0", 178, 220
+{
+	Offset -8, -71
+	Patch "C4S3P0", 0, 0
+}
+Sprite "CSS3Q0", 178, 220
+{
+	Offset -5, -54
+	Patch "C4S3Q0", 0, 0
+}
+Sprite "CSS3T0", 178, 220
+{
+	Offset 52, -52
+	Patch "C4S3P0", 0, 0
+}
+Sprite "CSS3U0", 178, 220
+{
+	Offset 37, -45
+	Patch "C4S3Q0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/RightAttack/Green
+Sprite "C4S4E0", 774, 225
+{
+	Offset 131, -23
+	Patch "C4S4D0", 0, 0
+}
+Sprite "C4S4O0", 162, 135
+{
+	Offset -62, -117
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C4S4R0", 162, 135
+{
+	Offset 59, -134
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C4S4S0", 162, 135
+{
+	Offset 25, -110
+	Patch "C4S4N0", 0, 0
+}
+Sprite "C4S4T0", 178, 220
+{
+	Offset 52, -52
+	Patch "C4S4Q0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/RightAttack/Red
+Sprite "C4S2E0", 774, 225
+{
+	Offset 126, -19
+	Patch "C4S2D0", 0, 0
+}
+Sprite "C4S2O0", 162, 135
+{
+	Offset -65, -116
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C4S2R0", 162, 135
+{
+	Offset 56, -134
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C4S2S0", 162, 135
+{
+	Offset 25, -110
+	Patch "C4S2N0", 0, 0
+}
+Sprite "C4S2T0", 178, 220
+{
+	Offset 50, -47
+	Patch "C4S2P0", 0, 0
+}
+Sprite "C4S2U0", 178, 220
+{
+	Offset 36, -46
+	Patch "C4S2Q0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Start
+Sprite "SAWSW0", 320, 168
+{
+	Offset 36, -36
+	Patch "SAWSA0", 0, 0
+}
+Sprite "SAWSX0", 320, 168
+{
+	Offset 22, -27
+	Patch "SAWSA0", 0, 0
+}
+Sprite "SAWSY0", 320, 168
+{
+	Offset 9, -14
+	Patch "SAWSA0", 0, 0
+}
+Sprite "SAWSZ0", 320, 168
+{
+	Offset 3, -4
+	Patch "SAWSA0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Start/Blue
+Sprite "S2WSY0", 320, 168
+{
+	Offset 9, -14
+	Patch "S2WSX0", 0, 0
+}
+Sprite "S2WSZ0", 320, 168
+{
+	Offset 36, -36
+	Patch "S2WSX0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Start/Green
+Sprite "S3WSX0", 320, 168
+{
+	Offset 22, -22
+	Patch "S3WSW0", 0, 0
+}
+Sprite "S3WSY0", 320, 168
+{
+	Offset 9, -14
+	Patch "S3WSW0", 0, 0
+}
+Sprite "S3WSZ0", 320, 168
+{
+	Offset 3, -4
+	Patch "S3WSW0", 0, 0
+}
+
+// WEAPONS/Slot 1/Chainsaw/Start/Red
+Sprite "S1WSX0", 320, 168
+{
+	Offset 22, -22
+	Patch "S1WSW0", 0, 0
+}
+Sprite "S1WSY0", 320, 168
+{
+	Offset 9, -14
+	Patch "S1WSW0", 0, 0
+}
+Sprite "S1WSZ0", 320, 168
+{
+	Offset 3, -4
+	Patch "S1WSW0", 0, 0
+}
