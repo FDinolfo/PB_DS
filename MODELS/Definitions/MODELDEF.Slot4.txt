@@ -8,15 +8,6 @@ Model PB_DMR
 	Frameindex VIFL A 0 0
 }
 
-Model PB_HDMRUpgrade
-{
-	Path "MODELS/PBVP/Weapons/Slot4"
-	Model 0 "HIFLA.MD3"
-	SKIN 0 "HIFLA.pal.PNG"
-	scale 1 1 1.2
-
-	Frameindex VHFL A 0 0
-}
 Model PB_HDMR
 {
 	Path "MODELS/PBVP/Weapons/Slot4"

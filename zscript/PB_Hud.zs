@@ -1222,7 +1222,7 @@ class PB_Hud_ZS : BaseStatusBar
 				switch(CPlayer.ReadyWeapon.GetClassName())
 				{
 					case 'PB_HDMR':
-						if(CheckInventory("HDMRGrenadeMode"))
+						if(PB_HDMR(CPlayer.ReadyWeapon).grenadeMode)
 						{
 							leftAmmoAmount = "PB_RocketAmmo";
 
@@ -1236,18 +1236,6 @@ class PB_Hud_ZS : BaseStatusBar
 					default:
 						break;
 				}
-						/*
-						if(CheckInventory("DualWieldingDMRs"))
-						{
-							leftAmmoAmount = "LeftDMRAmmo";
-							
-							//Left Rifle Ammo
-							PBHud_DrawImage("BARBACY3", (-90, -71), DI_SCREEN_RIGHT_BOTTOM | DI_ITEM_RIGHT_BOTTOM, playerBoxAlpha);
-							
-							PBHud_DrawBar("ABAR1", "BGBARL", IntAmmoLeft, GetMaxAmount("LeftDMRAmmo"), (-100, -72), 0, 1, DI_SCREEN_RIGHT_BOTTOM | DI_ITEM_RIGHT_BOTTOM);
-							PBHud_DrawString(mDefaultFont, Formatnumber(GetAmount("LeftDMRAmmo")), (-207, -90), DI_TEXT_ALIGN_RIGHT, Font.CR_YELLOW);
-						}
-						*/
 						/*
 							
 					case 'PB_Pistol':

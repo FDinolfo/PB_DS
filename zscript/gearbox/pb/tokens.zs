@@ -276,7 +276,11 @@ Class PB_RifleWheel : wheelinfocontainer
 		vector2 iconScale = (0.55, 0.55);
 		
 
-		if(requester.FindInventory("HDMRGrenadeMode"))
+		let rifle = PB_HDMR(requester.FindInventory("PB_HDMR"));
+		if(!rifle)
+			return;
+
+		if(rifle.grenadeMode)
 		{
 			PB_SpecialWheel_Mode rifle_grenade_off = new ("PB_SpecialWheel_Mode");
 			rifle_grenade_off.img = "graphics/pywheel/hdmr_grenade_off.png";
@@ -300,7 +304,7 @@ Class PB_RifleWheel : wheelinfocontainer
 		}
 
 
-		if(requester.FindInventory("HDMRSniperMode"))
+		if(rifle.sniperMode)
 		{
 			PB_SpecialWheel_Mode rifle_normal = new ("PB_SpecialWheel_Mode");
 			rifle_normal.img = "graphics/pywheel/hdmr_normal.png";
