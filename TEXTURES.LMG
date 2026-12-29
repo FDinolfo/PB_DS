@@ -1,0 +1,1313 @@
+// LMG: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 4/LMG/ADS Mode
+Sprite "LBA4Q0", 421, 200
+{
+	Offset 60, 32
+	Patch "LGAFA0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Fire/Micro-Missiles
+Sprite "LMMLD0", 320, 200
+{
+	Offset 0, 32
+	Patch "LMMLA0", 0, 0
+}
+Sprite "LMMLE0", 320, 200
+{
+	Offset 0, 32
+	Patch "LMMLB0", 0, 0
+}
+Sprite "LMMLP0", 320, 200
+{
+	Offset 0, 32
+	Patch "LMMLM0", 0, 0
+}
+Sprite "LMMLQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "LMMLN0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Inspect
+Sprite "LMRPB0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPA0", 0, 0
+}
+Sprite "LMRPT0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPK0", 0, 0
+}
+Sprite "LMRPU0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPL0", 0, 0
+}
+Sprite "LMRPV0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPM0", 0, 0
+}
+Sprite "LMRPW0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPN0", 0, 0
+}
+Sprite "LMRPX0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPO0", 0, 0
+}
+Sprite "LMRPY0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPP0", 0, 0
+}
+Sprite "LMRPZ0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPQ0", 0, 0
+}
+Sprite "LRP1A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPR0", 0, 0
+}
+Sprite "LRP1B0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPS0", 0, 0
+}
+Sprite "LRP1C0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPI0", 0, 0
+}
+Sprite "LRP1D0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPH0", 0, 0
+}
+Sprite "LRP1E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPG0", 0, 0
+}
+Sprite "LRP1F0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPF0", 0, 0
+}
+Sprite "LRP1G0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPE0", 0, 0
+}
+Sprite "LRP1I0", 421, 200
+{
+	Offset 31, 32
+	Patch "LMRPA0", 0, 0
+}
+Sprite "LRP1O0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP1N0", 0, 0
+}
+Sprite "LRP1P0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP1N0", 0, 0
+}
+Sprite "LRP1Q0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP1N0", 0, 0
+}
+Sprite "LRP1Y0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP1X0", 0, 0
+}
+Sprite "LRP1Z0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP1X0", 0, 0
+}
+Sprite "LRP2P0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP2O0", 0, 0
+}
+Sprite "LRP2Q0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP2O0", 0, 0
+}
+Sprite "LRP2X0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP2W0", 0, 0
+}
+Sprite "LRP2Y0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP2W0", 0, 0
+}
+Sprite "LRP2Z0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP2W0", 0, 0
+}
+Sprite "LRP3A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP2W0", 0, 0
+}
+Sprite "LRP3E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP3D0", 0, 0
+}
+Sprite "LRP3F0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP3D0", 0, 0
+}
+Sprite "LRP3G0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP3D0", 0, 0
+}
+Sprite "LRP3K0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP3J0", 0, 0
+}
+Sprite "LRP3L0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP3J0", 0, 0
+}
+Sprite "LRP3T0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP3S0", 0, 0
+}
+Sprite "LRP3U0", 421, 200
+{
+	Offset 31, 32
+	Patch "LRP3S0", 0, 0
+}
+Sprite "LRP4Y0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKB7A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Mode Switch/Bullet-Missile
+Sprite "LBS2C0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS1Y0", 0, 0
+}
+Sprite "LBS2D0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS1Z0", 0, 0
+}
+Sprite "LBS2E0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS2A0", 0, 0
+}
+Sprite "LBS2F0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS2B0", 0, 0
+}
+Sprite "LBS2N0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS2M0", 0, 0
+}
+Sprite "LBS2O0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS2M0", 0, 0
+}
+Sprite "LBS3N0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS3M0", 0, 0
+}
+Sprite "LBS3O0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS3M0", 0, 0
+}
+Sprite "LBS3P0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS3M0", 0, 0
+}
+Sprite "LBS3W0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS3V0", 0, 0
+}
+Sprite "LBS3X0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS3V0", 0, 0
+}
+Sprite "LBS4A0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS3V0", 0, 0
+}
+Sprite "LBS4F0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS4E0", 0, 0
+}
+Sprite "LBS4L0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS4K0", 0, 0
+}
+Sprite "LBS4M0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS4K0", 0, 0
+}
+Sprite "LBS4U0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS4T0", 0, 0
+}
+Sprite "LBS4V0", 591, 300
+{
+	Offset 116, 119
+	Patch "LBS4T0", 0, 0
+}
+Sprite "LBS5B0", 591, 300
+{
+	Offset 116, 132
+	Patch "LBS1C0", 0, 0
+}
+Sprite "LBS5C0", 591, 300
+{
+	Offset 116, 132
+	Patch "LBS1B0", 0, 0
+}
+Sprite "LBS5D0", 591, 300
+{
+	Offset 116, 132
+	Patch "LBS1A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Mode Switch/Missile-Bullet
+Sprite "LMS2C0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS1Y0", 0, 0
+}
+Sprite "LMS2D0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS1Z0", 0, 0
+}
+Sprite "LMS2E0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS2A0", 0, 0
+}
+Sprite "LMS2F0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS2B0", 0, 0
+}
+Sprite "LMS2N0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS2M0", 0, 0
+}
+Sprite "LMS2O0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS2M0", 0, 0
+}
+Sprite "LMS3N0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS3M0", 0, 0
+}
+Sprite "LMS3O0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS3M0", 0, 0
+}
+Sprite "LMS3P0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS3M0", 0, 0
+}
+Sprite "LMS4B0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS4A0", 0, 0
+}
+Sprite "LMS4C0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS4A0", 0, 0
+}
+Sprite "LMS4D0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS4A0", 0, 0
+}
+Sprite "LMS4E0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS4A0", 0, 0
+}
+Sprite "LMS4M0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS4L0", 0, 0
+}
+Sprite "LMS4N0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS4L0", 0, 0
+}
+Sprite "LMS4O0", 591, 300
+{
+	Offset 116, 119
+	Patch "LMS4L0", 0, 0
+}
+Sprite "LMS4U0", 591, 300
+{
+	Offset 116, 132
+	Patch "LMS1C0", 0, 0
+}
+Sprite "LMS4V0", 591, 300
+{
+	Offset 116, 132
+	Patch "LMS1B0", 0, 0
+}
+Sprite "LMS4W0", 591, 300
+{
+	Offset 116, 132
+	Patch "LMS1A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Rechamber/Bullet
+Sprite "RELBG0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELBF0", 0, 0
+}
+Sprite "RELBH0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELBF0", 0, 0
+}
+Sprite "RELBN0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELBM0", 0, 0
+}
+Sprite "RELBO0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELBM0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Rechamber/Bullet/Overlay/5
+Sprite "R5LBG0", 320, 168
+{
+	Offset -9, 0
+	Patch "R4LBG0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Rechamber/Bullet/Overlay/8
+Sprite "R8LBA0", 320, 168
+{
+	Offset -9, 0
+	Patch "R7LBA0", 0, 0
+}
+Sprite "R8LBB0", 320, 168
+{
+	Offset -9, 0
+	Patch "R7LBB0", 0, 0
+}
+Sprite "R8LBC0", 320, 168
+{
+	Offset -9, 0
+	Patch "R7LBC0", 0, 0
+}
+Sprite "R8LBD0", 320, 168
+{
+	Offset -9, 0
+	Patch "R7LBD0", 0, 0
+}
+Sprite "R8LBE0", 320, 168
+{
+	Offset -9, 0
+	Patch "R7LBE0", 0, 0
+}
+Sprite "R8LBF0", 320, 168
+{
+	Offset -9, 0
+	Patch "R7LBF0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Rechamber/Rocket
+Sprite "RELMG0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELMF0", 0, 0
+}
+Sprite "RELMH0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELMF0", 0, 0
+}
+Sprite "RELMN0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELMM0", 0, 0
+}
+Sprite "RELMO0", 320, 168
+{
+	Offset -9, 0
+	Patch "RELMM0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Rechamber/Rocket/Overlay/7
+Sprite "R7LMA0", 320, 168
+{
+	Offset -9, 0
+	Patch "R6LMA0", 0, 0
+}
+Sprite "R7LMB0", 320, 168
+{
+	Offset -9, 0
+	Patch "R6LMB0", 0, 0
+}
+Sprite "R7LMC0", 320, 168
+{
+	Offset -9, 0
+	Patch "R6LMC0", 0, 0
+}
+Sprite "R7LMD0", 320, 168
+{
+	Offset -9, 0
+	Patch "R6LMD0", 0, 0
+}
+Sprite "R7LME0", 320, 168
+{
+	Offset -9, 0
+	Patch "R6LME0", 0, 0
+}
+Sprite "R7LMF0", 320, 168
+{
+	Offset -9, 0
+	Patch "R6LMF0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Bullet/Standard
+Sprite "LBR1G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR1F0", 0, 0
+}
+Sprite "LBR1H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR1F0", 0, 0
+}
+Sprite "LBR1Q0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR1P0", 0, 0
+}
+Sprite "LBR1R0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR1P0", 0, 0
+}
+Sprite "LBR1Y0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR1X0", 0, 0
+}
+Sprite "LBR1Z0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR1W0", 0, 0
+}
+Sprite "LBR2B0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2A0", 0, 0
+}
+Sprite "LBR2C0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2A0", 0, 0
+}
+Sprite "LBR2D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2A0", 0, 0
+}
+Sprite "LBR2J0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2I0", 0, 0
+}
+Sprite "LBR2K0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2I0", 0, 0
+}
+Sprite "LBR2L0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2I0", 0, 0
+}
+Sprite "LBR2M0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2I0", 0, 0
+}
+Sprite "LBR2N0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2I0", 0, 0
+}
+Sprite "LBR2T0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2S0", 0, 0
+}
+Sprite "LBR2U0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2S0", 0, 0
+}
+Sprite "LBR2X0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2W0", 0, 0
+}
+Sprite "LBR2Y0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2W0", 0, 0
+}
+Sprite "LBR2Z0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2W0", 0, 0
+}
+Sprite "LBR3A0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR2S0", 0, 0
+}
+Sprite "LBR3C0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR3B0", 0, 0
+}
+Sprite "LBR3D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR3B0", 0, 0
+}
+Sprite "LBR3H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR3G0", 0, 0
+}
+Sprite "LBR3I0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR3G0", 0, 0
+}
+Sprite "LBR3J0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR3G0", 0, 0
+}
+Sprite "LBR4L0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR4K0", 0, 0
+}
+Sprite "LBR4M0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR4K0", 0, 0
+}
+Sprite "LBR4N0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBR4K0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Bullet/Standard/Overlay/4
+Sprite "LB41H0", 320, 168
+{
+	Offset -9, -1
+	Patch "LB41G0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Bullet/Standard/Overlay/5
+Sprite "LB51H0", 320, 168
+{
+	Offset -9, -1
+	Patch "LB51G0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Bullet/Standard/Overlay/6
+Sprite "LB61H0", 320, 168
+{
+	Offset -9, -1
+	Patch "LB61G0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Bullet/Standard/Overlay/7
+Sprite "LB71H0", 320, 168
+{
+	Offset -9, -1
+	Patch "LB71G0", 0, 0
+}
+Sprite "LB71P0", 320, 168
+{
+	Offset -9, 0
+	Patch "LB71N0", 0, 0
+}
+Sprite "LB72D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LB61U0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Bullet/Standard/Overlay/2
+Sprite "LLB2D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1D0", 0, 0
+}
+Sprite "LLB2E0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1E0", 0, 0
+}
+Sprite "LLB2F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLB2G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLB2H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Bullet/Standard/Overlay/3
+Sprite "LLB3D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1D0", 0, 0
+}
+Sprite "LLB3E0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1E0", 0, 0
+}
+Sprite "LLB3F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLB3G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLB3H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Bullet/Standard/Overlay/4
+Sprite "LLB4F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLB4G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLB4H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Bullet/Standard/Overlay/5
+Sprite "LLB5E0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB4E0", 0, 0
+}
+Sprite "LLB5F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLB5G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLB5H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Bullet/Standard/Overlay/6
+Sprite "LLB6F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLB6G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLB6H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Bullet/Standard/Overlay/7
+Sprite "LLB7F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLB7G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLB7H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Mode Switch/Rocket - Bullet
+Sprite "LLMBP0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLBUP0", 0, 0
+}
+Sprite "LLMBQ0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLBUQ0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Rocket/Standard
+Sprite "LLMUP0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLBMP0", 0, 0
+}
+Sprite "LLMUQ0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLBMQ0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Rocket/Standard/Overlay/1
+Sprite "LLM1E0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1E0", 0, 0
+}
+Sprite "LLM1F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLM1G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLM1H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Rocket/Standard/Overlay/2
+Sprite "LLM2D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLM1D0", 0, 0
+}
+Sprite "LLM2E0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1E0", 0, 0
+}
+Sprite "LLM2F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLM2G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLM2H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Rocket/Standard/Overlay/3
+Sprite "LLM3E0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1E0", 0, 0
+}
+Sprite "LLM3F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLM3G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLM3H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Rocket/Standard/Overlay/4
+Sprite "LLM4E0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1E0", 0, 0
+}
+Sprite "LLM4F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLM4G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLM4H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Rocket/Standard/Overlay/5
+Sprite "LLM5F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLM5G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLM5H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Less than 7 or 6/Rocket/Standard/Overlay/6
+Sprite "LLM6F0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1F0", 0, 0
+}
+Sprite "LLM6G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1G0", 0, 0
+}
+Sprite "LLM6H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LLB1H0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Mode Switch/Bullets - Rocket
+Sprite "LBMRM0", 320, 168
+{
+	Offset -9, 0
+	Patch "LBMRK0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Mode Switch/Rocket - Bullet
+Sprite "LRMRL0", 320, 168
+{
+	Offset -9, 0
+	Patch "LRMRJ0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Rocket/Standard
+Sprite "LMR1G0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR1F0", 0, 0
+}
+Sprite "LMR1H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR1F0", 0, 0
+}
+Sprite "LMR1Q0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR1P0", 0, 0
+}
+Sprite "LMR1R0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR1P0", 0, 0
+}
+Sprite "LMR1Y0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR1X0", 0, 0
+}
+Sprite "LMR1Z0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR1W0", 0, 0
+}
+Sprite "LMR2B0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2A0", 0, 0
+}
+Sprite "LMR2C0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2A0", 0, 0
+}
+Sprite "LMR2D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2A0", 0, 0
+}
+Sprite "LMR2J0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2I0", 0, 0
+}
+Sprite "LMR2K0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2I0", 0, 0
+}
+Sprite "LMR2L0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2I0", 0, 0
+}
+Sprite "LMR2M0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2I0", 0, 0
+}
+Sprite "LMR2N0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2I0", 0, 0
+}
+Sprite "LMR2T0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2S0", 0, 0
+}
+Sprite "LMR2U0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2S0", 0, 0
+}
+Sprite "LMR2X0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2W0", 0, 0
+}
+Sprite "LMR2Y0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2W0", 0, 0
+}
+Sprite "LMR2Z0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2W0", 0, 0
+}
+Sprite "LMR3A0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR2S0", 0, 0
+}
+Sprite "LMR3C0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR3B0", 0, 0
+}
+Sprite "LMR3D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR3B0", 0, 0
+}
+Sprite "LMR3H0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR3G0", 0, 0
+}
+Sprite "LMR3I0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR3G0", 0, 0
+}
+Sprite "LMR3J0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR3G0", 0, 0
+}
+Sprite "LMR4L0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR4K0", 0, 0
+}
+Sprite "LMR4M0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR4K0", 0, 0
+}
+Sprite "LMR4N0", 320, 168
+{
+	Offset -9, 0
+	Patch "LMR4K0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Rocket/Standard/Overlay/4
+Sprite "LM41H0", 320, 168
+{
+	Offset -9, -1
+	Patch "LM41G0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Rocket/Standard/Overlay/5
+Sprite "LM51H0", 320, 168
+{
+	Offset -9, -1
+	Patch "LM51G0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Reloading/Rocket/Standard/Overlay/6
+Sprite "LM61H0", 320, 168
+{
+	Offset -9, -1
+	Patch "LM61G0", 0, 0
+}
+Sprite "LM61P0", 320, 168
+{
+	Offset -9, 0
+	Patch "LM61N0", 0, 0
+}
+Sprite "LM62C0", 320, 168
+{
+	Offset -9, 0
+	Patch "LM51S0", 0, 0
+}
+Sprite "LM62D0", 320, 168
+{
+	Offset -9, 0
+	Patch "LM51T0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/BULLET/3
+Sprite "LSB3E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKB3A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/BULLET/4
+Sprite "LSB4A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSB3A0", 0, 0
+}
+Sprite "LSB4E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKB4A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/BULLET/5
+Sprite "LSB5A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSB3A0", 0, 0
+}
+Sprite "LSB5E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKB5A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/BULLET/6
+Sprite "LSB6A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSB3A0", 0, 0
+}
+Sprite "LSB6B0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSB5B0", 0, 0
+}
+Sprite "LSB6E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKB6A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/BULLET/7
+Sprite "LSB7A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSB3A0", 0, 0
+}
+Sprite "LSB7B0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSB5B0", 0, 0
+}
+Sprite "LSB7E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKB7A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/ROCKET/3
+Sprite "LSM3E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKM3A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/ROCKET/4
+Sprite "LSM4A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSM3A0", 0, 0
+}
+Sprite "LSM4E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKM4A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/ROCKET/5
+Sprite "LSM5A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSM3A0", 0, 0
+}
+Sprite "LSM5B0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSM4B0", 0, 0
+}
+Sprite "LSM5E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKM5A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/ROCKET/6
+Sprite "LSM6A0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSM3A0", 0, 0
+}
+Sprite "LSM6B0", 421, 200
+{
+	Offset 31, 32
+	Patch "LSM4B0", 0, 0
+}
+Sprite "LSM6E0", 421, 200
+{
+	Offset 31, 32
+	Patch "LKM6A0", 0, 0
+}
+
+// WEAPONS/Slot 4/LMG/Select/Unloaded
+Sprite "LUSMA0", 320, 168
+{
+	Offset -9, 0
+	Patch "LUSBA0", 0, 0
+}
+Sprite "LUSMB0", 320, 168
+{
+	Offset -9, 0
+	Patch "LUSBB0", 0, 0
+}
+Sprite "LUSMC0", 320, 168
+{
+	Offset -9, 0
+	Patch "LUSBC0", 0, 0
+}
