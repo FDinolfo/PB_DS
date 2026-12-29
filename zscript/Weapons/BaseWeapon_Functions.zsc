@@ -2034,6 +2034,9 @@ extend class PB_WeaponBase
 	
 	action string PB_GetCurrentRocketMode()
 	{
+		// Only WeaponRespect sets the first mode, and it is skipped for weapons owned at map entry.
+		if (invoker.rocketLauncherMode == "")
+			return "Standard";
 		return invoker.rocketLauncherMode;
 	}
 	
