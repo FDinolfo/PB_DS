@@ -1,0 +1,828 @@
+// Heavy DMR: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 4/DMR/HDMR/FireGrenade/Normal
+Sprite "H1F3Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1K0", 0, 0
+}
+Sprite "H1F3V0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1P0", 0, 0
+}
+Sprite "H1F3W0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1Q0", 0, 0
+}
+Sprite "H1F3X0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1R0", 0, 0
+}
+Sprite "H1F3Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1S0", 0, 0
+}
+Sprite "H1F4A0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1U0", 0, 0
+}
+Sprite "H1F4D0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1X0", 0, 0
+}
+Sprite "H1F4E0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1Y0", 0, 0
+}
+Sprite "H1F4F0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F1Z0", 0, 0
+}
+Sprite "H1F4G0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2A0", 0, 0
+}
+Sprite "H1F4H0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2B0", 0, 0
+}
+Sprite "H1F4I0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2C0", 0, 0
+}
+Sprite "H1F4J0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2D0", 0, 0
+}
+Sprite "H1F4K0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2E0", 0, 0
+}
+Sprite "H1F4L0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2F0", 0, 0
+}
+Sprite "H1F4M0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2G0", 0, 0
+}
+Sprite "H1F4N0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2H0", 0, 0
+}
+Sprite "H1F4O0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2I0", 0, 0
+}
+Sprite "H1F4P0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2J0", 0, 0
+}
+Sprite "H1F4Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2K0", 0, 0
+}
+Sprite "H1F4R0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2L0", 0, 0
+}
+Sprite "H1F4S0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2M0", 0, 0
+}
+Sprite "H1F4T0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2N0", 0, 0
+}
+Sprite "H1F4U0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2O0", 0, 0
+}
+Sprite "H1F4V0", 427, 200
+{
+	Offset 53, 32
+	Patch "R6F2P0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/HDMR/ModeSwap
+Sprite "H2F2W0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8N0", 0, 0
+}
+Sprite "H2F2X0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8O0", 0, 0
+}
+Sprite "H2F2Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8P0", 0, 0
+}
+Sprite "H2F2Z0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8Q0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/HDMR/ModeSwap/SniperToNormal
+Sprite "H4F2U0", 427, 200
+{
+	Offset 53, 32
+	Patch "H2F2U0", 0, 0
+}
+Sprite "H4F2V0", 427, 200
+{
+	Offset 53, 32
+	Patch "H2F2V0", 0, 0
+}
+Sprite "H4F2W0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8N0", 0, 0
+}
+Sprite "H4F2X0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8O0", 0, 0
+}
+Sprite "H4F2Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8P0", 0, 0
+}
+Sprite "H4F2Z0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8Q0", 0, 0
+}
+Sprite "H4F3B0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8S0", 0, 0
+}
+Sprite "H4F3C0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8T0", 0, 0
+}
+Sprite "H4F3D0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8U0", 0, 0
+}
+Sprite "H4F3F0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8W0", 0, 0
+}
+Sprite "H4F3G0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8X0", 0, 0
+}
+Sprite "H4F3H0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F8Y0", 0, 0
+}
+Sprite "H4F3J0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F9A0", 0, 0
+}
+Sprite "H4F3K0", 427, 200
+{
+	Offset 53, 32
+	Patch "R5F9B0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/HDMR/Reload/FromUnloaded
+Sprite "H0F9A0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5A0", 0, 0
+}
+Sprite "H0F9B0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5B0", 0, 0
+}
+Sprite "H0F9C0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5C0", 0, 0
+}
+Sprite "H0F9D0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5D0", 0, 0
+}
+Sprite "H0F9E0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5E0", 0, 0
+}
+Sprite "H0F9F0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5F0", 0, 0
+}
+Sprite "H0F9G0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5G0", 0, 0
+}
+Sprite "H0F9R0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6F0", 0, 0
+}
+Sprite "H0F9S0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6G0", 0, 0
+}
+Sprite "H0F9T0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6H0", 0, 0
+}
+Sprite "H0F9U0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6I0", 0, 0
+}
+Sprite "H0F9V0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6J0", 0, 0
+}
+Sprite "H0F9W0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6K0", 0, 0
+}
+Sprite "H0F9X0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6L0", 0, 0
+}
+Sprite "H0F9Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F6M0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/HDMR/Reload/SniperReload
+Sprite "H5F0V0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1E0", 0, 0
+}
+Sprite "H5F0W0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1F0", 0, 0
+}
+Sprite "H5F0X0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1G0", 0, 0
+}
+Sprite "H5F0Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1H0", 0, 0
+}
+Sprite "H5F0Z0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1I0", 0, 0
+}
+Sprite "H5F1A0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1J0", 0, 0
+}
+Sprite "H5F1B0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1K0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/HDMR/Reload/SniperReload/FromUnloadedSniper
+Sprite "H5F4R0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1F0", 0, 0
+}
+Sprite "H5F4S0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1G0", 0, 0
+}
+Sprite "H5F4T0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1H0", 0, 0
+}
+Sprite "H5F4U0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1I0", 0, 0
+}
+Sprite "H5F4V0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1J0", 0, 0
+}
+Sprite "H5F4W0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1K0", 0, 0
+}
+Sprite "H5F4X0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1L0", 0, 0
+}
+Sprite "H5F4Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F1M0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/HDMR/Unload
+Sprite "H94FA0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5A0", 0, 0
+}
+Sprite "H94FB0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5B0", 0, 0
+}
+Sprite "H94FC0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5C0", 0, 0
+}
+Sprite "H94FD0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5D0", 0, 0
+}
+Sprite "H94FE0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5E0", 0, 0
+}
+Sprite "H94FF0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5F0", 0, 0
+}
+Sprite "H94FG0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5G0", 0, 0
+}
+Sprite "H94FH0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5H0", 0, 0
+}
+Sprite "H94FI0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5I0", 0, 0
+}
+Sprite "H94FJ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5J0", 0, 0
+}
+Sprite "H94FK0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5K0", 0, 0
+}
+Sprite "H94FL0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5L0", 0, 0
+}
+Sprite "H94FM0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5M0", 0, 0
+}
+Sprite "H94FN0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5N0", 0, 0
+}
+Sprite "H94FO0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5O0", 0, 0
+}
+Sprite "H94FP0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5P0", 0, 0
+}
+Sprite "H94FQ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5Q0", 0, 0
+}
+Sprite "H94FR0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5R0", 0, 0
+}
+Sprite "H94FS0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5S0", 0, 0
+}
+Sprite "H94FT0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5T0", 0, 0
+}
+Sprite "H94FU0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5U0", 0, 0
+}
+Sprite "H94FV0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F5V0", 0, 0
+}
+Sprite "H95FF0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8B0", 0, 0
+}
+Sprite "H95FG0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8C0", 0, 0
+}
+Sprite "H95FH0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8D0", 0, 0
+}
+Sprite "H95FI0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8E0", 0, 0
+}
+Sprite "H95FJ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8F0", 0, 0
+}
+Sprite "H95FK0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8G0", 0, 0
+}
+Sprite "H95FL0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8H0", 0, 0
+}
+Sprite "H95FM0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8I0", 0, 0
+}
+Sprite "H95FN0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8J0", 0, 0
+}
+Sprite "H95FO0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8K0", 0, 0
+}
+Sprite "H95FP0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8L0", 0, 0
+}
+Sprite "H95FQ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8M0", 0, 0
+}
+Sprite "H95FR0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8N0", 0, 0
+}
+Sprite "H95FS0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8O0", 0, 0
+}
+Sprite "H95FT0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8P0", 0, 0
+}
+Sprite "H95FU0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8Q0", 0, 0
+}
+Sprite "H95FV0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8R0", 0, 0
+}
+Sprite "H95FW0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8S0", 0, 0
+}
+Sprite "H95FX0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8T0", 0, 0
+}
+Sprite "H95FY0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8U0", 0, 0
+}
+Sprite "H95FZ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H0F8V0", 0, 0
+}
+Sprite "H96FA0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0A0", 0, 0
+}
+Sprite "H96FB0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0B0", 0, 0
+}
+Sprite "H96FC0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0C0", 0, 0
+}
+Sprite "H96FF0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0F0", 0, 0
+}
+Sprite "H96FG0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0G0", 0, 0
+}
+Sprite "H96FH0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0H0", 0, 0
+}
+Sprite "H96FI0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0I0", 0, 0
+}
+Sprite "H96FJ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0J0", 0, 0
+}
+Sprite "H96FK0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0K0", 0, 0
+}
+Sprite "H96FL0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0L0", 0, 0
+}
+Sprite "H96FM0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0M0", 0, 0
+}
+Sprite "H96FN0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0N0", 0, 0
+}
+Sprite "H96FO0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0O0", 0, 0
+}
+Sprite "H96FP0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0P0", 0, 0
+}
+Sprite "H96FR0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0R0", 0, 0
+}
+Sprite "H96FS0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0S0", 0, 0
+}
+Sprite "H96FT0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0T0", 0, 0
+}
+Sprite "H96FU0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F0U0", 0, 0
+}
+Sprite "H96FV0", 427, 200
+{
+	Offset 53, 32
+	Patch "H4F1E0", 0, 0
+}
+Sprite "H97FF0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3B0", 0, 0
+}
+Sprite "H97FG0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3C0", 0, 0
+}
+Sprite "H97FH0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3D0", 0, 0
+}
+Sprite "H97FI0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3E0", 0, 0
+}
+Sprite "H97FJ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3F0", 0, 0
+}
+Sprite "H97FK0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3G0", 0, 0
+}
+Sprite "H97FL0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3H0", 0, 0
+}
+Sprite "H97FM0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3I0", 0, 0
+}
+Sprite "H97FN0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3J0", 0, 0
+}
+Sprite "H97FO0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3K0", 0, 0
+}
+Sprite "H97FP0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3L0", 0, 0
+}
+Sprite "H97FQ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3M0", 0, 0
+}
+Sprite "H97FR0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3N0", 0, 0
+}
+Sprite "H97FS0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3O0", 0, 0
+}
+Sprite "H97FT0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3P0", 0, 0
+}
+Sprite "H97FU0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3Q0", 0, 0
+}
+Sprite "H97FV0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3R0", 0, 0
+}
+Sprite "H97FW0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3S0", 0, 0
+}
+Sprite "H97FX0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3T0", 0, 0
+}
+Sprite "H97FY0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3U0", 0, 0
+}
+Sprite "H97FZ0", 427, 200
+{
+	Offset 53, 32
+	Patch "H5F3V0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/Kick/HDMR
+Sprite "H1F0E0", 427, 200
+{
+	Offset 53, 32
+	Patch "H1F0D0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/Kick/HDMR/Sniper
+Sprite "H6F0E0", 427, 200
+{
+	Offset 53, 32
+	Patch "H6F0D0", 0, 0
+}
+Sprite "H6F2E0", 427, 200
+{
+	Offset 53, 32
+	Patch "H6F2D0", 0, 0
+}
+
+// WEAPONS/Slot 4/DMR/Melee/HDMR
+Sprite "H1F2E0", 427, 200
+{
+	Offset 53, 32
+	Patch "H1F2D0", 0, 0
+}
