@@ -1,0 +1,1333 @@
+// Flamethrower: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 9/Flamerthrower/Mode Switch
+Sprite "FMD1R0", 400, 230
+{
+	Offset 46, 54
+	Patch "FMD1Q0", 0, 0
+}
+Sprite "FMD1U0", 400, 230
+{
+	Offset 73, 42
+	Patch "FMD1O0", 0, 0
+}
+Sprite "FMD1V0", 400, 230
+{
+	Offset 75, 41
+	Patch "FMD1O0", 0, 0
+}
+Sprite "FMD2U0", 400, 230
+{
+	Offset 73, 42
+	Patch "FMD2O0", 0, 0
+}
+Sprite "FMD2V0", 400, 230
+{
+	Offset 75, 41
+	Patch "FMD2O0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Reload
+Sprite "FRE1C0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE1B0", 0, 0
+}
+Sprite "FRE1F0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE1E0", 0, 0
+}
+Sprite "FRE1G0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE1E0", 0, 0
+}
+Sprite "FRE1J0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE1I0", 0, 0
+}
+Sprite "FRE1K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE1I0", 0, 0
+}
+Sprite "FRE1O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE1N0", 0, 0
+}
+Sprite "FRE2B0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2A0", 0, 0
+}
+Sprite "FRE2C0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2A0", 0, 0
+}
+Sprite "FRE2D0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2A0", 0, 0
+}
+Sprite "FRE2E0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2A0", 0, 0
+}
+Sprite "FRE2F0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2A0", 0, 0
+}
+Sprite "FRE2P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2O0", 0, 0
+}
+Sprite "FRE2T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2R0", 0, 0
+}
+Sprite "FRE2U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2R0", 0, 0
+}
+Sprite "FRE2V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2R0", 0, 0
+}
+Sprite "FRE2Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2X0", 0, 0
+}
+Sprite "FRE2Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE2X0", 0, 0
+}
+Sprite "FRE3D0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3C0", 0, 0
+}
+Sprite "FRE3E0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3C0", 0, 0
+}
+Sprite "FRE3H0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3G0", 0, 0
+}
+Sprite "FRE3I0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3G0", 0, 0
+}
+Sprite "FRE3J0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3G0", 0, 0
+}
+Sprite "FRE3K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3G0", 0, 0
+}
+Sprite "FRE3O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3N0", 0, 0
+}
+Sprite "FRE3P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3M0", 0, 0
+}
+Sprite "FRE3Q0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3M0", 0, 0
+}
+Sprite "FRE3R0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3M0", 0, 0
+}
+Sprite "FRE3S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE3M0", 0, 0
+}
+Sprite "FRE4C0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE4B0", 0, 0
+}
+Sprite "FRE4D0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE4B0", 0, 0
+}
+Sprite "FRE4Q0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE4N0", 0, 0
+}
+Sprite "FRE4R0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE4O0", 0, 0
+}
+Sprite "FRE4S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRE4P0", 0, 0
+}
+Sprite "FRE5W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1Q0", 0, 0
+}
+Sprite "FRE5X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1P0", 0, 0
+}
+Sprite "FRELP0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRELO0", 0, 0
+}
+Sprite "FRELQ0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRELO0", 0, 0
+}
+Sprite "FRELZ0", 400, 230
+{
+	Offset 29, 62
+	Patch "FRELY0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Reload/Fuel Meter 1
+Sprite "FM11K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11J0", 0, 0
+}
+Sprite "FM11M0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11L0", 0, 0
+}
+Sprite "FM11N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11L0", 0, 0
+}
+Sprite "FM11O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11L0", 0, 0
+}
+Sprite "FM11P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11L0", 0, 0
+}
+Sprite "FM11T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11S0", 0, 0
+}
+Sprite "FM11U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11S0", 0, 0
+}
+Sprite "FM11V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11S0", 0, 0
+}
+Sprite "FM11W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11S0", 0, 0
+}
+Sprite "FM11X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11S0", 0, 0
+}
+Sprite "FM11Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11S0", 0, 0
+}
+Sprite "FM11Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11S0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Reload/Fuel Meter 2
+Sprite "FM12J0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12I0", 0, 0
+}
+Sprite "FM12L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12K0", 0, 0
+}
+Sprite "FM12Q0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM12R0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM12S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM12T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM12U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM12V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM12W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM12X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12P0", 0, 0
+}
+Sprite "FM22J0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22I0", 0, 0
+}
+Sprite "FM22K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22I0", 0, 0
+}
+Sprite "FM22L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22I0", 0, 0
+}
+Sprite "FM22M0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22I0", 0, 0
+}
+Sprite "FM22N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22I0", 0, 0
+}
+Sprite "FM22O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22I0", 0, 0
+}
+Sprite "FM22R0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22Q0", 0, 0
+}
+Sprite "FM22T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22S0", 0, 0
+}
+Sprite "FM22U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22S0", 0, 0
+}
+Sprite "FM22V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM22S0", 0, 0
+}
+Sprite "FM22Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Reload/Fuel Meter 3
+Sprite "FM13B0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM12A0", 0, 0
+}
+Sprite "FM13K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13J0", 0, 0
+}
+Sprite "FM13L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13J0", 0, 0
+}
+Sprite "FM13N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13M0", 0, 0
+}
+Sprite "FM13O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13M0", 0, 0
+}
+Sprite "FM13P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13M0", 0, 0
+}
+Sprite "FM13T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13S0", 0, 0
+}
+Sprite "FM13U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13S0", 0, 0
+}
+Sprite "FM13V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13S0", 0, 0
+}
+Sprite "FM13W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13S0", 0, 0
+}
+Sprite "FM13X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13S0", 0, 0
+}
+Sprite "FM13Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13S0", 0, 0
+}
+Sprite "FM13Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM13S0", 0, 0
+}
+Sprite "FM23K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23J0", 0, 0
+}
+Sprite "FM23L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23J0", 0, 0
+}
+Sprite "FM23M0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23J0", 0, 0
+}
+Sprite "FM23N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23J0", 0, 0
+}
+Sprite "FM23O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23J0", 0, 0
+}
+Sprite "FM23P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23J0", 0, 0
+}
+Sprite "FM23S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23R0", 0, 0
+}
+Sprite "FM23U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23T0", 0, 0
+}
+Sprite "FM23V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23T0", 0, 0
+}
+Sprite "FM23W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM23T0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Reload/Fuel Meter 4
+Sprite "FM14K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14J0", 0, 0
+}
+Sprite "FM14L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14J0", 0, 0
+}
+Sprite "FM14N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14M0", 0, 0
+}
+Sprite "FM14O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14M0", 0, 0
+}
+Sprite "FM14S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM14T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM14U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM14V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM14W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM14X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM14Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM14Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM14R0", 0, 0
+}
+Sprite "FM24K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24J0", 0, 0
+}
+Sprite "FM24L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24J0", 0, 0
+}
+Sprite "FM24M0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24J0", 0, 0
+}
+Sprite "FM24N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24J0", 0, 0
+}
+Sprite "FM24O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24J0", 0, 0
+}
+Sprite "FM24R0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24Q0", 0, 0
+}
+Sprite "FM24T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24S0", 0, 0
+}
+Sprite "FM24U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24S0", 0, 0
+}
+Sprite "FM24V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM24S0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Reload/Fuel Meter 5
+Sprite "FM15K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15J0", 0, 0
+}
+Sprite "FM15L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15J0", 0, 0
+}
+Sprite "FM15N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15M0", 0, 0
+}
+Sprite "FM15O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15M0", 0, 0
+}
+Sprite "FM15P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15M0", 0, 0
+}
+Sprite "FM15Q0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15M0", 0, 0
+}
+Sprite "FM15U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15T0", 0, 0
+}
+Sprite "FM15V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15T0", 0, 0
+}
+Sprite "FM15W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15T0", 0, 0
+}
+Sprite "FM15X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15T0", 0, 0
+}
+Sprite "FM15Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15T0", 0, 0
+}
+Sprite "FM15Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM15T0", 0, 0
+}
+Sprite "FM25K0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25J0", 0, 0
+}
+Sprite "FM25L0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25J0", 0, 0
+}
+Sprite "FM25M0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25J0", 0, 0
+}
+Sprite "FM25N0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25J0", 0, 0
+}
+Sprite "FM25O0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25J0", 0, 0
+}
+Sprite "FM25P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25J0", 0, 0
+}
+Sprite "FM25S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25R0", 0, 0
+}
+Sprite "FM25U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25T0", 0, 0
+}
+Sprite "FM25V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25T0", 0, 0
+}
+Sprite "FM25W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM25T0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Respect
+Sprite "RFF1Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF1Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF2A0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF2B0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF2C0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF2S0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF2R0", 0, 0
+}
+Sprite "RFF2T0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF2R0", 0, 0
+}
+Sprite "RFF2U0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF2R0", 0, 0
+}
+Sprite "RFF3S0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF3R0", 0, 0
+}
+Sprite "RFF3T0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF3R0", 0, 0
+}
+Sprite "RFF4F0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF4E0", 0, 0
+}
+Sprite "RFF4G0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF4E0", 0, 0
+}
+Sprite "RFF4H0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF4E0", 0, 0
+}
+Sprite "RFF4I0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF4E0", 0, 0
+}
+Sprite "RFF4Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF4X0", 0, 0
+}
+Sprite "RFF5A0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF4X0", 0, 0
+}
+Sprite "RFF5B0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF4X0", 0, 0
+}
+Sprite "RFF5I0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5H0", 0, 0
+}
+Sprite "RFF5J0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5H0", 0, 0
+}
+Sprite "RFF5K0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5H0", 0, 0
+}
+Sprite "RFF5L0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5H0", 0, 0
+}
+Sprite "RFF5M0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5H0", 0, 0
+}
+Sprite "RFF5N0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5H0", 0, 0
+}
+Sprite "RFF5S0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5R0", 0, 0
+}
+Sprite "RFF5T0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5R0", 0, 0
+}
+Sprite "RFF5X0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5W0", 0, 0
+}
+Sprite "RFF5Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5W0", 0, 0
+}
+Sprite "RFF5Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF5W0", 0, 0
+}
+Sprite "RFF6D0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6C0", 0, 0
+}
+Sprite "RFF6E0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6C0", 0, 0
+}
+Sprite "RFF6F0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6C0", 0, 0
+}
+Sprite "RFF6G0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6C0", 0, 0
+}
+Sprite "RFF6K0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6J0", 0, 0
+}
+Sprite "RFF6L0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6J0", 0, 0
+}
+Sprite "RFF6M0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6J0", 0, 0
+}
+Sprite "RFF6P0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6O0", 0, 0
+}
+Sprite "RFF6Q0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6O0", 0, 0
+}
+Sprite "RFF6R0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6O0", 0, 0
+}
+Sprite "RFF6S0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6O0", 0, 0
+}
+Sprite "RFF6V0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF6U0", 0, 0
+}
+Sprite "RFF7F0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF7E0", 0, 0
+}
+Sprite "RFF7G0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF7E0", 0, 0
+}
+Sprite "RFF7H0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF7E0", 0, 0
+}
+Sprite "RFF7R0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF7S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF7T0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF7U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF7V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF7W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF7X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF7Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FM11G0", 0, 0
+}
+Sprite "RFF8O0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF8N0", 0, 0
+}
+Sprite "RFF8S0", 400, 230
+{
+	Offset 29, 62
+	Patch "RFF8R0", 0, 0
+}
+Sprite "RFF8V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1O0", 0, 0
+}
+Sprite "RFF8W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1O0", 0, 0
+}
+Sprite "RFF8X0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1N0", 0, 0
+}
+Sprite "RFF8Y0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1M0", 0, 0
+}
+Sprite "RFF8Z0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1L0", 0, 0
+}
+Sprite "RFF9A0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1K0", 0, 0
+}
+Sprite "RFF9B0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1J0", 0, 0
+}
+Sprite "RFF9C0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1I0", 0, 0
+}
+Sprite "RFF9F0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1H0", 0, 0
+}
+Sprite "RFF9P0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1G0", 0, 0
+}
+Sprite "RFF9Q0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1F0", 0, 0
+}
+Sprite "RFF9R0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1E0", 0, 0
+}
+Sprite "RFF9S0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1D0", 0, 0
+}
+Sprite "RFF9U0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1C0", 0, 0
+}
+Sprite "RFF9V0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1B0", 0, 0
+}
+Sprite "RFF9W0", 400, 230
+{
+	Offset 29, 62
+	Patch "FMD1A0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Select/Tube
+Sprite "FLT1A0", 320, 200
+{
+	Offset -2, 32
+	Patch "FLS2A0", 0, 0
+}
+Sprite "FLT1B0", 320, 200
+{
+	Offset -2, 32
+	Patch "FLS2B0", 0, 0
+}
+Sprite "FLT2A0", 320, 200
+{
+	Offset -2, 32
+	Patch "FLS1A0", 0, 0
+}
+Sprite "FLT2B0", 320, 200
+{
+	Offset -2, 32
+	Patch "FLS1B0", 0, 0
+}
+
+// WEAPONS/Slot 9/Flamerthrower/Tube Respect
+Sprite "FRL1B0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL1A0", 0, 0
+}
+Sprite "FRL1N0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL1M0", 0, 0
+}
+Sprite "FRL1P0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL1O0", 0, 0
+}
+Sprite "FRL1R0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL1Q0", 0, 0
+}
+Sprite "FRL1X0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL1W0", 0, 0
+}
+Sprite "FRL1Y0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL1W0", 0, 0
+}
+Sprite "FRL2D0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2C0", 0, 0
+}
+Sprite "FRL2E0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2C0", 0, 0
+}
+Sprite "FRL2F0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2B0", 0, 0
+}
+Sprite "FRL2H0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2G0", 0, 0
+}
+Sprite "FRL2I0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2B0", 0, 0
+}
+Sprite "FRL2J0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2C0", 0, 0
+}
+Sprite "FRL2K0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2C0", 0, 0
+}
+Sprite "FRL2S0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2R0", 0, 0
+}
+Sprite "FRL2T0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2R0", 0, 0
+}
+Sprite "FRL2U0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2R0", 0, 0
+}
+Sprite "FRL2V0", 320, 200
+{
+	Offset 7, 32
+	Patch "FRL2R0", 0, 0
+}
+Sprite "FRL3F0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3E0", 0, 0
+}
+Sprite "FRL3G0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3E0", 0, 0
+}
+Sprite "FRL3L0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3K0", 0, 0
+}
+Sprite "FRL3M0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3K0", 0, 0
+}
+Sprite "FRL3N0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3K0", 0, 0
+}
+Sprite "FRL3O0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3K0", 0, 0
+}
+Sprite "FRL3T0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3S0", 0, 0
+}
+Sprite "FRL3U0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3S0", 0, 0
+}
+Sprite "FRL3Y0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3W0", 0, 0
+}
+Sprite "FRL3Z0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3V0", 0, 0
+}
+Sprite "FRL4A0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3S0", 0, 0
+}
+Sprite "FRL4B0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3V0", 0, 0
+}
+Sprite "FRL4C0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3W0", 0, 0
+}
+Sprite "FRL4D0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3X0", 0, 0
+}
+Sprite "FRL4E0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3W0", 0, 0
+}
+Sprite "FRL4F0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3V0", 0, 0
+}
+Sprite "FRL4G0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3S0", 0, 0
+}
+Sprite "FRL4H0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3V0", 0, 0
+}
+Sprite "FRL4I0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3W0", 0, 0
+}
+Sprite "FRL4J0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3X0", 0, 0
+}
+Sprite "FRL4K0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3W0", 0, 0
+}
+Sprite "FRL4L0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3V0", 0, 0
+}
+Sprite "FRL4M0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL3S0", 0, 0
+}
+Sprite "FRL4Q0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL4P0", 0, 0
+}
+Sprite "FRL4R0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL4P0", 0, 0
+}
+Sprite "FRL4S0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL4P0", 0, 0
+}
+Sprite "FRL4V0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL4U0", 0, 0
+}
+Sprite "FRL4Z0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL4Y0", 0, 0
+}
+Sprite "FRL5B0", 320, 200
+{
+	Offset 7, 29
+	Patch "FRL5A0", 0, 0
+}
