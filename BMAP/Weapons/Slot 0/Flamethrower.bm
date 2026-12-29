@@ -1006,58 +1006,6 @@ brightmap sprite FM34A0
 {map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 4/FM34A.png"}
 
 //Fuel Meter 5
-brightmap sprite FM15A0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15A.png"}
-brightmap sprite FM15B0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15B.png"}
-brightmap sprite FM15C0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15C.png"}
-brightmap sprite FM15D0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15D.png"}
-brightmap sprite FM15E0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15E.png"}
-brightmap sprite FM15F0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15F.png"}
-brightmap sprite FM15G0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15G.png"}
-brightmap sprite FM15H0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15H.png"}
-brightmap sprite FM15I0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15I.png"}
-brightmap sprite FM15J0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15J.png"}
-brightmap sprite FM15K0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15K.png"}
-brightmap sprite FM15L0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15L.png"}
-brightmap sprite FM15M0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15M.png"}
-brightmap sprite FM15N0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15N.png"}
-brightmap sprite FM15O0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15O.png"}
-brightmap sprite FM15P0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15P.png"}
-brightmap sprite FM15Q0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15Q.png"}
-brightmap sprite FM15R0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15R.png"}
-brightmap sprite FM15S0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15S.png"}
-brightmap sprite FM15T0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15T.png"}
-brightmap sprite FM15U0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15U.png"}
-brightmap sprite FM15V0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15U.png"}
-brightmap sprite FM15W0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15U.png"}
-brightmap sprite FM15X0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15U.png"}
-brightmap sprite FM15Y0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15U.png"}
-brightmap sprite FM15Z0 
-{map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM15U.png"}
 brightmap sprite FM25A0 
 {map "brightmaps/Weapons/Slot 0/Flamethrower/Reload/Fuel Meter 5/FM25A.png"}
 brightmap sprite FM25B0 

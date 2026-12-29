@@ -620,66 +620,6 @@ Sprite "FM24V0", 400, 230
 }
 
 // WEAPONS/Slot 9/Flamerthrower/Reload/Fuel Meter 5
-Sprite "FM15K0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15J0", 0, 0
-}
-Sprite "FM15L0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15J0", 0, 0
-}
-Sprite "FM15N0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15M0", 0, 0
-}
-Sprite "FM15O0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15M0", 0, 0
-}
-Sprite "FM15P0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15M0", 0, 0
-}
-Sprite "FM15Q0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15M0", 0, 0
-}
-Sprite "FM15U0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15T0", 0, 0
-}
-Sprite "FM15V0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15T0", 0, 0
-}
-Sprite "FM15W0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15T0", 0, 0
-}
-Sprite "FM15X0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15T0", 0, 0
-}
-Sprite "FM15Y0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15T0", 0, 0
-}
-Sprite "FM15Z0", 400, 230
-{
-	Offset 29, 62
-	Patch "FM15T0", 0, 0
-}
 Sprite "FM25K0", 400, 230
 {
 	Offset 29, 62

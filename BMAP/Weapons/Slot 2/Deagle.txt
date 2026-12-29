@@ -279,10 +279,6 @@ Brightmap Sprite DR11L0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR1
 Brightmap Sprite DR11M0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR11M0.png" disablefullbright } 
 Brightmap Sprite DR11N0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR11N0.png" disablefullbright } 
 Brightmap Sprite DR11O0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR11O0.png" disablefullbright } 
-Brightmap Sprite DR14A0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR14A0.png" disablefullbright } 
-Brightmap Sprite DR14B0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR14B0.png" disablefullbright } 
-Brightmap Sprite DR14C0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR14C0.png" disablefullbright } 
-Brightmap Sprite DR14D0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR14D0.png" disablefullbright } 
 Brightmap Sprite DR12A0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR12A0.png" disablefullbright } 
 Brightmap Sprite DR12B0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR12B0.png" disablefullbright } 
 Brightmap Sprite DR12C0 { map "brightmaps/WEAPONS/Slot 2/Deagle/DualReload/BMDR12C0.png" disablefullbright } 

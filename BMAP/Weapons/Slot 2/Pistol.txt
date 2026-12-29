@@ -537,7 +537,6 @@ brightmap sprite D2GTK0 { map "Brightmaps/WEAPONS/Slot 2/Pistol/Dual/D2GSK.png" 
 brightmap sprite D2GTL0 { map "Brightmaps/WEAPONS/Slot 2/Pistol/Dual/D2GSG.png" }
 
 //Dual Wield
-brightmap sprite D2GGA0 { map "Brightmaps/WEAPONS/Slot 2/Pistol/Dual/D2GGA.png" }
 brightmap sprite D2GSA0 { map "Brightmaps/WEAPONS/Slot 2/Pistol/Dual/D2GSA.png" }
 brightmap sprite D2GSB0 { map "Brightmaps/WEAPONS/Slot 2/Pistol/Dual/D2GSB.png" }
 brightmap sprite D2GSC0 { map "Brightmaps/WEAPONS/Slot 2/Pistol/Dual/D2GSC.png" }
