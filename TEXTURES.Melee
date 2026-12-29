@@ -1,0 +1,1884 @@
+// Melee (fists, kicks, barrels): frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 1/MELEE/HandToHand
+Sprite "PKUPB0", 155, 113
+{
+	Offset 5, -84
+	Patch "PKUPA0", 0, 0
+}
+Sprite "PKUPC0", 155, 113
+{
+	Offset -15, -64
+	Patch "PKUPA0", 0, 0
+}
+Sprite "PKUPE0", 156, 137
+{
+	Offset -35, -81
+	Patch "PKUPD0", 0, 0
+}
+Sprite "PKUPF0", 156, 137
+{
+	Offset -33, -114
+	Patch "PKUPD0", 0, 0
+}
+Sprite "THRFC0", 320, 168
+{
+	Offset -11, -13
+	Patch "THRFB0", 0, 0
+}
+Sprite "THRFE0", 320, 168
+{
+	Offset 43, -28
+	Patch "THRFD0", 0, 0
+}
+Sprite "THRFF0", 320, 168
+{
+	Offset 73, -53
+	Patch "THRFD0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Barrels
+Sprite "BAFEB0", 320, 200
+{
+	Offset -37, -64
+	Patch "BAFEA0", 0, 0
+}
+Sprite "BAFEC0", 320, 200
+{
+	Offset -57, -27
+	Patch "BAFEA0", 0, 0
+}
+Sprite "BAFED0", 320, 200
+{
+	Offset -77, 9
+	Patch "BAFEA0", 0, 0
+}
+Sprite "BAFEF0", 320, 200
+{
+	Offset -117, 11
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEG0", 320, 200
+{
+	Offset -138, 22
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEH0", 320, 200
+{
+	Offset -144, 20
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEI0", 320, 200
+{
+	Offset -168, 12
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEJ0", 320, 200
+{
+	Offset -193, 3
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEK0", 320, 200
+{
+	Offset -219, -9
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEL0", 320, 200
+{
+	Offset -239, -20
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEM0", 320, 200
+{
+	Offset -252, -28
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEN0", 320, 200
+{
+	Offset -272, -38
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAFEO0", 320, 200
+{
+	Offset -279, -45
+	Patch "BAFEE0", 0, 0
+}
+Sprite "BAIEB0", 320, 200
+{
+	Offset -37, -64
+	Patch "BAIEA0", 0, 0
+}
+Sprite "BAIEC0", 320, 200
+{
+	Offset -57, -27
+	Patch "BAIEA0", 0, 0
+}
+Sprite "BAIED0", 320, 200
+{
+	Offset -77, 9
+	Patch "BAIEA0", 0, 0
+}
+Sprite "BAIEF0", 320, 200
+{
+	Offset -117, 11
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEG0", 320, 200
+{
+	Offset -138, 22
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEH0", 320, 200
+{
+	Offset -144, 20
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEI0", 320, 200
+{
+	Offset -168, 12
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEJ0", 320, 200
+{
+	Offset -193, 3
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEK0", 320, 200
+{
+	Offset -219, -9
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEL0", 320, 200
+{
+	Offset -239, -20
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEM0", 320, 200
+{
+	Offset -252, -28
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEN0", 320, 200
+{
+	Offset -272, -38
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BAIEO0", 320, 200
+{
+	Offset -279, -45
+	Patch "BAIEE0", 0, 0
+}
+Sprite "BANEB0", 320, 200
+{
+	Offset -37, -64
+	Patch "BANEA0", 0, 0
+}
+Sprite "BANEC0", 320, 200
+{
+	Offset -57, -27
+	Patch "BANEA0", 0, 0
+}
+Sprite "BANED0", 320, 200
+{
+	Offset -77, 9
+	Patch "BANEA0", 0, 0
+}
+Sprite "BANEF0", 320, 200
+{
+	Offset -117, 11
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEG0", 320, 200
+{
+	Offset -138, 22
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEH0", 320, 200
+{
+	Offset -144, 20
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEI0", 320, 200
+{
+	Offset -168, 12
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEJ0", 320, 200
+{
+	Offset -193, 3
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEK0", 320, 200
+{
+	Offset -219, -9
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEL0", 320, 200
+{
+	Offset -239, -20
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEM0", 320, 200
+{
+	Offset -252, -28
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEN0", 320, 200
+{
+	Offset -272, -38
+	Patch "BANEE0", 0, 0
+}
+Sprite "BANEO0", 320, 200
+{
+	Offset -279, -45
+	Patch "BANEE0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Barrels/QuickMelee
+Sprite "BAFQJ0", 320, 200
+{
+	Offset 71, 5
+	Patch "BAFQI0", 0, 0
+}
+Sprite "BAFQK0", 320, 200
+{
+	Offset 96, -10
+	Patch "BAFQI0", 0, 0
+}
+Sprite "BAFQL0", 320, 200
+{
+	Offset 121, -24
+	Patch "BAFQI0", 0, 0
+}
+Sprite "BAFQM0", 320, 200
+{
+	Offset 146, -39
+	Patch "BAFQI0", 0, 0
+}
+Sprite "BAIQJ0", 320, 200
+{
+	Offset 71, 5
+	Patch "BAIQI0", 0, 0
+}
+Sprite "BAIQK0", 320, 200
+{
+	Offset 96, -10
+	Patch "BAIQI0", 0, 0
+}
+Sprite "BAIQL0", 320, 200
+{
+	Offset 121, -24
+	Patch "BAIQI0", 0, 0
+}
+Sprite "BAIQM0", 320, 200
+{
+	Offset 146, -39
+	Patch "BAIQI0", 0, 0
+}
+Sprite "BANQJ0", 320, 200
+{
+	Offset 71, 5
+	Patch "BANQI0", 0, 0
+}
+Sprite "BANQK0", 320, 200
+{
+	Offset 96, -10
+	Patch "BANQI0", 0, 0
+}
+Sprite "BANQL0", 320, 200
+{
+	Offset 121, -24
+	Patch "BANQI0", 0, 0
+}
+Sprite "BANQM0", 320, 200
+{
+	Offset 146, -39
+	Patch "BANQI0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/LeftBackHand
+Sprite "P1NMA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHA0", 0, 0
+}
+Sprite "P1NMB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHB0", 0, 0
+}
+Sprite "P1NMC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHC0", 0, 0
+}
+Sprite "P1NMD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHD0", 0, 0
+}
+Sprite "P1NMN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHN0", 0, 0
+}
+Sprite "P1NMO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHO0", 0, 0
+}
+Sprite "P1NMP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHP0", 0, 0
+}
+Sprite "P1NMQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHQ0", 0, 0
+}
+Sprite "P1NMR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHR0", 0, 0
+}
+Sprite "P1NMS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHS0", 0, 0
+}
+Sprite "P1NMT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NHT0", 0, 0
+}
+Sprite "P2NMA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHA0", 0, 0
+}
+Sprite "P2NMB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHB0", 0, 0
+}
+Sprite "P2NMC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHC0", 0, 0
+}
+Sprite "P2NMD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHD0", 0, 0
+}
+Sprite "P2NMN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHN0", 0, 0
+}
+Sprite "P2NMO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHO0", 0, 0
+}
+Sprite "P2NMP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHP0", 0, 0
+}
+Sprite "P2NMQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHQ0", 0, 0
+}
+Sprite "P2NMR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHR0", 0, 0
+}
+Sprite "P2NMS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHS0", 0, 0
+}
+Sprite "P2NMT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NHT0", 0, 0
+}
+Sprite "P3NMA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHA0", 0, 0
+}
+Sprite "P3NMB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHB0", 0, 0
+}
+Sprite "P3NMC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHC0", 0, 0
+}
+Sprite "P3NMD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHD0", 0, 0
+}
+Sprite "P3NMN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHN0", 0, 0
+}
+Sprite "P3NMO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHO0", 0, 0
+}
+Sprite "P3NMP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHP0", 0, 0
+}
+Sprite "P3NMQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHQ0", 0, 0
+}
+Sprite "P3NMR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHR0", 0, 0
+}
+Sprite "P3NMS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHS0", 0, 0
+}
+Sprite "P3NMT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NHT0", 0, 0
+}
+Sprite "P4NMA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHA0", 0, 0
+}
+Sprite "P4NMB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHB0", 0, 0
+}
+Sprite "P4NMC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHC0", 0, 0
+}
+Sprite "P4NMD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHD0", 0, 0
+}
+Sprite "P4NMN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHN0", 0, 0
+}
+Sprite "P4NMO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHO0", 0, 0
+}
+Sprite "P4NMP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHP0", 0, 0
+}
+Sprite "P4NMQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHQ0", 0, 0
+}
+Sprite "P4NMR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHR0", 0, 0
+}
+Sprite "P4NMS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHS0", 0, 0
+}
+Sprite "P4NMT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NHT0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/LeftHook
+Sprite "P1NKA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCA0", 0, 0
+}
+Sprite "P1NKB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCB0", 0, 0
+}
+Sprite "P1NKC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCC0", 0, 0
+}
+Sprite "P1NKD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCD0", 0, 0
+}
+Sprite "P1NKE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCE0", 0, 0
+}
+Sprite "P1NKG0", 320, 200
+{
+	Offset 28, 28
+	Patch "P1NKF0", 0, 0
+}
+Sprite "P1NKQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCQ0", 0, 0
+}
+Sprite "P1NKR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCR0", 0, 0
+}
+Sprite "P1NKS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCS0", 0, 0
+}
+Sprite "P1NKT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCT0", 0, 0
+}
+Sprite "P1NKU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCU0", 0, 0
+}
+Sprite "P1NKV0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCV0", 0, 0
+}
+Sprite "P1NKW0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCW0", 0, 0
+}
+Sprite "P1NKX0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NCX0", 0, 0
+}
+Sprite "P2NKA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCA0", 0, 0
+}
+Sprite "P2NKB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCB0", 0, 0
+}
+Sprite "P2NKC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCC0", 0, 0
+}
+Sprite "P2NKD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCD0", 0, 0
+}
+Sprite "P2NKE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCE0", 0, 0
+}
+Sprite "P2NKG0", 320, 200
+{
+	Offset 28, 28
+	Patch "P2NKF0", 0, 0
+}
+Sprite "P2NKQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCQ0", 0, 0
+}
+Sprite "P2NKR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCR0", 0, 0
+}
+Sprite "P2NKS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCS0", 0, 0
+}
+Sprite "P2NKT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCT0", 0, 0
+}
+Sprite "P2NKU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCU0", 0, 0
+}
+Sprite "P2NKV0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCV0", 0, 0
+}
+Sprite "P2NKW0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCW0", 0, 0
+}
+Sprite "P2NKX0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NCX0", 0, 0
+}
+Sprite "P3NKA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCA0", 0, 0
+}
+Sprite "P3NKB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCB0", 0, 0
+}
+Sprite "P3NKC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCC0", 0, 0
+}
+Sprite "P3NKD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCD0", 0, 0
+}
+Sprite "P3NKE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCE0", 0, 0
+}
+Sprite "P3NKG0", 320, 200
+{
+	Offset 28, 28
+	Patch "P3NKF0", 0, 0
+}
+Sprite "P3NKQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCQ0", 0, 0
+}
+Sprite "P3NKR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCR0", 0, 0
+}
+Sprite "P3NKS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCS0", 0, 0
+}
+Sprite "P3NKT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCT0", 0, 0
+}
+Sprite "P3NKU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCU0", 0, 0
+}
+Sprite "P3NKV0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCV0", 0, 0
+}
+Sprite "P3NKW0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCW0", 0, 0
+}
+Sprite "P3NKX0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NCX0", 0, 0
+}
+Sprite "P4NKA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCA0", 0, 0
+}
+Sprite "P4NKB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCB0", 0, 0
+}
+Sprite "P4NKC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCC0", 0, 0
+}
+Sprite "P4NKD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCD0", 0, 0
+}
+Sprite "P4NKE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCE0", 0, 0
+}
+Sprite "P4NKG0", 320, 200
+{
+	Offset 28, 28
+	Patch "P4NKF0", 0, 0
+}
+Sprite "P4NKQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCQ0", 0, 0
+}
+Sprite "P4NKR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCR0", 0, 0
+}
+Sprite "P4NKS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCS0", 0, 0
+}
+Sprite "P4NKT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCT0", 0, 0
+}
+Sprite "P4NKU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCU0", 0, 0
+}
+Sprite "P4NKV0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCV0", 0, 0
+}
+Sprite "P4NKW0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCW0", 0, 0
+}
+Sprite "P4NKX0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NCX0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/LeftJab
+Sprite "P1NJE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NBE0", 0, 0
+}
+Sprite "P1NJF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NBF0", 0, 0
+}
+Sprite "P1NJG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NBG0", 0, 0
+}
+Sprite "P1NJH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NBH0", 0, 0
+}
+Sprite "P2NJE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NBE0", 0, 0
+}
+Sprite "P2NJF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NBF0", 0, 0
+}
+Sprite "P2NJG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NBG0", 0, 0
+}
+Sprite "P2NJH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NBH0", 0, 0
+}
+Sprite "P3NJE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NBE0", 0, 0
+}
+Sprite "P3NJF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NBF0", 0, 0
+}
+Sprite "P3NJG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NBG0", 0, 0
+}
+Sprite "P3NJH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NBH0", 0, 0
+}
+Sprite "P4NJE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NBE0", 0, 0
+}
+Sprite "P4NJF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NBF0", 0, 0
+}
+Sprite "P4NJG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NBG0", 0, 0
+}
+Sprite "P4NJH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NBH0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/LeftUpperCut
+Sprite "P1NLA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NEA0", 0, 0
+}
+Sprite "P1NLB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NEB0", 0, 0
+}
+Sprite "P1NLC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NEC0", 0, 0
+}
+Sprite "P1NLD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NED0", 0, 0
+}
+Sprite "P1NLJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NEJ0", 0, 0
+}
+Sprite "P1NLK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NEK0", 0, 0
+}
+Sprite "P1NLL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NEL0", 0, 0
+}
+Sprite "P2NLA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NEA0", 0, 0
+}
+Sprite "P2NLB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NEB0", 0, 0
+}
+Sprite "P2NLC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NEC0", 0, 0
+}
+Sprite "P2NLD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NED0", 0, 0
+}
+Sprite "P2NLJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NEJ0", 0, 0
+}
+Sprite "P2NLK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NEK0", 0, 0
+}
+Sprite "P2NLL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NEL0", 0, 0
+}
+Sprite "P2NLM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NEM0", 0, 0
+}
+Sprite "P3NLA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NEA0", 0, 0
+}
+Sprite "P3NLB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NEB0", 0, 0
+}
+Sprite "P3NLC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NEC0", 0, 0
+}
+Sprite "P3NLD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NED0", 0, 0
+}
+Sprite "P3NLJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NEJ0", 0, 0
+}
+Sprite "P3NLK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NEK0", 0, 0
+}
+Sprite "P3NLL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NEL0", 0, 0
+}
+Sprite "P3NLM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NEM0", 0, 0
+}
+Sprite "P4NLA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NEA0", 0, 0
+}
+Sprite "P4NLB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NEB0", 0, 0
+}
+Sprite "P4NLC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NEC0", 0, 0
+}
+Sprite "P4NLD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NED0", 0, 0
+}
+Sprite "P4NLJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NEJ0", 0, 0
+}
+Sprite "P4NLK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NEK0", 0, 0
+}
+Sprite "P4NLL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NEL0", 0, 0
+}
+Sprite "P4NLM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NEM0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/RightBackHand
+Sprite "P1NQA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIA0", 0, 0
+}
+Sprite "P1NQB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIB0", 0, 0
+}
+Sprite "P1NQC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIC0", 0, 0
+}
+Sprite "P1NQD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NID0", 0, 0
+}
+Sprite "P1NQN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIN0", 0, 0
+}
+Sprite "P1NQO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIO0", 0, 0
+}
+Sprite "P1NQP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIP0", 0, 0
+}
+Sprite "P1NQQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIQ0", 0, 0
+}
+Sprite "P1NQR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIR0", 0, 0
+}
+Sprite "P1NQS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIS0", 0, 0
+}
+Sprite "P1NQT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NIT0", 0, 0
+}
+Sprite "P2NQA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIA0", 0, 0
+}
+Sprite "P2NQB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIB0", 0, 0
+}
+Sprite "P2NQC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIC0", 0, 0
+}
+Sprite "P2NQD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NID0", 0, 0
+}
+Sprite "P2NQN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIN0", 0, 0
+}
+Sprite "P2NQO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIO0", 0, 0
+}
+Sprite "P2NQP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIP0", 0, 0
+}
+Sprite "P2NQQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIQ0", 0, 0
+}
+Sprite "P2NQR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIR0", 0, 0
+}
+Sprite "P2NQS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIS0", 0, 0
+}
+Sprite "P2NQT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NIT0", 0, 0
+}
+Sprite "P3NQA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIA0", 0, 0
+}
+Sprite "P3NQB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIB0", 0, 0
+}
+Sprite "P3NQC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIC0", 0, 0
+}
+Sprite "P3NQD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NID0", 0, 0
+}
+Sprite "P3NQN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIN0", 0, 0
+}
+Sprite "P3NQO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIO0", 0, 0
+}
+Sprite "P3NQP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIP0", 0, 0
+}
+Sprite "P3NQQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIQ0", 0, 0
+}
+Sprite "P3NQR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIR0", 0, 0
+}
+Sprite "P3NQS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIS0", 0, 0
+}
+Sprite "P3NQT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NIT0", 0, 0
+}
+Sprite "P4NQA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIA0", 0, 0
+}
+Sprite "P4NQB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIB0", 0, 0
+}
+Sprite "P4NQC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIC0", 0, 0
+}
+Sprite "P4NQD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NID0", 0, 0
+}
+Sprite "P4NQN0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIN0", 0, 0
+}
+Sprite "P4NQO0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIO0", 0, 0
+}
+Sprite "P4NQP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIP0", 0, 0
+}
+Sprite "P4NQQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIQ0", 0, 0
+}
+Sprite "P4NQR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIR0", 0, 0
+}
+Sprite "P4NQS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIS0", 0, 0
+}
+Sprite "P4NQT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NIT0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/RightHook
+Sprite "P1NOC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NDC0", 0, 0
+}
+Sprite "P1NOD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NDD0", 0, 0
+}
+Sprite "P1NOF0", 320, 200
+{
+	Offset -15, 28
+	Patch "P1NOE0", 0, 0
+}
+Sprite "P1NOT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NDT0", 0, 0
+}
+Sprite "P2NOA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDA0", 0, 0
+}
+Sprite "P2NOB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDB0", 0, 0
+}
+Sprite "P2NOC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDC0", 0, 0
+}
+Sprite "P2NOD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDD0", 0, 0
+}
+Sprite "P2NOF0", 320, 200
+{
+	Offset -15, 28
+	Patch "P2NOE0", 0, 0
+}
+Sprite "P2NOP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDP0", 0, 0
+}
+Sprite "P2NOQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDQ0", 0, 0
+}
+Sprite "P2NOR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDR0", 0, 0
+}
+Sprite "P2NOS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDS0", 0, 0
+}
+Sprite "P2NOT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDT0", 0, 0
+}
+Sprite "P2NOU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDU0", 0, 0
+}
+Sprite "P2NOV0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDV0", 0, 0
+}
+Sprite "P2NOW0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NDW0", 0, 0
+}
+Sprite "P3NOA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDA0", 0, 0
+}
+Sprite "P3NOB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDB0", 0, 0
+}
+Sprite "P3NOC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDC0", 0, 0
+}
+Sprite "P3NOD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDD0", 0, 0
+}
+Sprite "P3NOF0", 320, 200
+{
+	Offset -15, 28
+	Patch "P3NOE0", 0, 0
+}
+Sprite "P3NOP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDP0", 0, 0
+}
+Sprite "P3NOQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDQ0", 0, 0
+}
+Sprite "P3NOR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDR0", 0, 0
+}
+Sprite "P3NOS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDS0", 0, 0
+}
+Sprite "P3NOT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDT0", 0, 0
+}
+Sprite "P3NOU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDU0", 0, 0
+}
+Sprite "P3NOV0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDV0", 0, 0
+}
+Sprite "P3NOW0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NDW0", 0, 0
+}
+Sprite "P4NOA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDA0", 0, 0
+}
+Sprite "P4NOB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDB0", 0, 0
+}
+Sprite "P4NOC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDC0", 0, 0
+}
+Sprite "P4NOD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDD0", 0, 0
+}
+Sprite "P4NOF0", 320, 200
+{
+	Offset -15, 28
+	Patch "P4NOE0", 0, 0
+}
+Sprite "P4NOP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDP0", 0, 0
+}
+Sprite "P4NOQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDQ0", 0, 0
+}
+Sprite "P4NOR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDR0", 0, 0
+}
+Sprite "P4NOS0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDS0", 0, 0
+}
+Sprite "P4NOT0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDT0", 0, 0
+}
+Sprite "P4NOU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDU0", 0, 0
+}
+Sprite "P4NOV0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDV0", 0, 0
+}
+Sprite "P4NOW0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NDW0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/RightJab
+Sprite "P1NNE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NAE0", 0, 0
+}
+Sprite "P1NNF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NAF0", 0, 0
+}
+Sprite "P1NNG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NAG0", 0, 0
+}
+Sprite "P1NNH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NAH0", 0, 0
+}
+Sprite "P2NNE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NAE0", 0, 0
+}
+Sprite "P2NNF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NAF0", 0, 0
+}
+Sprite "P2NNG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NAG0", 0, 0
+}
+Sprite "P2NNH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NAH0", 0, 0
+}
+Sprite "P3NNE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NAE0", 0, 0
+}
+Sprite "P3NNF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NAF0", 0, 0
+}
+Sprite "P3NNG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NAG0", 0, 0
+}
+Sprite "P3NNH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NAH0", 0, 0
+}
+Sprite "P4NNE0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NAE0", 0, 0
+}
+Sprite "P4NNF0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NAF0", 0, 0
+}
+Sprite "P4NNG0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NAG0", 0, 0
+}
+Sprite "P4NNH0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NAH0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Berserk/RightUpperCut
+Sprite "P1NPA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFA0", 0, 0
+}
+Sprite "P1NPB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFB0", 0, 0
+}
+Sprite "P1NPC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFC0", 0, 0
+}
+Sprite "P1NPD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFD0", 0, 0
+}
+Sprite "P1NPJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFJ0", 0, 0
+}
+Sprite "P1NPK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFK0", 0, 0
+}
+Sprite "P1NPL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFL0", 0, 0
+}
+Sprite "P1NPM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NFM0", 0, 0
+}
+Sprite "P2NPA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFA0", 0, 0
+}
+Sprite "P2NPB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFB0", 0, 0
+}
+Sprite "P2NPC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFC0", 0, 0
+}
+Sprite "P2NPD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFD0", 0, 0
+}
+Sprite "P2NPJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFJ0", 0, 0
+}
+Sprite "P2NPK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFK0", 0, 0
+}
+Sprite "P2NPL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFL0", 0, 0
+}
+Sprite "P2NPM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NFM0", 0, 0
+}
+Sprite "P3NPA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFA0", 0, 0
+}
+Sprite "P3NPB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFB0", 0, 0
+}
+Sprite "P3NPC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFC0", 0, 0
+}
+Sprite "P3NPD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFD0", 0, 0
+}
+Sprite "P3NPJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFJ0", 0, 0
+}
+Sprite "P3NPK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFK0", 0, 0
+}
+Sprite "P3NPL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFL0", 0, 0
+}
+Sprite "P3NPM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NFM0", 0, 0
+}
+Sprite "P4NPA0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFA0", 0, 0
+}
+Sprite "P4NPB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFB0", 0, 0
+}
+Sprite "P4NPC0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFC0", 0, 0
+}
+Sprite "P4NPD0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFD0", 0, 0
+}
+Sprite "P4NPJ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFJ0", 0, 0
+}
+Sprite "P4NPK0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFK0", 0, 0
+}
+Sprite "P4NPL0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFL0", 0, 0
+}
+Sprite "P4NPM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P4NFM0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Mode
+Sprite "P1NRM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NRG0", 0, 0
+}
+Sprite "P2NRM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P2NRG0", 0, 0
+}
+Sprite "P3NRM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P3NRG0", 0, 0
+}
+Sprite "P9NSM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P9NSG0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Normal/Kicking
+Sprite "P5NAN0", 320, 200
+{
+	Offset 0, 30
+	Patch "P1NAH0", 0, 0
+}
+Sprite "P6NAN0", 320, 200
+{
+	Offset 0, 30
+	Patch "P2NAH0", 0, 0
+}
+Sprite "P7NAN0", 320, 200
+{
+	Offset 0, 30
+	Patch "P2NGA0", 0, 0
+}
+Sprite "P8NAN0", 320, 200
+{
+	Offset 0, 30
+	Patch "P3NGA0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Normal/LeftHook
+Sprite "P1NCG0", 320, 200
+{
+	Offset 25, 28
+	Patch "P1NCF0", 0, 0
+}
+Sprite "P2NCG0", 320, 200
+{
+	Offset 25, 28
+	Patch "P2NCF0", 0, 0
+}
+Sprite "P3NCG0", 320, 200
+{
+	Offset 25, 28
+	Patch "P3NCF0", 0, 0
+}
+Sprite "P4NCG0", 320, 200
+{
+	Offset 25, 28
+	Patch "P4NCF0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Normal/LeftUpperCut
+Sprite "P1NEM0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NLM0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Normal/RightHook
+Sprite "P1NDB0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NOB0", 0, 0
+}
+Sprite "P1NDF0", 320, 200
+{
+	Offset -15, 29
+	Patch "P1NDE0", 0, 0
+}
+Sprite "P1NDP0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NOP0", 0, 0
+}
+Sprite "P1NDQ0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NOQ0", 0, 0
+}
+Sprite "P1NDR0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NOR0", 0, 0
+}
+Sprite "P1NDU0", 320, 200
+{
+	Offset 0, 32
+	Patch "P1NOU0", 0, 0
+}
+Sprite "P2NDF0", 320, 200
+{
+	Offset -15, 29
+	Patch "P2NDE0", 0, 0
+}
+Sprite "P3NDF0", 320, 200
+{
+	Offset -15, 29
+	Patch "P3NDE0", 0, 0
+}
+Sprite "P4NDF0", 320, 200
+{
+	Offset -15, 29
+	Patch "P4NDE0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/HandToHand/Offend
+Sprite "FUCKB0", 65, 83
+{
+	Offset -227, -116
+	Patch "FUCKA0", 0, 0
+}
+Sprite "FUCKC0", 65, 83
+{
+	Offset -203, -96
+	Patch "FUCKA0", 0, 0
+}
+Sprite "FUCKF0", 66, 83
+{
+	Offset -26, -136
+	Patch "FUCKH0", 0, 0
+}
+Sprite "FUCKG0", 66, 83
+{
+	Offset -46, -114
+	Patch "FUCKH0", 0, 0
+}
+Sprite "FUCKI0", 66, 83
+{
+	Offset -65, -95
+	Patch "FUCKH0", 0, 0
+}
+
+// WEAPONS/Slot 1/MELEE/Kicks/RightSnap
+Sprite "KIC2K0", 320, 200
+{
+	Offset 15, 32
+	Patch "KIC2E0", 0, 0
+}
