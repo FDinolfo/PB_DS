@@ -92,7 +92,6 @@ class PB_HDMR : PB_SingleWeapon
 	bool grenadeLoaded;
 	bool needsChambering;	// the magazine was empty, so the bolt still has to be pulled
 	bool spareRound;		// the odd round held back while in sniper mode, which fires two at a time
-	bool inspected;			// the pickup inspection has been played
 	int sniperReadyTime;	// level.totaltime at which the next sniper shot is allowed
 
 	override void AttachToOwner(Actor other)
@@ -264,7 +263,6 @@ class PB_HDMR : PB_SingleWeapon
 		SelectAnimation:
 			TNT1 A 0 {
 				A_TakeInventory("Zoomed", 1);
-				if (!invoker.inspected) return ResolveState("Inspect");	// the helmet animation can skip WeaponRespect
 				A_StartSound("weapons/rifle/up", CHAN_AUTO);
 				return ResolveState(null);
 			}
@@ -273,7 +271,6 @@ class PB_HDMR : PB_SingleWeapon
 			TNT1 A 0 {
 				A_TakeInventory("PB_LockScreenTilt", 1);
 				PB_HandleCrosshair(55);
-				if (!invoker.inspected) return ResolveState("InspectContinue");
 				if (CountInv("Zoomed")) return ResolveState("Ready2");
 				return ResolveState(null);
 			}
@@ -307,21 +304,12 @@ class PB_HDMR : PB_SingleWeapon
 		////////////////////////////////////////////////////////////////////////
 
 		WeaponRespect:
-		Inspect:
 			TNT1 A 0 {
 				A_SetCrosshair(-1);
-				invoker.inspected = true;
 				A_GiveInventory("PB_LockScreenTilt", 1);
 				A_StartSound("weapons/carbine/up", CHAN_AUTO);
 			}
-			R5F4 ABCDEFGHIJKL 1 A_DoPBWeaponAction();
-		InspectContinue:
-			TNT1 A 0 {
-				A_SetCrosshair(-1);
-				invoker.inspected = true;
-				A_GiveInventory("PB_LockScreenTilt", 1);
-			}
-			R5F4 MNOPQRSTUVWXYZ 1 A_DoPBWeaponAction();
+			R5F4 ABCDEFGHIJKLMNOPQRSTUVWXYZ 1 A_DoPBWeaponAction();
 			TNT1 A 0 A_StartSound("IronSights", CHAN_AUTO);
 			R5F5 ABCDEF 1 A_DoPBWeaponAction();
 			TNT1 A 0 A_StartSound("MP4DGG", CHAN_AUTO);

@@ -66,7 +66,7 @@ class PB_Hud_ZS : BaseStatusBar
 
 	int m32to0, m64to0;
 	double m0to1Float;
-	bool hasPutOnHelmet, hasCompletedHelmetSequence;
+	bool visorInPlace, hudStartDone;	// the visor slides in and the HUD fades in when a game starts
 	
 	vector2 poll1, poll2, resultSway;
 
@@ -305,7 +305,7 @@ class PB_Hud_ZS : BaseStatusBar
 		TickBloodDrops();
 		TickGlassCracks();
 		
-		if(!CheckInventory("sae_extcam") && !HasCompletedHelmetSequence)
+		if(!hudStartDone)
 		{
 			From32to0Slow();	
 		}
@@ -400,7 +400,7 @@ class PB_Hud_ZS : BaseStatusBar
 	}
 
 	void From32to0Slow() {
-		if(m0to1Float < 1.00 && HasPutOnHelmet) {
+		if(m0to1Float < 1.00 && visorInPlace) {
 			m0to1Float += 0.1;
 		}
 		if(m32to0 > 0) {
@@ -410,10 +410,10 @@ class PB_Hud_ZS : BaseStatusBar
 			m64to0 -= 1;
 		}
 		if(m32to0 == 0) {
-			HasPutOnHelmet = true;
+			visorInPlace = true;
 		}
 		if(m64to0 == 0) {
-			HasCompletedHelmetSequence = true;
+			hudStartDone = true;
 		}
 	}
 
@@ -892,7 +892,7 @@ class PB_Hud_ZS : BaseStatusBar
 			int MaxArmor = GetMaxAmount("BasicArmor");
 
 			//WARNING: vile
-			if(!CheckInventory("sae_extcam") && !automapactive) {
+			if(!automapactive) {
                 double sectorlightlevel = cplayer.mo.cursector.lightlevel / 255.0;
                 color slcol = cplayer.mo.cursector.colormap.lightcolor;
                 

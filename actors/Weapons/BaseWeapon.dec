@@ -19,7 +19,6 @@ Actor DualFireReload: Inventory {Inventory.maxamount 2}
 //Actions observed by the AI!
 Actor PlayerIsThrowingAGrenade : Inventory {inventory.maxamount 1}
 Actor CantWeaponSpecial : Inventory {inventory.maxamount 1}
-Actor DoingHelmetAnim : Inventory {inventory.maxamount 1}
 
 
 // All of this is no longer used!

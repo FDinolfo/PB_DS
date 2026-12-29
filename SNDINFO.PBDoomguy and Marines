@@ -31,7 +31,6 @@ marine/superfist2 plspnch2
 marine/superfist3 plspnch3
 marine/superfist4 plspnch4
 marine/superfist5 plspnch5
-marine/superfist6 plspnch6
 
 ////////////////////////////////////////////////////////////////////////////////
 //Doomguy's Sounds
@@ -107,16 +106,6 @@ FOOTWALL FOOTWALL
 $random ledgeclimb {CLIMB_1 CLIMB_2}
 CLIMB_1 CLIMB_1
 CLIMB_2 CLIMB_2
-//Putting on Helmet
-HLMTPUT HLMTPUT
-HLMTBEP HLMTBEP
-HLMTBPP HLMTBPP
-RSUP1 RSUP1
-RSUP2 RSUP2
-$random helmet/swipe	{ HELMSWI1 /*HEMLSWI2*/ HELMSWI3 }
-HELMSWI1 HELMSWI1
-//HELMSWI2 HELMSWI2 Doesn't actually exist.
-HELMSWI3 HELMSWI3
 // Player Pain Sounds
 // 100 Pain
 $random player/pain100	{ pp10 }

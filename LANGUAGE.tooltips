@@ -13,7 +13,6 @@ TIP_PB_SGALTAMMOSWAP = "Ammo Swap is slower and more realistic.";
 TIP_PB_SGPUMPFROMHIP = "Pump shotgun from hip when you have berserk or a box magazine upgrade is in inventory.";
 TIP_PB_RLOVERLOADCELL = "A 50% Chance when firing a 60 cell laser blast you will overload the cell.";
 TIP_PB_HAZARDMOVEMENT = "Toggles hazard floors to inhibit or allow advanced movement, such as jumping and dashing. Turn this off for maps where advanced movement is not intended.";
-TIP_PB_NOHELMETANIMATION = "Disable the animation of putting on your helmet at the start of the game.";
 TIP_NODOOMGUYTALK = "Disables the chance for automatic taunts to play.";
 TIP_PB_DISABLE_SERGEANT_PRONE = "Prohibit sergeants from using their prone attacks.";
 TIP_PB_CYBERDEMONDEATH = "Plays standard cyberdemon death animation instead of the slower, Hideous Destructor inspired death animation.";

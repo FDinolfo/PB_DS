@@ -266,8 +266,6 @@ server int pb_NoHeavyGLWeapon = 0;
 server int pb_NoBlackholeWeapon = 0;
 server bool pb_SSGRandomSpawn = false;
 
-server int pb_NoHelmetAnimation = 0;
-
 //Motion Blur by Pixel Eater
 user bool mblur = false ; //Disabled in response to fan feedback and to prevent possible startup errors on mobile devices or low end PCs.
 user int mblur_samples = 5 ;

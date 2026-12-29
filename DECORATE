@@ -287,16 +287,6 @@ actor Z_FloorCheck
 	}
 }
 
-ACTOR sae_extcam : Inventory
-{
-inventory.maxamount 1
-}
-
-ACTOR sae_deathcam : Inventory
-{
-inventory.maxamount 1
-}
-
 Actor CantFire : Inventory
 {
 inventory.maxamount 1

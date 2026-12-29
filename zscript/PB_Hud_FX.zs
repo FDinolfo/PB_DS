@@ -394,9 +394,6 @@ class PB_HUDFXHandler : EventHandler
 		if(!sb)
 			return;
 		
-		if(sb.CheckInventory("sae_extcam"))
-			return;
-
 		if(e.name == "PB_HUDBloodDroplet")
 			sb.CreateBloodDrop(e.args[0]);
         else if(e.name == "PB_HUDBloodSplatter")
