@@ -245,6 +245,8 @@ class PB_EventHandler : EventHandler
 			plr.A_SetBlend("black",1.0,70);
 			plr.SetInventory("ExecutionToken",0);
 			plr.Setinventory("KeepWeapManager",1);
+			// Traveling players retain their pawn and do not repeat PostBeginPlay.
+			plr.MarkEntryWeaponsPresented();
 			players[e.PlayerNumber].cheats &= ~CF_TOTALLYFROZEN;
 			plr.bNODAMAGE = false;
 		}
