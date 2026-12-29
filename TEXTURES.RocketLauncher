@@ -1,0 +1,588 @@
+// Rocket Launcher: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Altfire/Blue
+Sprite "RL38X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL38V0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Altfire/Scope/Reloading
+Sprite "R112U0", 427, 426
+{
+	Offset 52, 140
+	Patch "R112T0", 0, 0
+}
+Sprite "R112X0", 427, 426
+{
+	Offset 52, 140
+	Patch "R112V0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Altfire/Yellow
+Sprite "RL46X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL46V0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Deselect
+Sprite "RL14D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL04D0", 0, 0
+}
+Sprite "RL15D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL04D0", 0, 0
+}
+Sprite "RL17D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL16D0", 0, 0
+}
+Sprite "RL18D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL16D0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Fire/Blue
+Sprite "RL33A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL06A0", 0, 0
+}
+Sprite "RL33B0", 427, 200
+{
+	Offset 53, 28
+	Patch "RL06B0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Fire/Yellow
+Sprite "RL58A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL06A0", 0, 0
+}
+Sprite "RL58B0", 427, 200
+{
+	Offset 53, 28
+	Patch "RL06B0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Kicking
+Sprite "RL40J0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL40D0", 0, 0
+}
+Sprite "RL40K0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL40D0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Kicking/Homing
+Sprite "RL84J0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL84D0", 0, 0
+}
+Sprite "RL84K0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL84D0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Kicking/Laser
+Sprite "RL83J0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL83D0", 0, 0
+}
+Sprite "RL83K0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL83D0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Reload
+Sprite "RL23X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL20I0", 0, 0
+}
+Sprite "RL23Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL20J0", 0, 0
+}
+Sprite "RL24A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL20L0", 0, 0
+}
+Sprite "RL24B0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL20M0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Reload/Homing
+Sprite "RL66X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL63I0", 0, 0
+}
+Sprite "RL66Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL63J0", 0, 0
+}
+Sprite "RL67A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL63L0", 0, 0
+}
+Sprite "RL67B0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL63M0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Reload/Laser
+Sprite "RL73X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL70I0", 0, 0
+}
+Sprite "RL73Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL70J0", 0, 0
+}
+Sprite "RL74A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL70L0", 0, 0
+}
+Sprite "RL74B0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL70M0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Respect
+Sprite "RL00Z0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL01B0", 0, 0
+}
+Sprite "RL01A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL01B0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Rockets
+Sprite "LAUNA0", 114, 38
+{
+	Offset 57, 35
+	Patch "RKTLZ0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Select
+Sprite "RL11A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL03A0", 0, 0
+}
+Sprite "RL12A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL09A0", 0, 0
+}
+Sprite "RL13A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL10A0", 0, 0
+}
+Sprite "RL95E0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL61A0", 0, 0
+}
+Sprite "RL96X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL61X0", 0, 0
+}
+Sprite "RL97U0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL60W0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Special
+Sprite "RL05G0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL05H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL07D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05D0", 0, 0
+}
+Sprite "RL07F0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL07G0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL07H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL07J0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05J0", 0, 0
+}
+Sprite "RL08D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05D0", 0, 0
+}
+Sprite "RL08F0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL08G0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL08H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05F0", 0, 0
+}
+Sprite "RL08J0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL05J0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Special/Scope
+Sprite "R100G0", 427, 200
+{
+	Offset 53, 32
+	Patch "R100F0", 0, 0
+}
+Sprite "R100H0", 427, 200
+{
+	Offset 53, 32
+	Patch "R100F0", 0, 0
+}
+Sprite "R100I0", 427, 200
+{
+	Offset 53, 32
+	Patch "R100F0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Unload
+Sprite "RL27A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25A0", 0, 0
+}
+Sprite "RL27B0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25B0", 0, 0
+}
+Sprite "RL27C0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25C0", 0, 0
+}
+Sprite "RL27D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25D0", 0, 0
+}
+Sprite "RL27E0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25E0", 0, 0
+}
+Sprite "RL27F0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25F0", 0, 0
+}
+Sprite "RL27G0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25G0", 0, 0
+}
+Sprite "RL27H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25H0", 0, 0
+}
+Sprite "RL27I0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25I0", 0, 0
+}
+Sprite "RL27J0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25J0", 0, 0
+}
+Sprite "RL27K0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25K0", 0, 0
+}
+Sprite "RL27L0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25L0", 0, 0
+}
+Sprite "RL27M0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25M0", 0, 0
+}
+Sprite "RL27N0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25N0", 0, 0
+}
+Sprite "RL27O0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25O0", 0, 0
+}
+Sprite "RL27P0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25P0", 0, 0
+}
+Sprite "RL27Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25Q0", 0, 0
+}
+Sprite "RL27R0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25R0", 0, 0
+}
+Sprite "RL27S0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25S0", 0, 0
+}
+Sprite "RL27T0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25T0", 0, 0
+}
+Sprite "RL27U0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25U0", 0, 0
+}
+Sprite "RL27V0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25V0", 0, 0
+}
+Sprite "RL27W0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25W0", 0, 0
+}
+Sprite "RL27X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL25X0", 0, 0
+}
+Sprite "RL28H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL28G0", 0, 0
+}
+Sprite "RL28I0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL28G0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Unload/Homing
+Sprite "RL78H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL78G0", 0, 0
+}
+Sprite "RL78I0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL78G0", 0, 0
+}
+
+// WEAPONS/Slot 5/ROCKETLAUNCHER/Unload/Laser
+Sprite "RL81A0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79A0", 0, 0
+}
+Sprite "RL81B0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79B0", 0, 0
+}
+Sprite "RL81C0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79C0", 0, 0
+}
+Sprite "RL81D0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79D0", 0, 0
+}
+Sprite "RL81E0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79E0", 0, 0
+}
+Sprite "RL81F0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79F0", 0, 0
+}
+Sprite "RL81G0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79G0", 0, 0
+}
+Sprite "RL81H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79H0", 0, 0
+}
+Sprite "RL81I0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79I0", 0, 0
+}
+Sprite "RL81J0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79J0", 0, 0
+}
+Sprite "RL81K0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79K0", 0, 0
+}
+Sprite "RL81L0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79L0", 0, 0
+}
+Sprite "RL81M0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79M0", 0, 0
+}
+Sprite "RL81N0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79N0", 0, 0
+}
+Sprite "RL81O0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79O0", 0, 0
+}
+Sprite "RL81P0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79P0", 0, 0
+}
+Sprite "RL81Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79Q0", 0, 0
+}
+Sprite "RL81R0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79R0", 0, 0
+}
+Sprite "RL81S0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79S0", 0, 0
+}
+Sprite "RL81T0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79T0", 0, 0
+}
+Sprite "RL81U0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79U0", 0, 0
+}
+Sprite "RL81V0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79V0", 0, 0
+}
+Sprite "RL81W0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79W0", 0, 0
+}
+Sprite "RL81X0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL79X0", 0, 0
+}
+Sprite "RL82H0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL82G0", 0, 0
+}
+Sprite "RL82I0", 427, 200
+{
+	Offset 53, 32
+	Patch "RL82G0", 0, 0
+}

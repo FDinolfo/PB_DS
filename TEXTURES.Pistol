@@ -1,0 +1,420 @@
+// Pistol: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 2/Pistol/ADS
+Sprite "D7GGA0", 320, 168
+{
+	Offset 0, -10
+	Patch "DEGFC0", 0, 0
+}
+Sprite "D7GGK0", 320, 168
+{
+	Offset -2, -4
+	Patch "D7GGI0", 0, 0
+}
+Sprite "D7GGL0", 320, 168
+{
+	Offset -2, -2
+	Patch "D7GGH0", 0, 0
+}
+Sprite "D8GGA0", 320, 168
+{
+	Offset 0, -10
+	Patch "D3GFC0", 0, 0
+}
+Sprite "D8GGH0", 320, 168
+{
+	Offset -2, -3
+	Patch "D7GGH0", 0, 0
+}
+Sprite "D8GGI0", 320, 168
+{
+	Offset -2, -6
+	Patch "D7GGI0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Dual
+Sprite "D2GSG0", 320, 168
+{
+	Offset 0, 0
+	Patch "D2GSL0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Respect
+Sprite "D0G0D0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0E0", 0, 0
+}
+Sprite "D0G0K0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0J0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Select/Silenced
+Sprite "D3GGA0", 320, 168
+{
+	Offset 0, -9
+	Patch "D3GFC0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Kicking
+Sprite "D5GUI0", 320, 168
+{
+	Offset 0, 0
+	Patch "D5GUG0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Kicking DW
+Sprite "D6GGI0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GGG0", 0, 0
+}
+Sprite "D6GGL0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GGD0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Kicking DW Silencer
+Sprite "D6GHI0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GHG0", 0, 0
+}
+Sprite "D6GHL0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GHD0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Kicking Silencer
+Sprite "D5GVI0", 320, 168
+{
+	Offset 0, 0
+	Patch "D5GVG0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Machete
+Sprite "D5GSL0", 320, 168
+{
+	Offset 0, 0
+	Patch "D5GSD0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Machete Silencer
+Sprite "D5GTL0", 320, 168
+{
+	Offset 0, 0
+	Patch "D5GTD0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Reload DW
+Sprite "D6GAU0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GAW0", 0, 0
+}
+Sprite "D6GAV0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GAW0", 0, 0
+}
+Sprite "D6GBK0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GBL0", 0, 0
+}
+Sprite "D6GBM0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GBL0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Reload Silencer DW
+Sprite "D6GEP0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GEQ0", 0, 0
+}
+Sprite "D6GEV0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GEU0", 0, 0
+}
+Sprite "D6GEW0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GEU0", 0, 0
+}
+Sprite "D6GFK0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GFL0", 0, 0
+}
+Sprite "D6GFM0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GFL0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Reload and Rechamber
+Sprite "D5GCC0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0Q0", 0, 0
+}
+Sprite "D5GCD0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0R0", 0, 0
+}
+Sprite "D5GCE0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0S0", 0, 0
+}
+Sprite "D5GCF0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0T0", 0, 0
+}
+Sprite "D5GCG0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0U0", 0, 0
+}
+Sprite "D5GCH0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0V0", 0, 0
+}
+Sprite "D5GCI0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0W0", 0, 0
+}
+Sprite "D5GCJ0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0X0", 0, 0
+}
+Sprite "D5GCK0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0Y0", 0, 0
+}
+Sprite "D5GCL0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G0Z0", 0, 0
+}
+Sprite "D5GCM0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G1A0", 0, 0
+}
+Sprite "D5GCN0", 320, 168
+{
+	Offset 0, 0
+	Patch "D0G1B0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Slide DW
+Sprite "D6GIX0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GIE0", 0, 0
+}
+Sprite "D6GIY0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GIC0", 0, 0
+}
+Sprite "D6GIZ0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GIA0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Slide DW Silencer
+Sprite "D6GJH0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJI0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJJ0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJK0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJL0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJM0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJN0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJO0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJP0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJQ0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJR0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJS0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJT0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJU0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJV0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJW0", 400, 178
+{
+	Offset 40, 0
+	Patch "D6GJG0", 0, 0
+}
+Sprite "D6GJX0", 320, 178
+{
+	Offset 0, 0
+	Patch "D6GJE0", 0, 0
+}
+Sprite "D6GJY0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GJC0", 0, 0
+}
+Sprite "D6GJZ0", 320, 168
+{
+	Offset 0, 0
+	Patch "D6GJA0", 0, 0
+}
+
+// WEAPONS/Slot 2/Pistol/Smooth Animation/Slide Silencer
+Sprite "D5GZH0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZI0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZJ0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZK0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZL0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZM0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZN0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZO0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZP0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZQ0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZR0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZS0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZT0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZU0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}
+Sprite "D5GZV0", 320, 178
+{
+	Offset 0, 0
+	Patch "D5GZG0", 0, 0
+}

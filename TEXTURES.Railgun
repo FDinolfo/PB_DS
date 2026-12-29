@@ -1,0 +1,260 @@
+// Railgun: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 7/Railgun/Kick/Blue
+Sprite "R090M0", 427, 200
+{
+	Offset 55, 32
+	Patch "R084U0", 0, 0
+}
+Sprite "R090N0", 427, 200
+{
+	Offset 55, 32
+	Patch "R084V0", 0, 0
+}
+Sprite "R091F0", 427, 200
+{
+	Offset 55, 32
+	Patch "R091E0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/ModeSwap/BlueToRed/EmptyToFull
+Sprite "R017M0", 427, 200
+{
+	Offset 55, 32
+	Patch "R014M0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Reload/Part2/Blue
+Sprite "R046A0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045A0", 0, 0
+}
+Sprite "R046R0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045R0", 0, 0
+}
+Sprite "R046S0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045S0", 0, 0
+}
+Sprite "R046T0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045T0", 0, 0
+}
+Sprite "R046U0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045U0", 0, 0
+}
+Sprite "R046V0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045V0", 0, 0
+}
+Sprite "R046W0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045W0", 0, 0
+}
+Sprite "R046X0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045X0", 0, 0
+}
+Sprite "R046Y0", 427, 200
+{
+	Offset 55, 32
+	Patch "R045Y0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Reload/Part3/Blue/Low
+Sprite "R057A0", 427, 200
+{
+	Offset 55, 32
+	Patch "R055A0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Reload/Part3/Blue/Partial
+Sprite "R059A0", 427, 200
+{
+	Offset 55, 32
+	Patch "R053A0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Reload/Part3/Blue/PartialToRechamber
+Sprite "R061A0", 427, 200
+{
+	Offset 55, 32
+	Patch "R055A0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Reload/Part3/Red/Partial
+Sprite "R070A0", 427, 200
+{
+	Offset 55, 32
+	Patch "R064A0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Reload/Part3/Red/PartialToRechamber
+Sprite "R072A0", 427, 200
+{
+	Offset 55, 32
+	Patch "R066A0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Scope/ScopeDown/Red
+Sprite "R035C0", 427, 200
+{
+	Offset 55, 32
+	Patch "R034C0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Scope/ScopedFire/Blue
+Sprite "R038F0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038E0", 0, 0
+}
+Sprite "R038G0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038E0", 0, 0
+}
+Sprite "R038H0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038E0", 0, 0
+}
+Sprite "R038I0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038E0", 0, 0
+}
+Sprite "R038J0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038E0", 0, 0
+}
+Sprite "R038K0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038E0", 0, 0
+}
+Sprite "R038M0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038E0", 0, 0
+}
+Sprite "R038O0", 500, 250
+{
+	Offset 90, 57
+	Patch "R038L0", 0, 0
+}
+
+// WEAPONS/Slot 7/Railgun/Scope/ScopedFire/Red
+Sprite "R039G0", 427, 200
+{
+	Offset 53, 32
+	Patch "R039C0", 0, 0
+}
+Sprite "R039M0", 427, 200
+{
+	Offset 53, 32
+	Patch "R039I0", 0, 0
+}
+Sprite "R039S0", 427, 200
+{
+	Offset 53, 32
+	Patch "R039O0", 0, 0
+}
+Sprite "R039Y0", 427, 200
+{
+	Offset 53, 32
+	Patch "R039T0", 0, 0
+}
+Sprite "R040C0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040B0", 0, 0
+}
+Sprite "R040D0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040B0", 0, 0
+}
+Sprite "R040E0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040B0", 0, 0
+}
+Sprite "R040F0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040B0", 0, 0
+}
+Sprite "R040G0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040B0", 0, 0
+}
+Sprite "R040M0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040L0", 0, 0
+}
+Sprite "R040N0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040L0", 0, 0
+}
+Sprite "R040O0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040L0", 0, 0
+}
+Sprite "R040P0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040L0", 0, 0
+}
+Sprite "R040Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040L0", 0, 0
+}
+Sprite "R040R0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040L0", 0, 0
+}
+Sprite "R040S0", 427, 200
+{
+	Offset 53, 32
+	Patch "R040L0", 0, 0
+}
+Sprite "R096Z0", 427, 200
+{
+	Offset 53, 32
+	Patch "R039E0", 0, 0
+}
+Sprite "R097Z0", 427, 200
+{
+	Offset 53, 32
+	Patch "R039K0", 0, 0
+}
+Sprite "R098Z0", 427, 200
+{
+	Offset 53, 32
+	Patch "R039Q0", 0, 0
+}

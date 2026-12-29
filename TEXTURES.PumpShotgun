@@ -1,0 +1,100 @@
+// Pump Shotgun: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 3/PumpShotgun
+Sprite "SH00G0", 139, 114
+{
+	Offset -141, -63
+	Patch "SH00F0", 0, 0
+}
+Sprite "SH00J0", 102, 140
+{
+	Offset -233, -28
+	Patch "SH00E0", 0, 0
+}
+Sprite "SH00K0", 139, 114
+{
+	Offset -168, -55
+	Patch "SH00F0", 0, 0
+}
+
+// WEAPONS/Slot 3/PumpShotgun/IronSights
+Sprite "SHT4E0", 280, 147
+{
+	Offset -19, -39
+	Patch "SHT4D0", 0, 0
+}
+Sprite "SHT4J0", 320, 168
+{
+	Offset 0, -1
+	Patch "SHT4A0", 0, 0
+}
+Sprite "SHT6E0", 280, 147
+{
+	Offset -19, -39
+	Patch "SHT6D0", 0, 0
+}
+Sprite "SHT6I0", 320, 168
+{
+	Offset 0, -1
+	Patch "SHT4I0", 0, 0
+}
+Sprite "SHT6J0", 320, 168
+{
+	Offset 0, -1
+	Patch "SHT6A0", 0, 0
+}
+Sprite "SHT8E0", 280, 147
+{
+	Offset -19, -39
+	Patch "SHT8D0", 0, 0
+}
+Sprite "SHT8I0", 320, 168
+{
+	Offset 0, -1
+	Patch "SHT4I0", 0, 0
+}
+Sprite "SHT8J0", 320, 168
+{
+	Offset 0, -1
+	Patch "SHT8A0", 0, 0
+}
+Sprite "SHT8T0", 320, 168
+{
+	Offset 0, -1
+	Patch "SHT8S0", 0, 0
+}
+
+// WEAPONS/Slot 3/PumpShotgun/Magazine/Reloading/Insertion
+Sprite "SHTMR0", 320, 200
+{
+	Offset -4, 31
+	Patch "SHMGF0", 0, 0
+}
+
+// WEAPONS/Slot 3/PumpShotgun/Pumping/Colored
+Sprite "SHTFK0", 320, 200
+{
+	Offset 0, 31
+	Patch "SHTDP0", 0, 0
+}
+
+// WEAPONS/Slot 3/PumpShotgun/Reloading
+Sprite "SSHRP0", 320, 200
+{
+	Offset 0, 31
+	Patch "SHTGK0", 0, 0
+}
+
+// WEAPONS/Slot 3/PumpShotgun/Reloading/Colored
+Sprite "SHTSP0", 320, 200
+{
+	Offset 0, 31
+	Patch "SHTAK0", 0, 0
+}

@@ -1,0 +1,344 @@
+// UAC SMG: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 2/UACSMG
+Sprite "A1S1E0", 320, 261
+{
+	Offset -1, 93
+	Patch "A0F4R0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/HK Slap
+Sprite "HKSQF0", 640, 225
+{
+	Offset 169, 42
+	Patch "HKSQB0", 0, 0
+}
+Sprite "HKSQG0", 640, 225
+{
+	Offset 187, 21
+	Patch "HKSQB0", 0, 0
+}
+Sprite "HKSQH0", 640, 225
+{
+	Offset 197, -6
+	Patch "HKSQB0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/HK Slap/suppressed
+Sprite "HKSSF0", 640, 225
+{
+	Offset 169, 42
+	Patch "HKSSB0", 0, 0
+}
+Sprite "HKSSG0", 640, 225
+{
+	Offset 187, 21
+	Patch "HKSSB0", 0, 0
+}
+Sprite "HKSSH0", 640, 225
+{
+	Offset 197, -6
+	Patch "HKSSB0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Reload
+Sprite "A1F5D0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5C0", 0, 0
+}
+Sprite "A1F5E0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5C0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Reload/bolt pull
+Sprite "A4FPA0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4A0", 0, 0
+}
+Sprite "A4FPB0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4B0", 0, 0
+}
+Sprite "A4FPC0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4C0", 0, 0
+}
+Sprite "A4FPD0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4D0", 0, 0
+}
+Sprite "A4FPQ0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F1C0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Reload/silencer
+Sprite "ASF1L0", 320, 261
+{
+	Offset -1, 93
+	Patch "ASF1K0", 0, 0
+}
+Sprite "ASF1U0", 320, 261
+{
+	Offset -1, 93
+	Patch "ASF1T0", 0, 0
+}
+Sprite "ASF1V0", 320, 261
+{
+	Offset -1, 93
+	Patch "ASF1T0", 0, 0
+}
+Sprite "ASF1Z0", 320, 261
+{
+	Offset -1, 93
+	Patch "ASF1Y0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Reload/unloaded empty whatever/bolt back
+Sprite "A4FBE0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4FBD0", 0, 0
+}
+Sprite "A4FBF0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4FBD0", 0, 0
+}
+Sprite "A4FBJ0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4FBI0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Reload/unloaded empty whatever/empty to load
+Sprite "A4F1U0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F1T0", 0, 0
+}
+Sprite "A4F1V0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F1S0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Reload/unloaded empty whatever/loaded to empty
+Sprite "A4F1J0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F1I0", 0, 0
+}
+Sprite "A4F1K0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F1I0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Reload/unloaded empty whatever/suppressor overlay
+Sprite "ASF4C0", 320, 261
+{
+	Offset -1, 93
+	Patch "ASF3B0", 0, 0
+}
+Sprite "ASF4D0", 320, 261
+{
+	Offset -1, 93
+	Patch "ASF3A0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Respect
+Sprite "A5F5J0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3P0", 0, 0
+}
+Sprite "A5F5L0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3R0", 0, 0
+}
+Sprite "A5F5M0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3S0", 0, 0
+}
+Sprite "A5F5N0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3R0", 0, 0
+}
+Sprite "A5F5O0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3P0", 0, 0
+}
+Sprite "A5F6G0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3O0", 0, 0
+}
+Sprite "A5F6H0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3N0", 0, 0
+}
+Sprite "A5F6I0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3M0", 0, 0
+}
+Sprite "A5F6J0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3L0", 0, 0
+}
+Sprite "A5F6K0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3K0", 0, 0
+}
+Sprite "A5F6L0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3J0", 0, 0
+}
+Sprite "A5F6M0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3I0", 0, 0
+}
+Sprite "A5F6N0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3H0", 0, 0
+}
+Sprite "A5F6O0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3G0", 0, 0
+}
+Sprite "A5F6Q0", 320, 261
+{
+	Offset -1, 93
+	Patch "A5F6P0", 0, 0
+}
+Sprite "A5F7R0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4W0", 0, 0
+}
+Sprite "A5F7S0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4X0", 0, 0
+}
+Sprite "A5F7T0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4Y0", 0, 0
+}
+Sprite "A5F7U0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F4Z0", 0, 0
+}
+Sprite "A5F7V0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5A0", 0, 0
+}
+Sprite "A5F7W0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5B0", 0, 0
+}
+Sprite "A5F7X0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5C0", 0, 0
+}
+Sprite "A5F8A0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5F0", 0, 0
+}
+Sprite "A5F8B0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5G0", 0, 0
+}
+Sprite "A5F8C0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5H0", 0, 0
+}
+Sprite "A5F8D0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5I0", 0, 0
+}
+Sprite "A5F8E0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5J0", 0, 0
+}
+Sprite "A5F8F0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5K0", 0, 0
+}
+Sprite "A5F8G0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1F5L0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Silencer
+Sprite "A0F3T0", 320, 261
+{
+	Offset -1, 93
+	Patch "A0F3R0", 0, 0
+}
+Sprite "A0F3U0", 320, 261
+{
+	Offset -1, 93
+	Patch "A0F3P0", 0, 0
+}
+
+// WEAPONS/Slot 2/UACSMG/Silencer/empty
+Sprite "A4F3Q0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3P0", 0, 0
+}
+Sprite "A4F3T0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3R0", 0, 0
+}
+Sprite "A4F3U0", 320, 261
+{
+	Offset -1, 93
+	Patch "A4F3P0", 0, 0
+}
+Sprite "A4F4R0", 320, 261
+{
+	Offset -1, 93
+	Patch "A1SUE0", 0, 0
+}

@@ -1,0 +1,302 @@
+// Revolver: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 2/REVOLVER/DualMag/FireIndividual
+Sprite "41V1H0", 320, 200
+{
+	Offset 0, 32
+	Patch "40V1J0", 0, 0
+}
+
+// WEAPONS/Slot 2/REVOLVER/DualMag/Reload
+Sprite "42V2J0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1E0", 0, 0
+}
+Sprite "42V2K0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1F0", 0, 0
+}
+
+// WEAPONS/Slot 2/REVOLVER/DualMag/Unload
+Sprite "43V1A0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1A0", 0, 0
+}
+Sprite "43V1B0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1B0", 0, 0
+}
+Sprite "43V1C0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1C0", 0, 0
+}
+Sprite "43V1D0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1D0", 0, 0
+}
+Sprite "43V1E0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1E0", 0, 0
+}
+Sprite "43V1F0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1F0", 0, 0
+}
+Sprite "43V2C0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2F0", 0, 0
+}
+Sprite "43V2D0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2G0", 0, 0
+}
+Sprite "43V2E0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2H0", 0, 0
+}
+Sprite "43V2F0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2I0", 0, 0
+}
+Sprite "43V2G0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1E0", 0, 0
+}
+Sprite "43V2H0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1F0", 0, 0
+}
+Sprite "43V3E0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3K0", 0, 0
+}
+Sprite "43V3F0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3L0", 0, 0
+}
+Sprite "43V3G0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3M0", 0, 0
+}
+Sprite "43V3H0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3N0", 0, 0
+}
+
+// WEAPONS/Slot 2/REVOLVER/FanFire
+Sprite "R5V1P0", 320, 200
+{
+	Offset 1, 32
+	Patch "R5V1H0", 0, 0
+}
+
+// WEAPONS/Slot 2/REVOLVER/Reload
+Sprite "R6V1G0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1C0", 0, 0
+}
+Sprite "R6V1H0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1D0", 0, 0
+}
+Sprite "R6V1I0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1E0", 0, 0
+}
+Sprite "R6V1J0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1F0", 0, 0
+}
+Sprite "R6V1K0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1G0", 0, 0
+}
+Sprite "R6V1U0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2V0", 0, 0
+}
+Sprite "R6V1V0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2W0", 0, 0
+}
+Sprite "R6V1W0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2X0", 0, 0
+}
+Sprite "R6V1X0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2Y0", 0, 0
+}
+Sprite "R6V1Y0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V2Z0", 0, 0
+}
+Sprite "R6V1Z0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3A0", 0, 0
+}
+Sprite "R6V2A0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3B0", 0, 0
+}
+Sprite "R6V2B0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3C0", 0, 0
+}
+Sprite "R6V2C0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3D0", 0, 0
+}
+Sprite "R6V2D0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3E0", 0, 0
+}
+Sprite "R6V2E0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3F0", 0, 0
+}
+Sprite "R6V2F0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V3G0", 0, 0
+}
+
+// WEAPONS/Slot 2/REVOLVER/Unload
+Sprite "R7V1A0", 320, 200
+{
+	Offset 0, 32
+	Patch "R6V1A0", 0, 0
+}
+Sprite "R7V1B0", 320, 200
+{
+	Offset 0, 32
+	Patch "R6V1B0", 0, 0
+}
+Sprite "R7V1C0", 320, 200
+{
+	Offset 0, 32
+	Patch "R6V1C0", 0, 0
+}
+Sprite "R7V1D0", 320, 200
+{
+	Offset 0, 32
+	Patch "R6V1D0", 0, 0
+}
+Sprite "R7V1E0", 320, 200
+{
+	Offset 0, 32
+	Patch "R6V1E0", 0, 0
+}
+Sprite "R7V1F0", 320, 200
+{
+	Offset 0, 32
+	Patch "R6V1F0", 0, 0
+}
+Sprite "R7V1G0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1C0", 0, 0
+}
+Sprite "R7V1H0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1D0", 0, 0
+}
+Sprite "R7V1I0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1E0", 0, 0
+}
+Sprite "R7V1J0", 320, 200
+{
+	Offset 0, 32
+	Patch "42V1F0", 0, 0
+}
+Sprite "R7V1K0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V1G0", 0, 0
+}
+Sprite "R7V1W0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V2U0", 0, 0
+}
+Sprite "R7V1X0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V2V0", 0, 0
+}
+Sprite "R7V1Y0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V2W0", 0, 0
+}
+Sprite "R7V1Z0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V2X0", 0, 0
+}
+Sprite "R7V2A0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V2Y0", 0, 0
+}
+Sprite "R7V2B0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V2Z0", 0, 0
+}
+Sprite "R7V2D0", 320, 200
+{
+	Offset 0, 32
+	Patch "43V1Z0", 0, 0
+}
+
+// WEAPONS/Slot 2/REVOLVER/WeaponRespect
+Sprite "R2V5K0", 320, 200
+{
+	Offset 0, 32
+	Patch "R2V5I0", 0, 0
+}

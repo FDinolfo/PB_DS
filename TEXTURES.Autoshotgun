@@ -1,0 +1,330 @@
+// Autoshotgun: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Draw
+Sprite "AG10D0", 320, 320
+{
+	Offset 3, 144
+	Patch "AG10C0", 0, 0
+}
+Sprite "AG10G0", 320, 320
+{
+	Offset -1, 151
+	Patch "AG01N0", 0, 0
+}
+Sprite "AG10H0", 320, 320
+{
+	Offset -1, 151
+	Patch "AG01N0", 0, 0
+}
+Sprite "AU10H0", 320, 320
+{
+	Offset -2, 151
+	Patch "AR24A0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Draw/CycleEFGH
+Sprite "AU01H0", 320, 320
+{
+	Offset -2, 151
+	Patch "AR01A0", 0, 0
+}
+Sprite "AU02H0", 320, 320
+{
+	Offset -2, 151
+	Patch "AR02A0", 0, 0
+}
+Sprite "AU03H0", 320, 320
+{
+	Offset -2, 151
+	Patch "AR03A0", 0, 0
+}
+Sprite "AU22H0", 320, 320
+{
+	Offset -2, 151
+	Patch "AR22A0", 0, 0
+}
+Sprite "AU23H0", 320, 320
+{
+	Offset -2, 151
+	Patch "AR23A0", 0, 0
+}
+Sprite "AU24E0", 320, 320
+{
+	Offset -1, 152
+	Patch "AU10E0", 0, 0
+}
+Sprite "AU24F0", 320, 320
+{
+	Offset -1, 152
+	Patch "AU10F0", 0, 0
+}
+Sprite "AU24G0", 320, 320
+{
+	Offset -1, 152
+	Patch "AU10G0", 0, 0
+}
+Sprite "AU24H0", 320, 320
+{
+	Offset -2, 151
+	Patch "AR24A0", 0, 0
+}
+Sprite "AU2ME0", 320, 320
+{
+	Offset -1, 152
+	Patch "AU02E0", 0, 0
+}
+Sprite "AU2MF0", 320, 320
+{
+	Offset -1, 152
+	Patch "AU02F0", 0, 0
+}
+Sprite "AU2MH0", 320, 320
+{
+	Offset -2, 151
+	Patch "ARMDA0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/DualSelect
+Sprite "AG60A0", 320, 320
+{
+	Offset -1, 152
+	Patch "AG01N0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Fire/CycleFire
+Sprite "AF02I0", 320, 320
+{
+	Offset -2, 151
+	Patch "AF01I0", 0, 0
+}
+Sprite "AUMDA0", 320, 320
+{
+	Offset -2, 151
+	Patch "AU22A0", 0, 0
+}
+Sprite "AUMDB0", 320, 320
+{
+	Offset -2, 151
+	Patch "AU22B0", 0, 0
+}
+Sprite "AUMDC0", 320, 320
+{
+	Offset -2, 151
+	Patch "AU22C0", 0, 0
+}
+Sprite "AUMDD0", 320, 320
+{
+	Offset -2, 151
+	Patch "AU23D0", 0, 0
+}
+Sprite "AUMDE0", 320, 320
+{
+	Offset -2, 151
+	Patch "AF22E0", 0, 0
+}
+Sprite "AUMDF0", 320, 320
+{
+	Offset -2, 151
+	Patch "AF22F0", 0, 0
+}
+Sprite "AUMDH0", 320, 320
+{
+	Offset -2, 151
+	Patch "AF22H0", 0, 0
+}
+Sprite "AUMDI0", 320, 320
+{
+	Offset -2, 151
+	Patch "AF22I0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Pumping
+Sprite "AG40M0", 320, 320
+{
+	Offset -1, 151
+	Patch "AG40K0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Reloading/Chamber
+Sprite "AG31A0", 320, 320
+{
+	Offset -1, 151
+	Patch "AG01N0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Reloading/Drums
+Sprite "AU30A0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR24A0", 0, 0
+}
+Sprite "AU30K0", 320, 320
+{
+	Offset -2, 152
+	Patch "AU24K0", 0, 0
+}
+Sprite "AU30L0", 320, 320
+{
+	Offset -2, 152
+	Patch "AU24L0", 0, 0
+}
+Sprite "AU30M0", 320, 320
+{
+	Offset -2, 152
+	Patch "AU24M0", 0, 0
+}
+Sprite "AU31M0", 320, 320
+{
+	Offset -2, 152
+	Patch "AT24M0", 0, 0
+}
+Sprite "AU31N0", 320, 320
+{
+	Offset -2, 152
+	Patch "AT24N0", 0, 0
+}
+Sprite "AU31O0", 320, 320
+{
+	Offset -2, 152
+	Patch "AT24O0", 0, 0
+}
+Sprite "AU33C0", 320, 320
+{
+	Offset -2, 152
+	Patch "AU33B0", 0, 0
+}
+Sprite "AU33D0", 320, 320
+{
+	Offset -2, 152
+	Patch "AS24D0", 0, 0
+}
+Sprite "AU33E0", 320, 320
+{
+	Offset -2, 152
+	Patch "AS24E0", 0, 0
+}
+Sprite "AU33F0", 320, 320
+{
+	Offset -2, 152
+	Patch "AS24F0", 0, 0
+}
+Sprite "AU33G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR24A0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Reloading/Drums/Cycle
+Sprite "AR22G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR03G0", 0, 0
+}
+Sprite "AR22H0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR03H0", 0, 0
+}
+Sprite "AR22I0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR03I0", 0, 0
+}
+Sprite "ARMDG0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR03G0", 0, 0
+}
+Sprite "ARMDH0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR03H0", 0, 0
+}
+Sprite "ARMDI0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR03I0", 0, 0
+}
+Sprite "AS01G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR01A0", 0, 0
+}
+Sprite "AS02G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR02A0", 0, 0
+}
+Sprite "AS03G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR03A0", 0, 0
+}
+Sprite "AS22G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR22A0", 0, 0
+}
+Sprite "AS23G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR23A0", 0, 0
+}
+Sprite "AS24G0", 320, 320
+{
+	Offset -2, 152
+	Patch "AR24A0", 0, 0
+}
+Sprite "ASMDG0", 320, 320
+{
+	Offset -2, 152
+	Patch "ARMDA0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Reloading/Drums/Full
+Sprite "AU34M0", 320, 320
+{
+	Offset 1, 152
+	Patch "AU34L0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/Reloading/Drums/Full/DrumOut
+Sprite "AV24L0", 320, 320
+{
+	Offset 1, 152
+	Patch "AU34L0", 0, 0
+}
+Sprite "AV24M0", 320, 320
+{
+	Offset 1, 152
+	Patch "AU34L0", 0, 0
+}
+Sprite "AV24N0", 320, 320
+{
+	Offset 1, 152
+	Patch "AU34N0", 0, 0
+}
+
+// WEAPONS/Slot 3/AUTOSHOTTY/WeaponInspect
+Sprite "AG00M0", 320, 320
+{
+	Offset -1, 151
+	Patch "AG00L0", 0, 0
+}
+Sprite "AG00N0", 320, 320
+{
+	Offset -1, 151
+	Patch "AG00L0", 0, 0
+}
+Sprite "AG00U0", 320, 320
+{
+	Offset 3, 129
+	Patch "AG00L0", 0, 0
+}

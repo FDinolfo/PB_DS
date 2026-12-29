@@ -1,0 +1,75 @@
+// Misc items: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Misc/Items
+Sprite "XHFFN0", 320, 200
+{
+	Offset 17, -8
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFO0", 320, 200
+{
+	Offset 10, -5
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFP0", 320, 200
+{
+	Offset 0, -3
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFQ0", 320, 200
+{
+	Offset -10, 0
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFR0", 320, 200
+{
+	Offset -22, -2
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFS0", 320, 200
+{
+	Offset -35, -4
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFT0", 320, 200
+{
+	Offset -42, -9
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFU0", 320, 200
+{
+	Offset -50, -14
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFV0", 320, 200
+{
+	Offset -57, -22
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFW0", 320, 200
+{
+	Offset -65, -30
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFX0", 320, 200
+{
+	Offset -72, -40
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFY0", 320, 200
+{
+	Offset -80, -50
+	Patch "XHFFM0", 0, 0
+}
+Sprite "XHFFZ0", 320, 200
+{
+	Offset -88, -60
+	Patch "XHFFM0", 0, 0
+}

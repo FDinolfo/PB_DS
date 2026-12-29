@@ -1,0 +1,333 @@
+// Chex Rifle: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 4/ChexRifle
+Sprite "CHREK0", 381, 200
+{
+	Offset 50, 32
+	Patch "CHREE0", 0, 0
+}
+
+// WEAPONS/Slot 4/ChexRifle/Reload
+Sprite "CXR1O0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1N0", 0, 0
+}
+Sprite "CXR1P0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1N0", 0, 0
+}
+Sprite "CXR1X0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1W0", 0, 0
+}
+Sprite "CXR1Y0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1W0", 0, 0
+}
+Sprite "CXR2B0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2A0", 0, 0
+}
+Sprite "CXR2C0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2A0", 0, 0
+}
+Sprite "CXR2D0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2A0", 0, 0
+}
+Sprite "CXR2K0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2J0", 0, 0
+}
+Sprite "CXR2L0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2J0", 0, 0
+}
+Sprite "CXR2M0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2J0", 0, 0
+}
+Sprite "CXR2R0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2Q0", 0, 0
+}
+Sprite "CXR2S0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2O0", 0, 0
+}
+Sprite "CXR2W0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2V0", 0, 0
+}
+Sprite "CXR2X0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2V0", 0, 0
+}
+Sprite "CXR2Y0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2V0", 0, 0
+}
+Sprite "CXR2Z0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR2V0", 0, 0
+}
+Sprite "CXR3B0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1L0", 0, 0
+}
+Sprite "CXR3E0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1F0", 0, 0
+}
+Sprite "CXR3F0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1E0", 0, 0
+}
+Sprite "CXR3G0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1D0", 0, 0
+}
+Sprite "CXR3H0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1C0", 0, 0
+}
+Sprite "CXR3I0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1B0", 0, 0
+}
+Sprite "CXR3J0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXR1A0", 0, 0
+}
+
+// WEAPONS/Slot 4/ChexRifle/Reload/Empty
+Sprite "CXREO0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXREN0", 0, 0
+}
+Sprite "CXREP0", 381, 200
+{
+	Offset 25, 32
+	Patch "CXREN0", 0, 0
+}
+
+// WEAPONS/Slot 4/ChexRifle/Reload/Unload
+Sprite "CHRUB0", 381, 200
+{
+	Offset 25, 32
+	Patch "CHRUA0", 0, 0
+}
+
+// WEAPONS/Slot 4/ChexRifle/Respect
+Sprite "CRR1E0", 381, 200
+{
+	Offset 51, 32
+	Patch "CHREE0", 0, 0
+}
+Sprite "CRR1J0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1H0", 0, 0
+}
+Sprite "CRR1K0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1G0", 0, 0
+}
+Sprite "CRR1L0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1F0", 0, 0
+}
+Sprite "CRR1M0", 381, 200
+{
+	Offset 51, 32
+	Patch "CHREE0", 0, 0
+}
+Sprite "CRR1N0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1F0", 0, 0
+}
+Sprite "CRR1O0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1G0", 0, 0
+}
+Sprite "CRR1P0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1H0", 0, 0
+}
+Sprite "CRR1Q0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1I0", 0, 0
+}
+Sprite "CRR1R0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1H0", 0, 0
+}
+Sprite "CRR1S0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1G0", 0, 0
+}
+Sprite "CRR1T0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1F0", 0, 0
+}
+Sprite "CRR1U0", 381, 200
+{
+	Offset 51, 32
+	Patch "CHREE0", 0, 0
+}
+Sprite "CRR1V0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1F0", 0, 0
+}
+Sprite "CRR1W0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1G0", 0, 0
+}
+Sprite "CRR1X0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1H0", 0, 0
+}
+Sprite "CRR1Y0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1I0", 0, 0
+}
+Sprite "CRR1Z0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1H0", 0, 0
+}
+Sprite "CRR2A0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1G0", 0, 0
+}
+Sprite "CRR2B0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR1F0", 0, 0
+}
+Sprite "CRR2C0", 381, 200
+{
+	Offset 51, 32
+	Patch "CHREE0", 0, 0
+}
+Sprite "CRR2J0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR2I0", 0, 0
+}
+Sprite "CRR2K0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR2I0", 0, 0
+}
+Sprite "CRR2L0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR2I0", 0, 0
+}
+Sprite "CRR2M0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR2I0", 0, 0
+}
+Sprite "CRR2N0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR2I0", 0, 0
+}
+Sprite "CRR2O0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR2I0", 0, 0
+}
+Sprite "CRR2P0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR2I0", 0, 0
+}
+Sprite "CRR3Z0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR3Y0", 0, 0
+}
+Sprite "CRR4A0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR3Y0", 0, 0
+}
+Sprite "CRR4B0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR3Y0", 0, 0
+}
+Sprite "CRR4C0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR3Y0", 0, 0
+}
+Sprite "CRR4D0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR3Y0", 0, 0
+}
+Sprite "CRR4E0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR3Y0", 0, 0
+}
+Sprite "CRR4F0", 381, 200
+{
+	Offset 51, 32
+	Patch "CRR3Y0", 0, 0
+}
+Sprite "CRR4N0", 381, 200
+{
+	Offset 51, 32
+	Patch "CHREE0", 0, 0
+}

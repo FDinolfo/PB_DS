@@ -1,0 +1,105 @@
+// Executions: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Misc/Execution
+Sprite "G000H0", 434, 360
+{
+	Offset 58, 122
+	Patch "G000G0", 0, 0
+}
+Sprite "G000L0", 427, 200
+{
+	Offset 142, -3
+	Patch "G000K0", 0, 0
+}
+Sprite "G000N0", 427, 200
+{
+	Offset 199, -24
+	Patch "G000M0", 0, 0
+}
+Sprite "G004L0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004G0", 0, 0
+}
+Sprite "G004M0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004S0", 0, 0
+}
+Sprite "G004P0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004V0", 0, 0
+}
+Sprite "G004R0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004S0", 0, 0
+}
+Sprite "G004T0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004N0", 0, 0
+}
+Sprite "G004U0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004O0", 0, 0
+}
+Sprite "G004W0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004Q0", 0, 0
+}
+Sprite "G004X0", 434, 200
+{
+	Offset 57, 32
+	Patch "G004S0", 0, 0
+}
+Sprite "PBFTL0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTG0", 0, 0
+}
+Sprite "PBFTR0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTM0", 0, 0
+}
+Sprite "PBFTS0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTM0", 0, 0
+}
+Sprite "PBFTT0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTN0", 0, 0
+}
+Sprite "PBFTU0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTO0", 0, 0
+}
+Sprite "PBFTV0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTP0", 0, 0
+}
+Sprite "PBFTW0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTQ0", 0, 0
+}
+Sprite "PBFTX0", 434, 200
+{
+	Offset 57, 32
+	Patch "PBFTM0", 0, 0
+}

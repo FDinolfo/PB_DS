@@ -1,0 +1,270 @@
+// Super Shotgun: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 3/SSG
+Sprite "SHO8K0", 320, 168
+{
+	Offset 1, -30
+	Patch "SHO8H0", 0, 0
+}
+Sprite "SHO8L0", 320, 168
+{
+	Offset 1, -21
+	Patch "SHO8E0", 0, 0
+}
+Sprite "SHO8M0", 320, 168
+{
+	Offset 1, -3
+	Patch "SHO8C0", 0, 0
+}
+
+// WEAPONS/Slot 3/SSG/Kick
+Sprite "SG21A0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG53T0", 0, 0
+}
+
+// WEAPONS/Slot 3/SSG/Reload
+Sprite "SG10S0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG10R0", 0, 0
+}
+Sprite "SG10T0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG10Q0", 0, 0
+}
+Sprite "SG11B0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG11A0", 0, 0
+}
+Sprite "SG11C0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG11A0", 0, 0
+}
+Sprite "SG11M0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG11L0", 0, 0
+}
+Sprite "SG11T0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG53T0", 0, 0
+}
+
+// WEAPONS/Slot 3/SSG/Reload/One Shell
+Sprite "SG12K0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG12J0", 0, 0
+}
+Sprite "SG12L0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG12J0", 0, 0
+}
+Sprite "SG12M0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG12J0", 0, 0
+}
+
+// WEAPONS/Slot 3/SSG/Select
+Sprite "SG1SA0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG53T0", 0, 0
+}
+Sprite "SG1SD0", 320, 180
+{
+	Offset 0, 6
+	Patch "SG10E0", 0, 0
+}
+
+// WEAPONS/Slot 3/SSG/WeaponRespect
+Sprite "SG50J0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG50I0", 0, 0
+}
+Sprite "SG50K0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG50I0", 0, 0
+}
+Sprite "SG50L0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG50I0", 0, 0
+}
+Sprite "SG50T0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG50S0", 0, 0
+}
+Sprite "SG50U0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG50S0", 0, 0
+}
+Sprite "SG50V0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG50S0", 0, 0
+}
+Sprite "SG51D0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51C0", 0, 0
+}
+Sprite "SG51E0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51C0", 0, 0
+}
+Sprite "SG51F0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51C0", 0, 0
+}
+Sprite "SG51G0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51C0", 0, 0
+}
+Sprite "SG51O0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51N0", 0, 0
+}
+Sprite "SG51P0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51N0", 0, 0
+}
+Sprite "SG51Q0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51N0", 0, 0
+}
+Sprite "SG51W0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG51X0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG51Y0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG51Z0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG52F0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG52E0", 0, 0
+}
+Sprite "SG52G0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG52E0", 0, 0
+}
+Sprite "SG52H0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG52E0", 0, 0
+}
+Sprite "SG52K0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51T0", 0, 0
+}
+Sprite "SG52L0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51U0", 0, 0
+}
+Sprite "SG52M0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG52N0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG52O0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG52P0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG51V0", 0, 0
+}
+Sprite "SG52V0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG52U0", 0, 0
+}
+Sprite "SG52W0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG52U0", 0, 0
+}
+Sprite "SG52X0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG52U0", 0, 0
+}
+Sprite "SG53B0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG11A0", 0, 0
+}
+Sprite "SG53C0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG11A0", 0, 0
+}
+Sprite "SG53D0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG11A0", 0, 0
+}
+Sprite "SG53L0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG53K0", 0, 0
+}
+Sprite "SG53M0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG53K0", 0, 0
+}
+Sprite "SG53N0", 320, 180
+{
+	Offset 0, 12
+	Patch "SG53K0", 0, 0
+}

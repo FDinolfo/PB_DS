@@ -1,0 +1,663 @@
+// Super Grenade Launcher: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Acid/Kick
+Sprite "S032F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S032E0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Acid/Reload
+Sprite "SL24A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422A0", 0, 0
+}
+Sprite "SL24B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422B0", 0, 0
+}
+Sprite "SL24C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422C0", 0, 0
+}
+Sprite "SL24D0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422D0", 0, 0
+}
+Sprite "SL24E0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422E0", 0, 0
+}
+Sprite "SL24F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422F0", 0, 0
+}
+Sprite "SL24G0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422G0", 0, 0
+}
+Sprite "SL24H0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422H0", 0, 0
+}
+Sprite "SL24I0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422I0", 0, 0
+}
+Sprite "SL24J0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422J0", 0, 0
+}
+Sprite "SL24K0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422K0", 0, 0
+}
+Sprite "SL24L0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422L0", 0, 0
+}
+Sprite "SL24M0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422M0", 0, 0
+}
+Sprite "SL24N0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422N0", 0, 0
+}
+Sprite "SL24O0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422O0", 0, 0
+}
+Sprite "SL24P0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422P0", 0, 0
+}
+Sprite "SL24Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422Q0", 0, 0
+}
+Sprite "SL24R0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422R0", 0, 0
+}
+Sprite "SL24S0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422S0", 0, 0
+}
+Sprite "SL24T0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422T0", 0, 0
+}
+Sprite "SL24U0", 427, 200
+{
+	Offset 53, 32
+	Patch "S422U0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Acid/UnloadNormal
+Sprite "S423A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S421A0", 0, 0
+}
+Sprite "S423B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S421B0", 0, 0
+}
+Sprite "S423C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S421C0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Cryo/Kick
+Sprite "S034F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S034E0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Cryo/Reload
+Sprite "SL44A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442A0", 0, 0
+}
+Sprite "SL44B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442B0", 0, 0
+}
+Sprite "SL44C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442C0", 0, 0
+}
+Sprite "SL44D0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442D0", 0, 0
+}
+Sprite "SL44E0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442E0", 0, 0
+}
+Sprite "SL44F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442F0", 0, 0
+}
+Sprite "SL44G0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442G0", 0, 0
+}
+Sprite "SL44H0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442H0", 0, 0
+}
+Sprite "SL44I0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442I0", 0, 0
+}
+Sprite "SL44J0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442J0", 0, 0
+}
+Sprite "SL44K0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442K0", 0, 0
+}
+Sprite "SL44L0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442L0", 0, 0
+}
+Sprite "SL44M0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442M0", 0, 0
+}
+Sprite "SL44N0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442N0", 0, 0
+}
+Sprite "SL44O0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442O0", 0, 0
+}
+Sprite "SL44P0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442P0", 0, 0
+}
+Sprite "SL44Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442Q0", 0, 0
+}
+Sprite "SL44R0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442R0", 0, 0
+}
+Sprite "SL44S0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442S0", 0, 0
+}
+Sprite "SL44T0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442T0", 0, 0
+}
+Sprite "SL44U0", 427, 200
+{
+	Offset 53, 32
+	Patch "S442U0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Cryo/UnloadNormal
+Sprite "S443A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S441A0", 0, 0
+}
+Sprite "S443B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S441B0", 0, 0
+}
+Sprite "S443C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S441C0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Frag/Kick
+Sprite "S030F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S030E0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Frag/Reload
+Sprite "SL03A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402A0", 0, 0
+}
+Sprite "SL03B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402B0", 0, 0
+}
+Sprite "SL03C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402C0", 0, 0
+}
+Sprite "SL03D0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402D0", 0, 0
+}
+Sprite "SL03E0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402E0", 0, 0
+}
+Sprite "SL03F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402F0", 0, 0
+}
+Sprite "SL03G0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402G0", 0, 0
+}
+Sprite "SL03H0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402H0", 0, 0
+}
+Sprite "SL03I0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402I0", 0, 0
+}
+Sprite "SL03J0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402J0", 0, 0
+}
+Sprite "SL03K0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402K0", 0, 0
+}
+Sprite "SL03L0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402L0", 0, 0
+}
+Sprite "SL03M0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402M0", 0, 0
+}
+Sprite "SL03N0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402N0", 0, 0
+}
+Sprite "SL03O0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402O0", 0, 0
+}
+Sprite "SL03P0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402P0", 0, 0
+}
+Sprite "SL03Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402Q0", 0, 0
+}
+Sprite "SL03R0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402R0", 0, 0
+}
+Sprite "SL03S0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402S0", 0, 0
+}
+Sprite "SL03T0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402T0", 0, 0
+}
+Sprite "SL03U0", 427, 200
+{
+	Offset 53, 32
+	Patch "S402U0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Frag/UnloadNormal
+Sprite "S403A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S401A0", 0, 0
+}
+Sprite "S403B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S401B0", 0, 0
+}
+Sprite "S403C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S401C0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Incendiary/Kick
+Sprite "S033F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S033E0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Incendiary/Reload
+Sprite "SL34A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432A0", 0, 0
+}
+Sprite "SL34B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432B0", 0, 0
+}
+Sprite "SL34C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432C0", 0, 0
+}
+Sprite "SL34D0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432D0", 0, 0
+}
+Sprite "SL34E0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432E0", 0, 0
+}
+Sprite "SL34F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432F0", 0, 0
+}
+Sprite "SL34G0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432G0", 0, 0
+}
+Sprite "SL34H0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432H0", 0, 0
+}
+Sprite "SL34I0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432I0", 0, 0
+}
+Sprite "SL34J0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432J0", 0, 0
+}
+Sprite "SL34K0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432K0", 0, 0
+}
+Sprite "SL34L0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432L0", 0, 0
+}
+Sprite "SL34M0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432M0", 0, 0
+}
+Sprite "SL34N0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432N0", 0, 0
+}
+Sprite "SL34O0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432O0", 0, 0
+}
+Sprite "SL34P0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432P0", 0, 0
+}
+Sprite "SL34Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432Q0", 0, 0
+}
+Sprite "SL34R0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432R0", 0, 0
+}
+Sprite "SL34S0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432S0", 0, 0
+}
+Sprite "SL34T0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432T0", 0, 0
+}
+Sprite "SL34U0", 427, 200
+{
+	Offset 53, 32
+	Patch "S432U0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Incendiary/UnloadNormal
+Sprite "S433A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S431A0", 0, 0
+}
+Sprite "S433B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S431B0", 0, 0
+}
+Sprite "S433C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S431C0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Sticky/Kick
+Sprite "S031F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S031E0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Sticky/Reload
+Sprite "SL14A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412A0", 0, 0
+}
+Sprite "SL14B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412B0", 0, 0
+}
+Sprite "SL14C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412C0", 0, 0
+}
+Sprite "SL14D0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412D0", 0, 0
+}
+Sprite "SL14E0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412E0", 0, 0
+}
+Sprite "SL14F0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412F0", 0, 0
+}
+Sprite "SL14G0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412G0", 0, 0
+}
+Sprite "SL14H0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412H0", 0, 0
+}
+Sprite "SL14I0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412I0", 0, 0
+}
+Sprite "SL14J0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412J0", 0, 0
+}
+Sprite "SL14K0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412K0", 0, 0
+}
+Sprite "SL14L0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412L0", 0, 0
+}
+Sprite "SL14M0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412M0", 0, 0
+}
+Sprite "SL14N0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412N0", 0, 0
+}
+Sprite "SL14O0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412O0", 0, 0
+}
+Sprite "SL14P0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412P0", 0, 0
+}
+Sprite "SL14Q0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412Q0", 0, 0
+}
+Sprite "SL14R0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412R0", 0, 0
+}
+Sprite "SL14S0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412S0", 0, 0
+}
+Sprite "SL14T0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412T0", 0, 0
+}
+Sprite "SL14U0", 427, 200
+{
+	Offset 53, 32
+	Patch "S412U0", 0, 0
+}
+
+// WEAPONS/Slot 5/SuperGrenadeLauncher/Sticky/UnloadNormal
+Sprite "S413A0", 427, 200
+{
+	Offset 53, 32
+	Patch "S411A0", 0, 0
+}
+Sprite "S413B0", 427, 200
+{
+	Offset 53, 32
+	Patch "S411B0", 0, 0
+}
+Sprite "S413C0", 427, 200
+{
+	Offset 53, 32
+	Patch "S411C0", 0, 0
+}

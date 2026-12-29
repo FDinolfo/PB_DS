@@ -1,0 +1,108 @@
+// BFG 9000: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 8/BFG9000/Empty/Kick
+Sprite "041GF0", 427, 200
+{
+	Offset 54, 32
+	Patch "041GE0", 0, 0
+}
+
+// WEAPONS/Slot 8/BFG9000/Green/Kick
+Sprite "039GA0", 427, 200
+{
+	Offset 54, 32
+	Patch "011GP0", 0, 0
+}
+
+// WEAPONS/Slot 8/BFG9000/Green/PowerDownUp
+Sprite "017GA0", 427, 200
+{
+	Offset 54, 32
+	Patch "011GA0", 0, 0
+}
+
+// WEAPONS/Slot 8/BFG9000/SFX
+Sprite "YA36B0", 600, 600
+{
+	Offset 300, 300
+	Patch "RA36B0", 0, 0
+}
+
+// WEAPONS/Slot 8/BFG9000/WeaponRespect
+Sprite "003GM0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GL0", 0, 0
+}
+Sprite "003GN0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GL0", 0, 0
+}
+Sprite "003GO0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GL0", 0, 0
+}
+Sprite "003GP0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GL0", 0, 0
+}
+Sprite "003GQ0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GL0", 0, 0
+}
+Sprite "003GR0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GL0", 0, 0
+}
+Sprite "003GS0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GL0", 0, 0
+}
+Sprite "003GT0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GK0", 0, 0
+}
+Sprite "003GU0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GJ0", 0, 0
+}
+Sprite "003GV0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GI0", 0, 0
+}
+Sprite "003GW0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GH0", 0, 0
+}
+Sprite "003GX0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GG0", 0, 0
+}
+Sprite "003GY0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GG0", 0, 0
+}
+Sprite "003GZ0", 427, 200
+{
+	Offset 54, 32
+	Patch "003GG0", 0, 0
+}

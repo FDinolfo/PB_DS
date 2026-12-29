@@ -1,0 +1,138 @@
+// Minigun: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 4/Minigun/Belt
+Sprite "MG09A0", 50, 25
+{
+	Offset -207, -153
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09B0", 50, 25
+{
+	Offset -207, -152
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09C0", 50, 25
+{
+	Offset -207, -151
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09D0", 50, 25
+{
+	Offset -207, -149
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09E0", 50, 25
+{
+	Offset -208, -147
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09F0", 50, 25
+{
+	Offset -210, -146
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09G0", 50, 25
+{
+	Offset -211, -144
+	Patch "MG08E0", 0, 0
+}
+Sprite "MG09H0", 50, 25
+{
+	Offset -216, -143
+	Patch "MG08F0", 0, 0
+}
+Sprite "MG09I0", 50, 25
+{
+	Offset -223, -143
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09J0", 50, 25
+{
+	Offset -226, -145
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09K0", 50, 25
+{
+	Offset -229, -147
+	Patch "MG08A0", 0, 0
+}
+Sprite "MG09L0", 50, 25
+{
+	Offset -229, -149
+	Patch "MG08A0", 0, 0
+}
+
+// WEAPONS/Slot 4/Minigun/Kicking
+Sprite "MG03K0", 427, 200
+{
+	Offset 48, 32
+	Patch "MG03E0", 0, 0
+}
+
+// WEAPONS/Slot 4/Minigun/Spin
+Sprite "CHAFE0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAFA0", 0, 0
+}
+Sprite "CHAFF0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAFB0", 0, 0
+}
+Sprite "CHAFG0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAFC0", 0, 0
+}
+Sprite "CHAFH0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAFD0", 0, 0
+}
+Sprite "CHAGE0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAGA0", 0, 0
+}
+Sprite "CHAGF0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAGB0", 0, 0
+}
+Sprite "CHAGG0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAGC0", 0, 0
+}
+Sprite "CHAGH0", 217, 126
+{
+	Offset -80, -52
+	Patch "CHAGD0", 0, 0
+}
+
+// WEAPONS/Slot 4/Minigun/upgraded/Kicking
+Sprite "MG33K0", 427, 200
+{
+	Offset 48, 32
+	Patch "MG33E0", 0, 0
+}
+Sprite "MG35K0", 427, 200
+{
+	Offset 48, 32
+	Patch "MG35J0", 0, 0
+}
+
+// WEAPONS/Slot 4/Minigun/upgraded/Transform
+Sprite "1CHTL0", 256, 126
+{
+	Offset -53, -48
+	Patch "8HAFE0", 0, 0
+}

@@ -1,0 +1,80 @@
+// Frag Grenade: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Equipment/FragGrenade
+Sprite "HND1J0", 188, 148
+{
+	Offset -203, -35
+	Patch "HND1I0", 0, 0
+}
+Sprite "HND1L0", 217, 157
+{
+	Offset -159, -125
+	Patch "HND1K0", 0, 0
+}
+Sprite "HND1N0", 320, 168
+{
+	Offset 5, -80
+	Patch "HND1M0", 0, 0
+}
+Sprite "HND1O0", 320, 168
+{
+	Offset 5, -89
+	Patch "HND1M0", 0, 0
+}
+Sprite "HND1P0", 320, 168
+{
+	Offset 5, -100
+	Patch "HND1M0", 0, 0
+}
+Sprite "HND1Q0", 320, 168
+{
+	Offset -5, -113
+	Patch "HND1M0", 0, 0
+}
+Sprite "HND1S0", 320, 168
+{
+	Offset 35, -25
+	Patch "HND1R0", 0, 0
+}
+Sprite "HND1T0", 320, 168
+{
+	Offset 42, -8
+	Patch "HND1R0", 0, 0
+}
+Sprite "HND1U0", 320, 168
+{
+	Offset 43, 0
+	Patch "HND1R0", 0, 0
+}
+Sprite "HND1W0", 320, 168
+{
+	Offset 35, -14
+	Patch "HND1V0", 0, 0
+}
+Sprite "HND1Y0", 320, 168
+{
+	Offset 72, -17
+	Patch "HND1X0", 0, 0
+}
+Sprite "HNDFQ0", 320, 168
+{
+	Offset -12, -27
+	Patch "HNDFP0", 0, 0
+}
+Sprite "HNDFR0", 320, 168
+{
+	Offset -18, -36
+	Patch "HNDFP0", 0, 0
+}
+Sprite "PGRND0", 16, 24
+{
+	Offset 9, 21
+	Patch "PGRNA0", 0, 0
+}

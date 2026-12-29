@@ -1,0 +1,173 @@
+// Deagle: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 2/Deagle/Draw
+Sprite "D4E0E0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0A0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Dual/Reload/Empty/OnlyLeft/Start
+Sprite "DR10A0", 320, 240
+{
+	Offset 0, 72
+	Patch "D6E3G0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Dual/Reload/Empty/OnlyRight/InsertRight
+Sprite "DR21A0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR01A0", 0, 0
+}
+Sprite "DR21M0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR01M0", 0, 0
+}
+Sprite "DR21N0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR01N0", 0, 0
+}
+Sprite "DR21O0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR01O0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Dual/Reload/Empty/OnlyRight/RechamberRight
+Sprite "DR22A0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR02A0", 0, 0
+}
+Sprite "DR22B0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR02B0", 0, 0
+}
+Sprite "DR22M0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR02M0", 0, 0
+}
+Sprite "DR22N0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR02N0", 0, 0
+}
+Sprite "DR22O0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR02O0", 0, 0
+}
+Sprite "DR22P0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR02P0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Dual/Reload/Empty/OnlyRight/Start
+Sprite "DR20V0", 320, 240
+{
+	Offset 0, 72
+	Patch "DR00V0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Dual/Reload/Partial/Start
+Sprite "DR30A0", 320, 240
+{
+	Offset 0, 72
+	Patch "D6E2G0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Dual/Transition
+Sprite "D6E3A0", 320, 240
+{
+	Offset 0, 62
+	Patch "D6E2A0", 0, 0
+}
+Sprite "D6E3B0", 320, 240
+{
+	Offset 0, 62
+	Patch "D6E2B0", 0, 0
+}
+Sprite "D6E3C0", 320, 240
+{
+	Offset 0, 72
+	Patch "D6E2C0", 0, 0
+}
+Sprite "D6E5A0", 320, 240
+{
+	Offset 0, 62
+	Patch "D6E4A0", 0, 0
+}
+Sprite "D6E5B0", 320, 240
+{
+	Offset 0, 62
+	Patch "D6E4B0", 0, 0
+}
+Sprite "D6E5C0", 320, 240
+{
+	Offset 0, 72
+	Patch "D6E4C0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Reload/Empty
+Sprite "D1E1D0", 320, 240
+{
+	Offset 0, 62
+	Patch "D1E0Q0", 0, 0
+}
+Sprite "D1E2L0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0A0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Reload/Partial
+Sprite "D0E0N0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0M0", 0, 0
+}
+
+// WEAPONS/Slot 2/Deagle/Respect
+Sprite "D4E1E0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0A0", 0, 0
+}
+Sprite "D4E1F0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0B0", 0, 0
+}
+Sprite "D4E1G0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0C0", 0, 0
+}
+Sprite "D4E1H0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0D0", 0, 0
+}
+Sprite "D4E1I0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0E0", 0, 0
+}
+Sprite "D4E1U0", 320, 240
+{
+	Offset 0, 62
+	Patch "D0E0M0", 0, 0
+}

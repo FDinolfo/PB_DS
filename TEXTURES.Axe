@@ -1,0 +1,74 @@
+// Axe: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 1/AXE/Attack1
+Sprite "AX10A0", 584, 228
+{
+	Offset 140, 60
+	Patch "AX00E0", 0, 0
+}
+Sprite "AX11A0", 584, 228
+{
+	Offset 140, 60
+	Patch "AX01E0", 0, 0
+}
+Sprite "AX12A0", 584, 228
+{
+	Offset 140, 60
+	Patch "AX02E0", 0, 0
+}
+Sprite "AX13A0", 584, 228
+{
+	Offset 140, 60
+	Patch "AX03E0", 0, 0
+}
+
+// WEAPONS/Slot 1/AXE/Attack2
+Sprite "AX20F0", 584, 228
+{
+	Offset 92, 32
+	Patch "AX20E0", 0, 0
+}
+Sprite "AX21F0", 584, 228
+{
+	Offset 92, 32
+	Patch "AX21E0", 0, 0
+}
+Sprite "AX22F0", 584, 228
+{
+	Offset 92, 32
+	Patch "AX22E0", 0, 0
+}
+Sprite "AX23F0", 584, 228
+{
+	Offset 92, 32
+	Patch "AX23E0", 0, 0
+}
+
+// WEAPONS/Slot 1/AXE/Throw
+Sprite "AX30M0", 584, 228
+{
+	Offset 120, 60
+	Patch "AX30N0", 0, 0
+}
+Sprite "AX31M0", 584, 228
+{
+	Offset 120, 60
+	Patch "AX31N0", 0, 0
+}
+Sprite "AX32N0", 584, 228
+{
+	Offset 120, 60
+	Patch "AX32M0", 0, 0
+}
+Sprite "AX33N0", 584, 228
+{
+	Offset 120, 60
+	Patch "AX33M0", 0, 0
+}

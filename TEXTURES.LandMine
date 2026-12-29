@@ -1,0 +1,15 @@
+// Land Mine: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Equipment/LandMine
+Sprite "XPFPA0", 32, 24
+{
+	Offset 16, 24
+	Patch "XPFPB0", 0, 0
+}

@@ -1,0 +1,63 @@
+// Casings: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Misc/Casings
+Sprite "DRM7I0", 30, 30
+{
+	Offset 15, 23
+	Patch "DRM7E0", 0, 0
+}
+
+// WEAPONS/Misc/Casings/Mags/Cell
+Sprite "ECELN0", 42, 34
+{
+	Offset 21, 30
+	Patch "ECELJ0", 0, 0
+}
+Sprite "ECELO0", 42, 34
+{
+	Offset 21, 31
+	Patch "ECELA0", 0, 0
+}
+Sprite "ECELP0", 42, 34
+{
+	Offset 21, 32
+	Patch "ECELD0", 0, 0
+}
+
+// WEAPONS/Misc/Casings/Mags/FlamerTank
+Sprite "FMLAE0", 27, 85
+{
+	Offset 11, 42
+	Patch "FMLAD0", 0, 0
+}
+Sprite "FMLAJ0", 27, 85
+{
+	Offset 11, 39
+	Patch "FMLAI0", 0, 0
+}
+
+// WEAPONS/Misc/Casings/Mags/MP40
+Sprite "C1P4C0", 123, 19
+{
+	Offset 61, 18
+	Patch "C1P4A0", 0, 0
+}
+
+// WEAPONS/Misc/Casings/Mags/RevolverSpeedLoader
+Sprite "RVS1I0", 50, 20
+{
+	Offset 25, 19
+	Patch "RVS1C0", 0, 0
+}
+Sprite "RVS1J0", 50, 20
+{
+	Offset 25, 19
+	Patch "RVS1G0", 0, 0
+}

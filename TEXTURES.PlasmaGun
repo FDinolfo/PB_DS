@@ -1,0 +1,104 @@
+// Plasma Gun: frames that repeat a picture another frame already has.
+//
+// These frames have no PNG of their own. Each entry gives the frame its name and
+// position (Offset), and borrows the picture of the sprite named in Patch.
+// - To move a frame, change its Offset.
+// - To repaint a picture, edit the PNG named in Patch. Every frame using it changes.
+// - To give a frame its own picture again, delete its entry and add a PNG.
+//   If both exist, the game may use the wrong one.
+
+// WEAPONS/Slot 6/PlasmaGun/Cooldown/CooldownAltFire
+Sprite "PLSGJ0", 320, 168
+{
+	Offset -1, -9
+	Patch "PLSGI0", 0, 0
+}
+Sprite "PLSGK0", 320, 168
+{
+	Offset -1, -17
+	Patch "PLSGI0", 0, 0
+}
+Sprite "PLSGL0", 320, 168
+{
+	Offset -1, -25
+	Patch "PLSGI0", 0, 0
+}
+Sprite "PLSGZ0", 320, 168
+{
+	Offset 85, -10
+	Patch "P1R2A0", 0, 0
+}
+
+// WEAPONS/Slot 6/PlasmaGun/Reload
+Sprite "P1R2B0", 320, 168
+{
+	Offset 89, -14
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2C0", 320, 168
+{
+	Offset 91, -16
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2D0", 320, 168
+{
+	Offset 92, -17
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2E0", 320, 168
+{
+	Offset 93, -19
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2F0", 320, 168
+{
+	Offset 91, -20
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2G0", 320, 168
+{
+	Offset 91, -21
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2H0", 320, 168
+{
+	Offset 90, -22
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2I0", 320, 168
+{
+	Offset 91, -22
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2J0", 320, 168
+{
+	Offset 92, -23
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2K0", 320, 168
+{
+	Offset 93, -23
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2L0", 320, 168
+{
+	Offset 93, -22
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2M0", 320, 168
+{
+	Offset 94, -21
+	Patch "P1R2A0", 0, 0
+}
+Sprite "P1R2N0", 320, 168
+{
+	Offset 94, -20
+	Patch "P1R2A0", 0, 0
+}
+
+// WEAPONS/Slot 6/PlasmaGun/WeaponRespect
+Sprite "P0R4U0", 427, 200
+{
+	Offset 55, 32
+	Patch "P0R4T0", 0, 0
+}
