@@ -2495,13 +2495,29 @@ class PlayerPawnBase : PlayerPawn
 		}
 	}
 	
-	// Snapshot only owned weapons. Later pickups still go through PB_RespectIfNeeded.
-	void MarkEntryWeaponsPresented()
+	// Weapons carried into a later map skip their intro. Later pickups still go through PB_RespectIfNeeded.
+	void MarkEntryWeaponsPresented(bool enteringMap = false)
 	{
+		// The first map keeps its intros. Total time instead of a map count, because a game can
+		// open with a dummy map that exits at once (DSINTRO), which shouldn't count as the first.
+		bool firstMap = level.totaltime < 2 * TICRATE;
+		if (firstMap && !enteringMap)
+			return;
+
 		for (let item = Inv; item != null; item = item.Inv)
 		{
 			let gun = PB_WeaponBase(item);
-			if (!gun || gun.respectInventoryItem == "" || FindInventory(gun.respectInventoryItem))
+			if (!gun || gun.respectInventoryItem == "")
+				continue;
+
+			// The dummy map lasts just long enough to use up the first weapon's intro, so give it back.
+			if (firstMap)
+			{
+				TakeInventory(gun.respectInventoryItem, 1);
+				continue;
+			}
+
+			if (FindInventory(gun.respectInventoryItem))
 				continue;
 
 			// The saw's WeaponRespect only initializes its mode before normal selection.
