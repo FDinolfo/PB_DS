@@ -152,7 +152,8 @@ class NashGoreSquishyGibs : RealGibs
 	States
 	{
 	Spawn:
-		SQSH A -1;
+		SQSH A 140;
+		SQSH AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 1 A_FadeOut(0.02857);
 		Stop;
 	}
 }

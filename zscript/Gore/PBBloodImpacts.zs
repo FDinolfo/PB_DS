@@ -623,7 +623,8 @@ class PB_LocationalBloodSplat : NashGoreBloodBase
             }
             XS55 ABCD 2;
             XS55 EFG 1;
-            XS55 G 1;
+            XS55 G 125;
+            XS55 G 1 A_FadeOut(0.029, FTF_REMOVE);
             Wait;
         Crash:
             TNT1 A 1 {

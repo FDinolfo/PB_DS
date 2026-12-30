@@ -59,7 +59,8 @@ class NashGoreWallBlood : Actor
 		Super.Tick();
 		if (!bNoTimeFreeze && (isFrozen() || Level.isFrozen())) return;
 
-		if (GetAge() > 2)
+		if (GetAge() >= 4 * TICRATE) NashGoreStatics.FadeResidue(self);
+		else if (GetAge() > 2)
 		{
 			A_SetRenderStyle(1.0, STYLE_Normal);
 		}

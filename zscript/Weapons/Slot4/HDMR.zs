@@ -48,6 +48,14 @@ class PB_DMR : PB_UpgradeItem
 	}
 }
 
+// Keep 23180 distinct in UDB. PB_EventHandler resolves this alias at runtime.
+class PB_LegacyHDMRPickup : Actor
+{
+	//$Category Project Brutality - Weapons
+	//$Title Heavy DMR (legacy upgrade placement)
+	//$Sprite HIFLA0
+}
+
 class PB_HDMR : PB_SingleWeapon
 {
 	//$Category Project Brutality - Weapons

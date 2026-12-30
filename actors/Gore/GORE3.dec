@@ -18,8 +18,9 @@ ACTOR XDeathBurnedLeg
         Loop
     Death:
         CARB EEEEEEEEEEEEEEEEEEEEEEEEEEEE 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB E -1
-        Stop
+        CARB E 140
+        CARB E 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -43,8 +44,9 @@ ACTOR XDeathBurnedImpLeg
         Loop
     Death:
         CARB FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB F -1
-        Stop
+        CARB F 140
+        CARB F 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -68,8 +70,9 @@ ACTOR XDeathBurnedSkull
         Loop
     Death:
         BURN BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        BURN B -1
-        Stop
+        BURN B 140
+        BURN B 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -93,8 +96,9 @@ ACTOR XDeathBurnedArm
         Loop
     Death:
         CARB DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB D -1
-        Stop
+        CARB D 140
+        CARB D 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -119,8 +123,9 @@ ACTOR XDeathBurnedImpArm
         Loop
     Death:
         CARB GGGGGGGGGGGGGGGGGGGGGGGGGGGG 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB G -1
-        Stop
+        CARB G 140
+        CARB G 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -144,8 +149,9 @@ ACTOR XDeathBurnedDemonArm
         Loop
     Death:
         CARB HHHHHHHHHHHHHHHHHHHHHHHHHHH 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB H -1
-        Stop
+        CARB H 140
+        CARB H 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -169,8 +175,9 @@ ACTOR XDeathBurnedDemonLeg
         Loop
     Death:
         CARB IIIIIIIIIIIIIIIIIIIIIIIIIIIII 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB I -1
-        Stop
+        CARB I 140
+        CARB I 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -206,8 +213,9 @@ ACTOR XDeathBurnedMeat
         Loop
     Death:
         CARB AAAAAAAAAAAAAAAAAAAAAAAAAAAA 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB A -1
-        Stop
+        CARB A 140
+        CARB A 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -231,8 +239,9 @@ ACTOR XDeathBurnedMeat2
         Loop
     Death:
         CARB BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB B -1
-        Stop
+        CARB B 140
+        CARB B 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -256,8 +265,9 @@ ACTOR XDeathBurnedMeat3
         Loop
     Death:
         CARB CCCCCCCCCCCCCCCCCCCCCCCCCCC 14 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        CARB C -1
-        Stop
+        CARB C 140
+        CARB C 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -281,8 +291,9 @@ ACTOR XDeathBurnedBlueMeat1
         Loop
     Death:
         CACB PPPPPPPPPPPPPPPPPPPPPPPPPP 15 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        BURN D -1
-        Stop
+        BURN D 140
+        BURN D 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -306,7 +317,8 @@ ACTOR XDeathBurnedBlueMeat2
         Loop
     Death:
         CACB QQQQQQQQQQQQQQQQQQQQQQQQQQQ 15 A_SpawnProjectile("PlasmaSmoke", 1, 0, random (0, 360), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 160))
-        BURN D -1
-        Stop
+        BURN D 140
+        BURN D 1 A_FadeOut(0.029)
+        Wait
     }
 }

@@ -689,8 +689,9 @@ BounceFactor 0.1
        TNT1 A 0 A_ChangeFlag("CEILINGHUGGER", 0)
 	   BPDL A 0 ThrustThingZ(0,300,0,1)
        TNT1 A 0 A_JumpIf(waterlevel > 1, "Splash")
-        BLUD Z 500
-        loop
+        BLUD Z 140
+        BLUD Z 1 A_FadeOut(0.029)
+        Wait
 		
 	NoSpawn:
 		TNT1 A 0
@@ -723,8 +724,9 @@ YScale 0.8
        TNT1 A 0 A_ChangeFlag("DONTTHRUST", 0)
 	   BPDL A 0 ThrustThingZ(0,300,0,1)
        TNT1 A 0 A_JumpIf(waterlevel > 1, "Splash")
-        BLUD Z 500
-        loop
+        BLUD Z 140
+        BLUD Z 1 A_FadeOut(0.029)
+        Wait
     }
 }
 	
@@ -1144,14 +1146,14 @@ ACTOR BlueBrainPiece
 	TNT1 A 0
 	TNT1 A 0 A_Jump(255, "Rest1", "Rest2")
 	Rest1:
-        XDT5 B 800
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "DoNothing")
-        Loop
+        XDT5 B 140
+        XDT5 B 1 A_FadeOut(0.029)
+        Wait
 		
 	Rest2:
-		XDT5 O 800
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "DoNothing")
-        Loop
+		XDT5 O 140
+		XDT5 O 1 A_FadeOut(0.029)
+		Wait
 	DoNothing:
 	TNT1 A 0
 	Stop
@@ -1245,8 +1247,9 @@ ACTOR SmearingBrainBlue
 		Loop
 	Sleep:	
 	    XDT5 BBBBBBBBBBBBBBBBBB 2 ThrustThingZ(0,-2,0,1)
-        XDT5 B 2002
-        Stop
+        XDT5 B 140
+        XDT5 B 1 A_FadeOut(0.029)
+        Wait
 	DoNothing:
 	TNT1 A 0
 	Stop

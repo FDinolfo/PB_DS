@@ -76,6 +76,12 @@ class NashGoreIceChunk : IceChunk
 		Super.Tick();
 		if (!bNoTimeFreeze && (isFrozen() || Level.isFrozen())) return;
 
+		if (GetAge() >= 4 * TICRATE && Damage == 0)
+		{
+			NashGoreStatics.FadeResidue(self);
+			if (GetAge() >= 5 * TICRATE) return;
+		}
+
 		state DeathState = FindState('Death');
 		if (!InStateSequence(CurState, DeathState))
 		{

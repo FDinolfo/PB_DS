@@ -7,8 +7,9 @@ actor GibsZ_Green
     {
     Spawn:
 GIBS Z 1
-GIBS Z -1
-Stop    }}
+GIBS Z 140
+GIBS Z 1 A_FadeOut(0.029)
+Wait    }}
 actor GreenBloodHit : BloodHit
 {
 translation "168:191=112:127", "16:47=123:127"
@@ -349,13 +350,15 @@ ACTOR GreenGuts
         TNT1 A 0 A_Jump(128, 5)
         GUTS E 8
 		TNT1 A 0 A_JumpIf(waterlevel > 1, "Water")
-        GUTS E 9009
-        Stop
+        GUTS E 140
+        GUTS E 1 A_FadeOut(0.029)
+        Wait
         TNT1 AAAAAA 0
         GUTS F 8
 		TNT1 A 0 A_JumpIf(waterlevel > 1, "Water")
-        GUTS F 9009
-        Stop
+        GUTS F 140
+        GUTS F 1 A_FadeOut(0.029)
+        Wait
 	
 	Water:
 	TNT1 A 0
@@ -777,8 +780,9 @@ BounceFactor 0.1
        TNT1 A 0 A_ChangeFlag("CEILINGHUGGER", 0)
 	   BPDL A 0 ThrustThingZ(0,300,0,1)
        TNT1 A 0 A_JumpIf(waterlevel > 1, "Splash")
-        BLUD Z 500
-        loop
+        BLUD Z 140
+        BLUD Z 1 A_FadeOut(0.029)
+        Wait
 		
 	NoSpawn:
 		TNT1 A 0
@@ -812,8 +816,9 @@ YScale 0.8
        TNT1 A 0 A_ChangeFlag("CEILINGHUGGER", 0)
 	   BPDL A 0 ThrustThingZ(0,300,0,1)
        TNT1 A 0 A_JumpIf(waterlevel > 1, "Splash")
-        BLUD Z 500
-        loop
+        BLUD Z 140
+        BLUD Z 1 A_FadeOut(0.029)
+        Wait
 		
 	NoSpawn:
 		TNT1 A 0

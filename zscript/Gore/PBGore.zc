@@ -68,6 +68,7 @@ class PB_GibBase : Actor
 		Super.Tick();
 		if (!bNoTimeFreeze && (isFrozen() || Level.isFrozen())) return;
 		if (NashGoreStatics.CheckSky(self)) { Destroy(); return; }
+		if (!bMissile || Damage == 0) NashGoreStatics.FadeResidue(self);
 	}
 	
     States
@@ -657,6 +658,7 @@ class PB_XDeathBurnedMeat : Actor
 		Super.Tick();
 		if (!bNoTimeFreeze && (isFrozen() || Level.isFrozen())) return;
 		if (NashGoreStatics.CheckSky(self)) { Destroy(); return; }
+		if (!bMissile || Damage == 0) NashGoreStatics.FadeResidue(self);
 	}
 	
     States

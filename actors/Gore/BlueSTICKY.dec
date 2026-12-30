@@ -86,9 +86,9 @@ ACTOR SmearingXDeath2blue
 		XME1 E 3
 		TNT1 A 0 A_SpawnItem("blue_BloodSpot",0,0,0,1)
     Living:
-	    XME1 E 600
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Vanish")
-		Loop
+	    XME1 E 140
+	    XME1 E 1 A_FadeOut(0.029)
+	    Wait
 	Vanish:
 	    TNT1 A 5
 		Stop
@@ -292,9 +292,9 @@ ACTOR SmearingXDeath3blue
 		XME2 E 3
 		TNT1 A 0 A_SpawnItem("blue_BloodSpot",0,0,0,1)
     Living:
-	    XME2 E 600
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Vanish")
-		Loop
+	    XME2 E 140
+	    XME2 E 1 A_FadeOut(0.029)
+	    Wait
 	Vanish:
 	    TNT1 A 5
 		Stop

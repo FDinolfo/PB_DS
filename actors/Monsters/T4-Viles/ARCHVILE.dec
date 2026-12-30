@@ -639,7 +639,9 @@ ACTOR HalfArchVile1
         TNT1 AAAAAAA 0 A_SpawnProjectile("Brutal_FlyingBloodTrail5", 0, 0, random (0, 180), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 180))
         TNT1 A 0 A_SpawnItem("Brutal_BloodSpot",0,0,0,1)
         VIGP B 1
-        VIGP B -1
+        VIGP B 140
+        VIGP B 1 A_FadeOut(0.029)
+        Wait
         Splash:
         TNT1 A 1
         Stop
@@ -673,7 +675,9 @@ ACTOR HalfArchVile2
         TNT1 AAAAAAA 0 A_SpawnProjectile("Brutal_FlyingBloodTrail5", 0, 0, random (0, 180), CMF_BADPITCH | CMF_ABSOLUTEPITCH | CMF_AIMDIRECTION, random (0, 180))
         TNT1 A 0 A_SpawnItem("Brutal_BloodSpot",0,0,0,1)
         VIGP D 1
-        VIGP D -1
+        VIGP D 140
+        VIGP D 1 A_FadeOut(0.029)
+        Wait
         Splash:
         TNT1 A 1
         Stop

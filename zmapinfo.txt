@@ -216,7 +216,7 @@ DoomEdNums
 	23039 = PB_SSG
 	23040 = PB_QuadSG
 	23041 = PB_Autoshotgun
-	23042 = PB_HDMR //Where's the prefix ? //SoonTM
+	23042 = PB_HDMR
 	23043 = PB_Carbine // Inert legacy map target
 	23044 = PB_LMG
 	23045 = PB_Minigun
@@ -236,7 +236,7 @@ DoomEdNums
 	23140 = PB_Pistol //Sure took a long time to add one of the mods' most basic weapons here. //TODO: ADD DIFFERENT EDITOR NUMBER !
 	
 	//Weapon upgrades
-	23180 = PB_HDMR // Old Heavy DMR upgrade number, kept for existing maps
+	23180 = PB_LegacyHDMRPickup // Former Heavy DMR upgrade, now the full weapon
 
 	//Monsters
 	23062 = PB_Zombieman

@@ -51,7 +51,8 @@ class NashGoreCrushedGibsSmall : NashGoreCrushedGibs
 	States
 	{
 	Spawn:
-		CRS1 A -1;
+		CRS1 A 140;
+		CRS1 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 1 A_FadeOut(0.02857);
 		Stop;
 	}
 }
@@ -66,7 +67,8 @@ class NashGoreCrushedGibsMedium : NashGoreCrushedGibs
 	States
 	{
 	Spawn:
-		CRS2 A -1;
+		CRS2 A 140;
+		CRS2 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 1 A_FadeOut(0.02857);
 		Stop;
 	}
 }
@@ -81,7 +83,8 @@ class NashGoreCrushedGibsLarge : NashGoreCrushedGibs
 	States
 	{
 	Spawn:
-		CRS3 A -1;
+		CRS3 A 140;
+		CRS3 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 1 A_FadeOut(0.02857);
 		Stop;
 	}
 }

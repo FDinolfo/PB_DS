@@ -470,8 +470,9 @@ damagetype Blood
         Loop
     Death:
         ID22 E 1 A_SpawnItem("Brutal_BloodSpot",0,0,0,1)
-        ID22 E -1
-        Stop
+        ID22 E 140
+        ID22 E 1 A_FadeOut(0.029)
+        Wait
         TNT1 A 1
      Splash:
         TNT1 A 0
@@ -507,8 +508,9 @@ damagetype Blood
         Loop
     Death:
         ID22 F 1 A_SpawnItem("Brutal_BloodSpot",0,0,0,1)
-        ID22 F -1
-        Stop
+        ID22 F 140
+        ID22 F 1 A_FadeOut(0.029)
+        Wait
         TNT1 A 1
      Splash:
         TNT1 A 0

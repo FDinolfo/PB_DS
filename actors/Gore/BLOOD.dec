@@ -13,7 +13,7 @@ Alpha 0.1
  Spawn:
 		BPDL E 1 A_FadeOut(0.9)
 		BPDL EEEEEEEEEEEEEEEEEEEE 4 A_FadeIn(0.02)
-		BPDL E 400
+		BPDL E 14
 		BPDL EEEEEEEEEEEEEEEEEEEE 4 A_FadeOut(0.02)
 		Stop
  }
@@ -103,8 +103,9 @@ BounceFactor 0.01
      Spawn:
 	   TNT1 A 0
        TNT1 A 0 A_JumpIf(waterlevel > 1, "Splash")
-        BLUD Z 500
-		Stop
+        BLUD Z 140
+        BLUD Z 1 A_FadeOut(0.029)
+        Wait
 	NoSpawn:
 	TNT1 A 0
 	Stop
@@ -820,8 +821,9 @@ BounceFactor 0.1
        TNT1 A 0 A_ChangeFlag("CEILINGHUGGER", 0)
 	   BPDL A 0 ThrustThingZ(0,300,0,1)
        TNT1 A 0 A_JumpIf(waterlevel > 1, "Splash")
-        BLUD Z 500
-        loop
+        BLUD Z 140
+        BLUD Z 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -850,8 +852,9 @@ YScale 0.8
        TNT1 A 0 A_ChangeFlag("DONTTHRUST", 0)
 	   BPDL A 0 ThrustThingZ(0,300,0,1)
        TNT1 A 0 A_JumpIf(waterlevel > 1, "Splash")
-        BLUD Z 500
-        loop
+        BLUD Z 140
+        BLUD Z 1 A_FadeOut(0.029)
+        Wait
     }
 }
 
@@ -2016,8 +2019,9 @@ Decal BrutalBloodSplat
   // make the blood spots stay on the ground. 9009 is the default duration.
   BPDL A 15
   BPDL ABCDEFGHIJKLMNOPQRSTUVWXYZ 5
-  BPDL Z 9009
-  stop
+  BPDL Z 1
+  BPDL Z 1 A_FadeOut(0.029)
+  Wait
 	Splash:
         BLOD A 0
         stop
@@ -2097,8 +2101,9 @@ Decal BrutalBloodSplat
   //Check if blood is over water. If yes, disappear.
   //Randomize blood texture:
   TNT1 A 0 ThrustThingZ(0,5,0,1)
-  BLOD M 9009
-  stop
+  BLOD M 140
+  BLOD M 1 A_FadeOut(0.029)
+  Wait
 	Splash:
         BLOD A 0
         stop
@@ -2626,10 +2631,9 @@ ACTOR MancubusEyeballs //Eyeballs
 	    Goto Rest
 			
 	Rest:
-		MANE Y 800
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "DoNothing")
-		MANE Y -1
-        Stop
+		MANE Y 140
+		MANE Y 1 A_FadeOut(0.029)
+		Wait
 		
 	DoNothing:
 	TNT1 A 0
@@ -2667,10 +2671,9 @@ ACTOR VolcabusEyeballs
 	    Goto Rest
 				
 	Rest:
-		V0LC Y 800
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "DoNothing")
-		V0LC Y -1
-        Stop
+		V0LC Y 140
+		V0LC Y 1 A_FadeOut(0.029)
+		Wait
 		
 	DoNothing:
 	TNT1 A 0

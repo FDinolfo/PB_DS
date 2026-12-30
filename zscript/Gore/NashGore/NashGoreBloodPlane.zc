@@ -143,6 +143,13 @@ class NashGoreBloodPlane : PB_LightActor
 	{
 		if (!bNoTimeFreeze && (isFrozen() || Level.isFrozen())) return;
 
+		// This branch also runs when the plane has stopped advancing Actor.Tick.
+		if (!bIsMonster && GetAge() >= 4 * TICRATE)
+		{
+			NashGoreStatics.FadeResidue(self);
+			if (GetAge() >= 5 * TICRATE) return;
+		}
+
 		if (!bStopTicking)
 		{
 			Super.Tick();

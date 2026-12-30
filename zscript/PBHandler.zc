@@ -474,6 +474,8 @@ class PB_EventHandler : EventHandler
 			//
 			//	Weapons
 			//
+			// A ZScript replaces clause makes UDB merge editor numbers 23180 and 23042.
+			case 'PB_LegacyHDMRPickup': e.replacement = 'PB_HDMR'; break;
 			case 'Pistol':				e.replacement = 'PBPistolSpawner';				break;
 			case 'Shotgun':				e.replacement = 'PBShotgunSpawner';				break;
 			case 'SuperShotgun':		e.replacement = 'PBSSGSpawner';					break;

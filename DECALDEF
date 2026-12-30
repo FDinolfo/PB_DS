@@ -16,6 +16,12 @@
 //
 //===========================================================================
 
+fader PB_ResidualBloodFade
+{
+	DecayStart 4
+	DecayTime 1
+}
+
 stretcher BrutalBloodSmearer
 {
    GoalX  0.35
@@ -26,32 +32,38 @@ stretcher BrutalBloodSmearer
 
 
 
+combiner PB_ResidualBloodSmear
+{
+	BrutalBloodSmearer
+	PB_ResidualBloodFade
+}
+
 decal BrutalBloodSmear1
 {
 	pic BSPLNEW4
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal BrutalBloodSmear2
 {
 	pic BSPLNEW5
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal BrutalBloodSmear3
 {
 	pic BSPLNEW7
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal BrutalBloodSmear4
 {
 	pic BSPLNEW8
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decalgroup BrutalBloodSmear
@@ -74,6 +86,7 @@ y-scale 0.23
 randomflipx
 randomflipy
 lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSplat02
@@ -84,6 +97,7 @@ y-scale 0.25
 randomflipx
 randomflipy
 lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BrutalBloodSplat
@@ -101,6 +115,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSplatLarge02
@@ -111,6 +126,7 @@ y-scale 0.3
 randomflipx
 randomflipy
 translucent 0.99
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSplatLarge03
@@ -122,6 +138,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSplatLarge04
@@ -131,6 +148,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSplatLarge05
@@ -140,6 +158,7 @@ randomflipx
 randomflipy
 translucent 0.99
 //lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSplatLarge06
@@ -149,6 +168,7 @@ randomflipx
 randomflipy
 translucent 0.99
 //lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BrutalBloodSplatLarge
@@ -168,6 +188,7 @@ x-scale  0.30
 y-scale  0.30
 randomflipx
 lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSuper02
@@ -177,6 +198,7 @@ x-scale  0.40
 y-scale  0.40
 randomflipx
 //lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSuper03
@@ -184,6 +206,7 @@ decal BrutalBloodSuper03
 pic BSPLNEW
 randomflipx
 lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSuper04
@@ -191,6 +214,7 @@ decal BrutalBloodSuper04
 pic BSPLNEW2
 randomflipx
 //lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decal BrutalBloodSuper05
@@ -198,6 +222,7 @@ decal BrutalBloodSuper05
 pic BSPLNEW3
 randomflipx
 //lowerdecal BrutalBloodSmear
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BrutalBloodSuper
@@ -216,7 +241,7 @@ decal BlueBrutalBloodSmearS1
 	x-scale  0.4
 	y-scale  0.4
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal BlueBrutalBloodSmearS2
@@ -225,7 +250,7 @@ decal BlueBrutalBloodSmearS2
 	x-scale  0.7
 	y-scale  0.7
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decalgroup BlueBrutalBloodSmearSmall
@@ -240,7 +265,7 @@ decal BlueBrutalBloodSmear1
 	x-scale  0.5
 	y-scale  0.5
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal BlueBrutalBloodSmear2
@@ -249,7 +274,7 @@ decal BlueBrutalBloodSmear2
 	x-scale  0.5
 	y-scale  0.5
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal BlueBrutalBloodSmear3
@@ -258,7 +283,7 @@ decal BlueBrutalBloodSmear3
 	x-scale  0.5
 	y-scale  0.5
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal BlueBrutalBloodSmear4
@@ -267,7 +292,7 @@ decal BlueBrutalBloodSmear4
 	x-scale  0.5
 	y-scale  0.5
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decalgroup BlueBrutalBloodSmearLarge
@@ -289,6 +314,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BlueBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal BlueBloodSplat002
@@ -300,6 +326,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BlueBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal BlueBloodSplat003
@@ -311,6 +338,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BlueBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal BlueBloodSplat004
@@ -322,6 +350,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BlueBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal BlueBloodSplat005
@@ -333,6 +362,7 @@ randomflipx
 randomflipy
 translucent 0.99
 lowerdecal BlueBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BlueBloodSplat
@@ -351,6 +381,7 @@ x-scale  0.35
 y-scale  0.35
 randomflipx
 lowerdecal BlueBrutalBloodSmearSmall
+	Animator PB_ResidualBloodFade
 }
 
 
@@ -369,7 +400,7 @@ decal GreenBloodSmearS1
 	translucent 0.99
 	//shade "00 45 00"
 	randomflipx
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal GreenBloodSmearS2
@@ -380,7 +411,7 @@ decal GreenBloodSmearS2
 	randomflipx
 	translucent 0.99
 	//shade "00 45 00"
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decalgroup GreenBrutalBloodSmearSmall
@@ -396,7 +427,7 @@ decal GreenBrutalBloodSmear1
 	y-scale  0.51
 	randomflipx
 	//shade "00 45 00"
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal GreenBrutalBloodSmear2
@@ -406,7 +437,7 @@ decal GreenBrutalBloodSmear2
 	y-scale  0.5
 	randomflipx
 	//shade "00 45 00"
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal GreenBrutalBloodSmear3
@@ -416,7 +447,7 @@ decal GreenBrutalBloodSmear3
 	y-scale  0.5
 	randomflipx
 	//shade "00 45 00"
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decal GreenBrutalBloodSmear4
@@ -426,7 +457,7 @@ decal GreenBrutalBloodSmear4
 	y-scale  0.5
 	randomflipx
 	//shade "00 45 00"
-	animator BrutalBloodSmearer
+	animator PB_ResidualBloodSmear
 }
 
 decalgroup GreenBrutalBloodSmearLarge
@@ -451,6 +482,7 @@ randomflipy
 translucent 0.99
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal GreenBloodSplat02
@@ -463,6 +495,7 @@ randomflipy
 translucent 0.99
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal GreenBloodSplat03
@@ -475,6 +508,7 @@ randomflipy
 translucent 0.99
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal GreenBloodSplat04
@@ -487,6 +521,7 @@ randomflipy
 translucent 0.99
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decal GreenBloodSplat05
@@ -499,6 +534,7 @@ randomflipy
 translucent 0.99
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearLarge
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup GreenBloodSplat
@@ -519,6 +555,7 @@ randomflipx
 randomflipy
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearSmall
+	Animator PB_ResidualBloodFade
 }
 
 decal GreenBloodSuper02
@@ -529,6 +566,7 @@ y-scale  0.355
 randomflipx
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearSmall
+	Animator PB_ResidualBloodFade
 }
 
 decal GreenBloodSuper03
@@ -539,6 +577,7 @@ y-scale  0.355
 randomflipx
 //shade "00 45 00"
 lowerdecal GreenBrutalBloodSmearSmall
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup GreenBloodSuper
@@ -651,7 +690,7 @@ Decal BloodMedium1
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium2
@@ -660,7 +699,7 @@ Decal BloodMedium2
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium3
@@ -669,7 +708,7 @@ Decal BloodMedium3
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium4
@@ -678,7 +717,7 @@ Decal BloodMedium4
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium5
@@ -687,7 +726,7 @@ Decal BloodMedium5
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium6
@@ -696,7 +735,7 @@ Decal BloodMedium6
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium7
@@ -705,7 +744,7 @@ Decal BloodMedium7
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium8
@@ -714,7 +753,7 @@ Decal BloodMedium8
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium9
@@ -723,7 +762,7 @@ Decal BloodMedium9
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium10
@@ -732,7 +771,7 @@ Decal BloodMedium10
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium11
@@ -741,7 +780,7 @@ Decal BloodMedium11
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium12
@@ -750,7 +789,7 @@ Decal BloodMedium12
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium13
@@ -759,7 +798,7 @@ Decal BloodMedium13
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium14
@@ -768,7 +807,7 @@ Decal BloodMedium14
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium15
@@ -777,7 +816,7 @@ Decal BloodMedium15
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium16
@@ -786,7 +825,7 @@ Decal BloodMedium16
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium17
@@ -795,7 +834,7 @@ Decal BloodMedium17
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium18
@@ -804,7 +843,7 @@ Decal BloodMedium18
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium19
@@ -813,7 +852,7 @@ Decal BloodMedium19
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium20
@@ -822,7 +861,7 @@ Decal BloodMedium20
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium21
@@ -831,7 +870,7 @@ Decal BloodMedium21
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium22
@@ -840,7 +879,7 @@ Decal BloodMedium22
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium23
@@ -849,7 +888,7 @@ Decal BloodMedium23
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium24
@@ -858,7 +897,7 @@ Decal BloodMedium24
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium25
@@ -867,7 +906,7 @@ Decal BloodMedium25
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium26
@@ -876,7 +915,7 @@ Decal BloodMedium26
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium27
@@ -885,7 +924,7 @@ Decal BloodMedium27
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium28
@@ -894,7 +933,7 @@ Decal BloodMedium28
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium29
@@ -903,7 +942,7 @@ Decal BloodMedium29
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium30
@@ -912,7 +951,7 @@ Decal BloodMedium30
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium31
@@ -921,7 +960,7 @@ Decal BloodMedium31
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium32
@@ -930,7 +969,7 @@ Decal BloodMedium32
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium33
@@ -939,7 +978,7 @@ Decal BloodMedium33
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium34
@@ -948,7 +987,7 @@ Decal BloodMedium34
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium35
@@ -957,7 +996,7 @@ Decal BloodMedium35
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium36
@@ -966,7 +1005,7 @@ Decal BloodMedium36
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium37
@@ -975,7 +1014,7 @@ Decal BloodMedium37
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium38
@@ -984,7 +1023,7 @@ Decal BloodMedium38
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium39
@@ -993,7 +1032,7 @@ Decal BloodMedium39
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium40
@@ -1002,7 +1041,7 @@ Decal BloodMedium40
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium41
@@ -1011,7 +1050,7 @@ Decal BloodMedium41
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium42
@@ -1020,7 +1059,7 @@ Decal BloodMedium42
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium43
@@ -1029,7 +1068,7 @@ Decal BloodMedium43
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodMedium44
@@ -1038,7 +1077,7 @@ Decal BloodMedium44
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BloodMedium
@@ -1096,7 +1135,7 @@ Decal BloodSplat1
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat2
@@ -1105,7 +1144,7 @@ Decal BloodSplat2
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat3
@@ -1114,7 +1153,7 @@ Decal BloodSplat3
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat4
@@ -1123,7 +1162,7 @@ Decal BloodSplat4
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat5
@@ -1132,7 +1171,7 @@ Decal BloodSplat5
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat6
@@ -1141,7 +1180,7 @@ Decal BloodSplat6
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat7
@@ -1150,7 +1189,7 @@ Decal BloodSplat7
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat8
@@ -1159,7 +1198,7 @@ Decal BloodSplat8
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat9
@@ -1168,7 +1207,7 @@ Decal BloodSplat9
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat10
@@ -1177,7 +1216,7 @@ Decal BloodSplat10
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat11
@@ -1186,7 +1225,7 @@ Decal BloodSplat11
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat12
@@ -1195,7 +1234,7 @@ Decal BloodSplat12
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat13
@@ -1204,7 +1243,7 @@ Decal BloodSplat13
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat14
@@ -1213,7 +1252,7 @@ Decal BloodSplat14
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat15
@@ -1222,7 +1261,7 @@ Decal BloodSplat15
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat16
@@ -1231,7 +1270,7 @@ Decal BloodSplat16
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat17
@@ -1240,7 +1279,7 @@ Decal BloodSplat17
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat18
@@ -1249,7 +1288,7 @@ Decal BloodSplat18
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat19
@@ -1258,7 +1297,7 @@ Decal BloodSplat19
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat20
@@ -1267,7 +1306,7 @@ Decal BloodSplat20
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat21
@@ -1276,7 +1315,7 @@ Decal BloodSplat21
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat22
@@ -1285,7 +1324,7 @@ Decal BloodSplat22
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat23
@@ -1294,7 +1333,7 @@ Decal BloodSplat23
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat24
@@ -1303,7 +1342,7 @@ Decal BloodSplat24
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat25
@@ -1312,7 +1351,7 @@ Decal BloodSplat25
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat26
@@ -1321,7 +1360,7 @@ Decal BloodSplat26
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat27
@@ -1330,7 +1369,7 @@ Decal BloodSplat27
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSplat28
@@ -1339,7 +1378,7 @@ Decal BloodSplat28
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BloodSplat
@@ -1381,7 +1420,7 @@ Decal BloodSmear1
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear2
@@ -1390,7 +1429,7 @@ Decal BloodSmear2
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear3
@@ -1399,7 +1438,7 @@ Decal BloodSmear3
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear4
@@ -1408,7 +1447,7 @@ Decal BloodSmear4
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear5
@@ -1417,7 +1456,7 @@ Decal BloodSmear5
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear6
@@ -1426,7 +1465,7 @@ Decal BloodSmear6
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear7
@@ -1435,7 +1474,7 @@ Decal BloodSmear7
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear8
@@ -1444,7 +1483,7 @@ Decal BloodSmear8
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear9
@@ -1453,7 +1492,7 @@ Decal BloodSmear9
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear10
@@ -1462,7 +1501,7 @@ Decal BloodSmear10
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear11
@@ -1471,7 +1510,7 @@ Decal BloodSmear11
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear12
@@ -1480,7 +1519,7 @@ Decal BloodSmear12
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear13
@@ -1489,7 +1528,7 @@ Decal BloodSmear13
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear14
@@ -1498,7 +1537,7 @@ Decal BloodSmear14
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear15
@@ -1507,7 +1546,7 @@ Decal BloodSmear15
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear16
@@ -1516,7 +1555,7 @@ Decal BloodSmear16
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear17
@@ -1525,7 +1564,7 @@ Decal BloodSmear17
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear18
@@ -1534,7 +1573,7 @@ Decal BloodSmear18
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear19
@@ -1543,7 +1582,7 @@ Decal BloodSmear19
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear20
@@ -1552,7 +1591,7 @@ Decal BloodSmear20
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear21
@@ -1561,7 +1600,7 @@ Decal BloodSmear21
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear22
@@ -1570,7 +1609,7 @@ Decal BloodSmear22
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear23
@@ -1579,7 +1618,7 @@ Decal BloodSmear23
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSmear24
@@ -1588,7 +1627,7 @@ Decal BloodSmear24
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BloodSmear
@@ -1627,7 +1666,7 @@ Decal BloodSuper1
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper2
@@ -1636,7 +1675,7 @@ Decal BloodSuper2
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper3
@@ -1645,7 +1684,7 @@ Decal BloodSuper3
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper4
@@ -1654,7 +1693,7 @@ Decal BloodSuper4
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper5
@@ -1663,7 +1702,7 @@ Decal BloodSuper5
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper6
@@ -1672,7 +1711,7 @@ Decal BloodSuper6
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper7
@@ -1681,7 +1720,7 @@ Decal BloodSuper7
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper8
@@ -1690,7 +1729,7 @@ Decal BloodSuper8
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper9
@@ -1699,7 +1738,7 @@ Decal BloodSuper9
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper10
@@ -1708,7 +1747,7 @@ Decal BloodSuper10
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper11
@@ -1717,7 +1756,7 @@ Decal BloodSuper11
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper12
@@ -1726,7 +1765,7 @@ Decal BloodSuper12
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper13
@@ -1735,7 +1774,7 @@ Decal BloodSuper13
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper14
@@ -1744,7 +1783,7 @@ Decal BloodSuper14
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper15
@@ -1753,7 +1792,7 @@ Decal BloodSuper15
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper16
@@ -1762,7 +1801,7 @@ Decal BloodSuper16
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper17
@@ -1771,7 +1810,7 @@ Decal BloodSuper17
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper18
@@ -1780,7 +1819,7 @@ Decal BloodSuper18
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper19
@@ -1789,7 +1828,7 @@ Decal BloodSuper19
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper20
@@ -1798,7 +1837,7 @@ Decal BloodSuper20
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper21
@@ -1807,7 +1846,7 @@ Decal BloodSuper21
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper22
@@ -1816,7 +1855,7 @@ Decal BloodSuper22
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 Decal BloodSuper23
@@ -1825,7 +1864,7 @@ Decal BloodSuper23
 	OpaqueBlood
 	RandomFlipX
 	RandomFlipY
-	// Animator BloodSplatter
+	Animator PB_ResidualBloodFade
 }
 
 decalgroup BloodSuper

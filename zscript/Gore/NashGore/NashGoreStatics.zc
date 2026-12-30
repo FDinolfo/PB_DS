@@ -120,6 +120,15 @@ class NashGoreStatics play
 	//
 	//===========================================================================
 
+	static void FadeResidue(Actor mo)
+	{
+		// Use the current alpha so partially transparent blood fades smoothly too.
+		int remaining = 5 * Thinker.TICRATE - mo.GetAge();
+		if (remaining > Thinker.TICRATE) return;
+		if (remaining <= 0) mo.Destroy();
+		else mo.A_FadeOut(mo.Alpha / (remaining + 1), FTF_REMOVE);
+	}
+
 	static void QueueGore(void)
 	{
 		let eh = NashGoreHandler(NashGoreHandler.Find("NashGoreHandler"));
