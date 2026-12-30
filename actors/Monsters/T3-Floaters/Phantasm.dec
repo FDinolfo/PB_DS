@@ -247,7 +247,8 @@ Actor PB_PhantasmForehead
 			Loop
 		Fallen:
 			STLK L 0 A_SetRoll (0)
-			STLK L 1 A_JumpIf ((Z > FloorZ),"Spawn")
+			STLK L 140
+			STLK L 1 A_FadeOut(0.029)
 			Wait
 	}
 }
@@ -262,7 +263,8 @@ Actor PB_PhantasmJaw : PB_PhantasmForehead
 			Loop
 		Fallen:
 			STLK M 0 A_SetRoll (0)
-			STLK M 1 A_JumpIf ((Z > FloorZ),"Spawn")
+			STLK M 140
+			STLK M 1 A_FadeOut(0.029)
 			Wait
 	}
 }
@@ -304,18 +306,13 @@ ACTOR PhantasmPart1
 		TNT1 A 0
 		TNT1 A 0 A_Jump(128,3)
 	Rest1:
-		LG11 A 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		stop
+		LG11 A 140
+		LG11 A 1 A_FadeOut(0.029)
+		Wait
 	Rest2:
-		LG11 E 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		Stop
-		
-	Disappear:
-		TNT1 A 1 
-		Stop
-	
+		LG11 E 140
+		LG11 E 1 A_FadeOut(0.029)
+		Wait
 	}
 }
 
@@ -337,16 +334,13 @@ states
 		TNT1 A 0
 		TNT1 A 0 A_Jump(128,3)
 	Rest1:
-		LG12 A 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		stop
+		LG12 A 140
+		LG12 A 1 A_FadeOut(0.029)
+		Wait
 	Rest2:
-		LG12 E 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		Stop
-	Disappear:
-		TNT1 A 1 
-		Stop
+		LG12 E 140
+		LG12 E 1 A_FadeOut(0.029)
+		Wait
 	}
 }
 
@@ -367,16 +361,13 @@ states
 		TNT1 A 0
 		TNT1 A 0 A_Jump(128,3)
 	Rest1:
-		LG13 A 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		stop
+		LG13 A 140
+		LG13 A 1 A_FadeOut(0.029)
+		Wait
 	Rest2:
-		LG13 E 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		Stop
-	Disappear:
-		TNT1 A 1 
-		Stop
+		LG13 E 140
+		LG13 E 1 A_FadeOut(0.029)
+		Wait
 	}
 }
 
@@ -430,19 +421,14 @@ ACTOR PhantasmHorn : PhantasmPart1
 		TNT1 A 0 A_SetRoll(0)
 		TNT1 A 0 A_Jump(128,3)
 	Rest1:
-		LG14 A 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		stop
+		LG14 A 140
+		LG14 A 1 A_FadeOut(0.029)
+		Wait
 	Rest2:
 		TNT1 A 0 A_ChangeFlag("SPRITEFLIP",1)
-		LG14 A 2000
-		TNT1 A 0 A_JumpIfInventory("lowgraphicsmode", 1, "Disappear")
-		Stop
-		
-	Disappear:
-		TNT1 A 1 
-		Stop
-	
+		LG14 A 140
+		LG14 A 1 A_FadeOut(0.029)
+		Wait
 	}
 }
 
