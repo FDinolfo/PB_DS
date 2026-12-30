@@ -1635,7 +1635,26 @@ extend class PB_WeaponBase
 							PB_SetPlayerExecutionProperties();
 							
 							StateLabel st = PB_ExecutionHandlerString(monster);
+							// Only the live-to-dead transition in the player's execution
+							// can pay out. Death states and animation cleanup never do.
+							name victim = monster.GetClassName();
+							bool wasAlive = monster.health > 0;
 							monster.A_Die("Execution");
+							if (wasAlive && monster.health <= 0 && player && player.mo == self)
+							{
+								class<Actor> energy;
+								switch (victim)
+								{
+									case 'PB_Baron1':     energy = "PB_BaronEnergy"; break;
+									case 'PB_CyberBaron': energy = "PB_CyberBaronEnergy"; break;
+									case 'PB_Belphegor':  energy = "PB_BelphegorEnergy"; break;
+								}
+								if (energy)
+								{
+									let drop = Spawn(energy, monster.Vec3Offset(0, 0, 8), NO_REPLACE);
+									if (drop) drop.vel.z = 3;
+								}
+							}
 							return ResolveState(st);
 						}
 					}

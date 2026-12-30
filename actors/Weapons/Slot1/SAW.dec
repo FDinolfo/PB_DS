@@ -463,20 +463,21 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		"####" GHGHGHGGHHGGHH 1 A_DoPBWeaponAction
 		Goto EndCheck
 		
+	// Keep directional hit timing and puff types, but show the classic forward-running chain.
 	ForwardAttackClean:
 		"####" A 0 A_StartSound("sawswing2", CHAN_AUTO, CHANF_OVERLAP )
 	ForwardAttackClean1:
-		CSS1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSS4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSS3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSS2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" ABCDE 1
+		"####" EFGFE 1
 		"####" A 0 A_PlaySound("weapons/gswing", 2,0.6)
-		"####" FGHI 1 A_SetRoll(roll-0.25,SPF_INTERPOLATE)
+		"####" FGEF 1
 		Goto ForwardAttackCleanContinue+3
 	ForwardAttackCleanContinue:
-		CSS1 A 0 {
+		CSA1 A 0 {
 				if (CountInv("GreenBloodSplatterz") == 1) { 
 					A_SetInventory("GreenBloodSplatterz", 0);
 					A_SetInventory("PowerBlueBloodOnVisor",0);
@@ -492,12 +493,12 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 					A_SetInventory("PowerGreenBloodOnVisor",0);
 					A_SetInventory("PowerBlueBloodOnVisor",0);
 				}
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSS4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSS3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSS2"); }
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" JK 1 
-		"####" L 1 {
+		"####" GF 1 
+		"####" E 1 {
 			if(PressingFire()) {
 				PB_SawAttack(true);
 				PB_SawAttack(true);
@@ -510,8 +511,8 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		}
 		"####" A 0 A_JumpIfCloser(119, "ForwardAttackCleanContinue")
 	ForwardAttackStop:
-		"####" MNO 1 PB_SawAttack(true)
-		"####" PQRS 1 A_SetRoll(roll+0.25,SPF_INTERPOLATE)
+		"####" FGE 1 PB_SawAttack(true)
+		"####" FGFE 1
 		"####" A 0
 			{
 				if (CountInv("GreenBloodSplatterz") == 1) { 
@@ -547,21 +548,21 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 	RightAttackClean:
 		"####" A 0 A_StartSound("sawswing", CHAN_AUTO, CHANF_OVERLAP, 0.4)
 		"####" A 0 
-		C4S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C4S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C4S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C4S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" ABCDE 1 A_SetRoll(roll+0.2,SPF_INTERPOLATE)
+		"####" EFGFE 1
 		Goto RightAttackCleanContinue+3
 	RightAttackCleanContinue:
-		C4S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C4S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C4S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C4S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" KL 1 
-		"####" M 1 {
+		"####" FG 1 
+		"####" E 1 {
 			if(PressingFire()) {
 				PB_SawAttack;
 				PB_SawAttack;
@@ -574,10 +575,9 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		}
 		"####" A 0 A_JumpIfCloser(119, "RightAttackCleanContinue")
 	RightAttack1Stop:
-		"####" FGHIJ 1 
+		"####" FGFEG 1 
 			{
 				PB_SawAttack;
-				A_SetRoll(roll-0.2,SPF_INTERPOLATE);
 			}
 		"####" A 0
 			{
@@ -618,21 +618,21 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		Goto EndCheck
 	RightAttackClean2:
 		"####" A 0 A_StartSound("sawswing2", CHAN_AUTO, CHANF_OVERLAP, 0.4)
-		C4S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C4S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C4S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C4S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" JIHGF 1  A_SetRoll(roll-0.2,SPF_INTERPOLATE)
+		"####" EFGFE 1
 		Goto RightAttackClean2Continue+3
 	RightAttackClean2Continue:
-		C4S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C4S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C4S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C4S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" KL 1 
-		"####" M 1 {
+		"####" FG 1 
+		"####" E 1 {
 			if(PressingFire()) {
 				PB_SawAttack;
 				PB_SawAttack;
@@ -645,10 +645,9 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		}
 		"####" A 0 A_JumpIfCloser(119, "RightAttackClean2Continue")
 	RightAttack2Stop:
-		"####" EDCBA 1 
+		"####" FGFEG 1 
 			{
 				PB_SawAttack;
-				A_SetRoll(roll+0.2,SPF_INTERPOLATE);
 			}
 		"####" A 0
 			{
@@ -691,21 +690,21 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 	LeftAttackClean:
 		"####" A 0 A_StartSound("sawswing", CHAN_AUTO, 0, 0.4)
 		"####" A 0 
-		C5S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C5S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C5S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C5S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" ABCDE 1 A_SetRoll(roll-0.2,SPF_INTERPOLATE)
+		"####" EFGFE 1
 		Goto LeftAttackCleanContinue+3
 	LeftAttackCleanContinue:
-		C5S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C5S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C5S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C5S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" LM 1 
-		"####" N 1 {
+		"####" FG 1 
+		"####" E 1 {
 			if(PressingFire()) {
 				PB_SawAttack;
 				PB_SawAttack;
@@ -718,10 +717,9 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		}
 		"####" A 0 A_JumpIfCloser(119, "LeftAttackCleanContinue")
 	LeftAttack1Stop:
-		"####" FGHIJ 1 
+		"####" FGFEG 1 
 			{
 				PB_SawAttack;
-				A_SetRoll(roll+.2,SPF_INTERPOLATE);
 			}
 		"####" A 0
 			{
@@ -763,21 +761,21 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		Goto EndCheck
 	LeftAttackClean2:
 		"####" A 0 A_StartSound("sawswing2", CHAN_AUTO, CHANF_OVERLAP, 0.4)
-		C5S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C5S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C5S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C5S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" KJHGF 1  A_SetRoll(roll+0.2,SPF_INTERPOLATE)
+		"####" EFGFE 1
 		Goto LeftAttackClean2Continue+3
 	LeftAttackClean2Continue:
-		C5S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C5S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C5S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C5S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" ML 1 
-		"####" N 1 {
+		"####" FG 1 
+		"####" E 1 {
 			if(PressingFire()) {
 				PB_SawAttack;
 				PB_SawAttack;
@@ -790,10 +788,9 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		}
 		"####" A 0 A_JumpIfCloser(119, "LeftAttackClean2Continue")
 	LeftAttack2Stop:
-		"####" EDCBA 1 
+		"####" FGFEG 1 
 			{
 				PB_SawAttack;
-				A_SetRoll(roll-0.2,SPF_INTERPOLATE);
 			}
 		"####" A 0
 			{
@@ -835,27 +832,26 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 	
 	BackwardAttackClean:
 		"####" A 0 A_StartSound("sawswing", CHAN_AUTO, CHANF_OVERLAP)
-		C6S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C6S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C6S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C6S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" MNO 1
+		"####" EFG 1
 	BackwardAttackClean1:
 // 		"####" A 0 A_PlaySound("weapons/gswing", 2,0.8)
-		"####" ABCD 1 
+		"####" FEFG 1 
 		{
-			A_SetRoll(roll+0.4,SPF_INTERPOLATE);
 			PB_SawAttack(true);
 		}
 		Goto BackwardAttackCleanContinue+5
 	BackwardAttackCleanContinue:
-		C6S1 A 0 {
-				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("C6S4"); }
-				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("C6S3"); }
-				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("C6S2"); }
+		CSA1 A 0 {
+				if (CountInv("PowerGreenBloodOnVisor") == 1) { A_SetWeaponSprite("CSA4"); }
+				if (CountInv("PowerBlueBloodOnVisor") == 1) { A_SetWeaponSprite("CSA3"); }
+				if (CountInv("PowerBloodOnVisor") == 1) { A_SetWeaponSprite("CSA2"); }
 			}
-		"####" PQRS 1 {
+		"####" EFGF 1 {
 			if(PressingFire()) {
 				PB_SawAttack(true);
 				return state("");
@@ -867,7 +863,7 @@ Actor PB_Chainsaw  : PB_Weapon //replaces Chainsaw
 		"####" A 0 A_JumpIfCloser(119, "BackwardAttackCleanContinue")
 	BackAttackStop:
 		"####" EFG 1 PB_SawAttack(true)
-		"####" HIJKLMNO 1 A_SetRoll(roll-0.2,SPF_INTERPOLATE)
+		"####" FEFGEFGF 1
 		"####" A 0
 			{
 				if (CountInv("GreenBloodSplatterz") == 1) { 

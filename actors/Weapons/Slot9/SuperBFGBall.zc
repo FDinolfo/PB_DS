@@ -47,7 +47,17 @@ class PB_SuperBFGBall : Actor
 			BFGB ABCDE 1 Light("BFGBALL") A_SpawnItemEx("GreenFlare");
 			BFE1 F 1 Light("BFGBALL")
 			{
-				A_BFGSpray("SuperBFGExtra",200,30,360,1024,32,0,BFGF_MISSILEORIGIN);
+				// A close impact can leave the spray inside the shooter's hitbox.
+				// AimLineAttack then selects the shooter before BFGSpray rejects self hits.
+				int sprayFlags = BFGF_MISSILEORIGIN;
+				if (hitMonster && target && target.player && target.player.mo == target)
+				{
+					let delta = Vec3To(target);
+					if (abs(delta.x) <= target.radius && abs(delta.y) <= target.radius
+						&& delta.z <= height && delta.z + target.height >= 0)
+						sprayFlags = 0;
+				}
+				A_BFGSpray("SuperBFGExtra",200,30,360,1024,32,0,sprayFlags);
 				A_SpawnItemEx("SuperBFGExtraGiant");
 				A_SpawnItemEx("GreenFlare");
 			}
@@ -75,10 +85,12 @@ class PB_SuperBFGBall : Actor
 	override int DoSpecialDamage(actor victim,int damage,name damagetype)
 	{
 		if(victim == target) return 0;
+		if (victim.bIsMonster && target && target.player) hitMonster = true;
 		return Super.DoSpecialDamage(victim,damage,damagetype);
 	}
 	
 	bool DoTracers;
+	bool hitMonster;
 	
 	const Dist_BT_Fx = 25; //the space between particles, used to determine how many particles are going to spawn to create the "rail"
 	
@@ -178,4 +190,32 @@ class PB_SuperBFGBall : Actor
 	}
 	
 
+}
+
+// Use the launch aim only. Losing the lock leaves a normal ballistic BFG shot.
+class PB_HomingBFGBall : PB_SuperBFGBall
+{
+	Default { +SEEKERMISSILE }
+
+	override void PostBeginPlay()
+	{
+		Super.PostBeginPlay();
+		// The BFG disables autoaim, so the engine may not supply a tracer.
+		if (bMissile && target && target.player && !tracer)
+			tracer = target.GetPointer(AAPTR_PLAYER_GETTARGET);
+	}
+
+	override void Tick()
+	{
+		if (bMissile && tracer && !IsFrozen())
+		{
+			if (!target || tracer == target || tracer.player || !tracer.bIsMonster ||
+				!tracer.bShootable || tracer.health <= 0 || tracer.bDormant ||
+				tracer.bFriendly || tracer.IsFriend(target))
+				tracer = null;
+			else
+				A_SeekerMissile(30, 60, SMF_PRECISE);
+		}
+		Super.Tick();
+	}
 }

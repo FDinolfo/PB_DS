@@ -83,6 +83,70 @@ class PB_PermaDTechLarge : PB_DTechLarge
 }
 
 
+// Execution-only Demon Energy. Keep the normal armor initialization, but
+// preserve worn armor's protection and limits even above its normal cap.
+class PB_BaronEnergy : BasicArmorBonus
+{
+	Default
+	{
+		Tag "Demon Energy";
+		Inventory.PickupSound "demonsoulpickup";
+		Inventory.PickupMessage "Demon Energy (+25 HP, +25 AP)";
+		Armor.SaveAmount 25;
+		Armor.MaxSaveAmount 500;
+		+INVENTORY.IGNORESKILL
+		+FLOATBOB
+		FloatBobStrength 0.4;
+		RenderStyle "Add";
+		Scale 0.25;
+	}
+
+	override bool Use(bool pickup)
+	{
+		if (!Owner.player || Owner.player.mo != Owner || Owner.health <= 0) return false;
+
+		let armor = BasicArmor(Owner.FindInventory("BasicArmor", true));
+		if (!armor || armor.Amount <= 0)
+		{
+			if (!Super.Use(pickup)) return false;
+		}
+		else
+		{
+			armor.Amount += min(SaveAmount, int.max - armor.Amount);
+		}
+
+		// GiveBody applies skill scaling. These denominations are fixed.
+		Owner.health += min(SaveAmount, int.max - Owner.health);
+		Owner.player.health = Owner.health;
+		return true;
+	}
+
+	States
+	{
+	Spawn:
+		DB61 ABCDEFGH 2 Bright;
+		Loop;
+	}
+}
+
+class PB_CyberBaronEnergy : PB_BaronEnergy
+{
+	Default
+	{
+		Armor.SaveAmount 50;
+		Inventory.PickupMessage "Demon Energy (+50 HP, +50 AP)";
+	}
+}
+
+class PB_BelphegorEnergy : PB_BaronEnergy
+{
+	Default
+	{
+		Armor.SaveAmount 100;
+		Inventory.PickupMessage "Demon Energy (+100 HP, +100 AP)";
+	}
+}
+
 // Keep old editor numbers and named spawns valid without creating inventory.
 class PB_RetiredDemonicPickup : Actor
 {

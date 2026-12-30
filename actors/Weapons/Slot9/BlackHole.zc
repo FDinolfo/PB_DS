@@ -245,3 +245,39 @@ class PB_BlackHole : Actor
 	}
 }
 	
+
+
+// Blackhole_Ball is defined in DECORATE. Only its seeker subclass opts in.
+class PB_BlackHoleBallBase : Actor abstract
+{
+	override void PostBeginPlay()
+	{
+		Super.PostBeginPlay();
+		if (bSeekerMissile && bMissile && target && target.player && !tracer)
+			tracer = target.GetPointer(AAPTR_PLAYER_GETTARGET);
+	}
+
+	// The primary is a ripper. After piercing the locked monster, continue
+	// to the normal impact instead of circling back for repeated hits.
+	override int DoSpecialDamage(Actor victim, int damage, name damageType)
+	{
+		if (bSeekerMissile && victim == tracer) tracer = null;
+		return Super.DoSpecialDamage(victim, damage, damageType);
+	}
+
+	override void Tick()
+	{
+		// Manual detonation can enter GoExplode with the missile flag still set.
+		if (bSeekerMissile && bMissile && tracer && !IsFrozen() &&
+			!InStateSequence(CurState, FindState("GoExplode")))
+		{
+			if (!target || tracer == target || tracer.player || !tracer.bIsMonster ||
+				!tracer.bShootable || tracer.health <= 0 || tracer.bDormant ||
+				tracer.bFriendly || tracer.IsFriend(target))
+				tracer = null;
+			else
+				A_SeekerMissile(30, 60, SMF_PRECISE);
+		}
+		Super.Tick();
+	}
+}
