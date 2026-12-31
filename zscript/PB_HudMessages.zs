@@ -131,11 +131,34 @@ extend class PB_Hud_ZS
 		if(MainQueue.Size() <= 0) 
 			return;
 			
+		// DS_CampaignSlice draws L_PUbrkt at x=-1 on a 1280-wide KeepRatio
+		// canvas. Columns 77..83 are transparent. Reserve this lane even
+		// before the first powerup so queued messages never jump sideways.
+		double messageX = 15;
+		int available = 0;
+		Font wrapFont = Font.GetFont("SmallFont");
+		if (!centerNotify && CVar.GetCVar("ds_l_ui_voffset", CPlayer))
+		{
+			let hudScale = GetHUDScale();
+			double hudWidth = Screen.GetWidth() / hudScale.x;
+			double start = hudWidth * ((-1.0 + 77 * 0.70) / 1280.0 + 16.0 / 1920.0);
+
+			// PBHud_DrawString applies the deadzone and sway after positioning.
+			// Cancel only its horizontal shift; the vertical path stays intact.
+			double shiftX = 0, shiftY = 0;
+			SetSway(shiftX, shiftY, DI_SCREEN_LEFT_TOP, 0.75, 0.25);
+			messageX = start - shiftX;
+
+			wrapFont = lowresfont ? mLowResFont.mFont : mBoldFont.mFont;
+			double textScale = messageSize * (lowresfont ? 1.8 : 1.0);
+			available = max(1, int((hudWidth - start - 15) / max(0.001, textScale)));
+		}
+
 		int mstart = max(0, MainQueue.Size() - MAXSHOWN); 
 		int yy = 0;
 		for(int i = mstart; i < MainQueue.Size(); i++)
 		{
-			let brokentext = MainQueue[i].brokentext;
+			let brokentext = MainQueue[i].Wrapped(wrapFont, available);
 			curtime = MainQueue[i].tick - (level.totaltime + fractic);
 			
 			if(MainQueue[i].type == PRINT_LOW) 
@@ -151,7 +174,7 @@ extend class PB_Hud_ZS
 				if(centerNotify)
 					PBHud_DrawString(mBoldFont, brokentext.StringAt(j), (0,17 + yy * messageSize), DI_SCREEN_CENTER_TOP | DI_ITEM_TOP | DI_TEXT_ALIGN_CENTER, MainQueue[i].fontcolor, msgalpha, scale: (messageSize, messageSize));
 				else
-					PBHud_DrawString(mBoldFont, brokentext.StringAt(j), (15, 17 + (showLevelStats ? 55 : 0) + yy * messageSize), DI_SCREEN_LEFT_TOP | DI_ITEM_LEFT_TOP | DI_TEXT_ALIGN_LEFT, MainQueue[i].fontcolor, msgalpha, scale: (messageSize, messageSize));
+					PBHud_DrawString(mBoldFont, brokentext.StringAt(j), (messageX, 17 + (showLevelStats ? 55 : 0) + yy * messageSize), DI_SCREEN_LEFT_TOP | DI_ITEM_LEFT_TOP | DI_TEXT_ALIGN_LEFT, MainQueue[i].fontcolor, msgalpha, scale: (messageSize, messageSize));
 				yy += 20;
 			}
 		}
@@ -163,6 +186,8 @@ class MsgLine
 	string nstring, messagestring;
 	int tick, type, stack, laststack, fontcolor;
 	transient BrokenLines brokentext;
+	transient Font wrappedFont;
+	int wrappedWidth;
 
 	void UpdateText()
 	{
@@ -171,9 +196,8 @@ class MsgLine
 		if(!mustupdate) 
 			return;
 			
-		if(brokentext) 
-			brokentext.Destroy();
-			
+		if (brokentext) brokentext.Destroy();
+
 		laststack = stack; 
 		nstring = messagestring;
 		
@@ -183,7 +207,20 @@ class MsgLine
 		
 		if(stack > 1) 
 			nstring.AppendFormat("\cj (%dx)",stack);
-		
-		brokentext = Font.GetFont('SmallFont').BreakLines(nstring, (type == PRINT_LOW) ? 384 : 464);
+	}
+
+	// Reflow active messages only when the effective width or font changes.
+	BrokenLines Wrapped(Font face, int available)
+	{
+		int width = type == PRINT_LOW ? 384 : 464;
+		if (available > 0) width = min(width, available);
+		if (!brokentext || wrappedWidth != width || wrappedFont != face)
+		{
+			if (brokentext) brokentext.Destroy();
+			brokentext = face.BreakLines(nstring, width);
+			wrappedWidth = width;
+			wrappedFont = face;
+		}
+		return brokentext;
 	}
 }
