@@ -81,23 +81,6 @@ Class PB_ZombieScientist : PB_Monster
 		PickRandomName(RANK_DOKTOR); //TURN OFF MY CRINGE INHIBITORS.
 	}
 	
-	override void Tick()
-	{
-		Super.Tick();
-		// Dormant: nothing to update. Dead: keep the engine's lower death height.
-		if (bDormant || health <= 0) return;
-		
-		// Update recognition if crouching
-		if(IsInState(Self,"Crouching"))
-			self.Height = 44;
-		else
-			self.Height = 56;
-		
-		//Handle Hitbox system
-		//HitboxerHandler();
-		
-	}
-		
 	States
 	{
 		// Generic Execution Placeholder for now

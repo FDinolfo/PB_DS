@@ -2077,7 +2077,7 @@ ACTOR PlayerChaingunguyVictim
 ACTOR DyingZombiemanLostTeeth: PB_RifleZombieman
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL
@@ -2134,7 +2134,7 @@ ACTOR DyingZombiemanLostTeeth: PB_RifleZombieman
 ACTOR DyingShotgunguyHitInEye: PB_ShotgunGuy
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL
@@ -2184,7 +2184,7 @@ ACTOR DyingShotgunguyHitInEye: PB_ShotgunGuy
 ACTOR DyingShotgunguyHitInEye2: PB_ShotgunGuy
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL
@@ -2234,7 +2234,7 @@ ACTOR DyingShotgunguyHitInEye2: PB_ShotgunGuy
 ACTOR DyingHelmetShotgunguyHitInEye: PB_ShotgunGuyHelmet
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL
@@ -2284,7 +2284,7 @@ ACTOR DyingHelmetShotgunguyHitInEye: PB_ShotgunGuyHelmet
 ACTOR DyingHelmetShotgunguyHitInEye2: PB_ShotgunGuy
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL
@@ -5992,7 +5992,7 @@ ACTOR HelmetZombieManDyingAfterFatality: DyingHelmetZombiemanNoArm
 ACTOR DyingHelmetZombiemanLostTeeth: PB_HelmetZombieMan
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL
@@ -6578,7 +6578,7 @@ ACTOR VeryMuckedBrutalizedFormerScientistLeg: BrutalizedFormerScientist1
 ACTOR DyingZombieScientistLostTeeth: PB_ZombieScientist
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL
@@ -6943,7 +6943,7 @@ Actor DyingChainsawScientistAccident: DyingFormerScientistNoArm
 ACTOR DyingChainsawZombieLostTeeth: PB_ZombieScientistChainsaw
 {
 	Radius 12
-	Height 45
+	Height 44
 	Speed 0
 	Health 40
 	-COUNTKILL

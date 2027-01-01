@@ -108,7 +108,7 @@ Class PB_ShotgunGuy : PB_Monster
 		else if (IsInState (Self, "Prone"))
 			Height = 18;
 		else
-			Height = 56;
+			Height = default.Height;
 		
 		//Handle Hitbox system
 		//HitboxerHandler();

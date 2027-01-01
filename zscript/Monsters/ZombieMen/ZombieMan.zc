@@ -109,7 +109,7 @@ Class PB_ZombieMan : PB_Monster
 		if(IsInState(Self,"Crouching"))
 			self.Height = 44;
 		else
-			self.Height = 56;
+			self.Height = default.Height;
 		
 		//Handle Hitbox system
 		//HitboxerHandler();
