@@ -30,10 +30,6 @@ weapons/rifle/magin "sounds/combat/weapons/Rifle caliber weapons/DMR/DMR_MAGIN.o
 weapons/rifle/magchange "sounds/combat/weapons/Rifle caliber weapons/DMR/DMR_MAG_CHANGE.ogg"
 weapons/rifle/magslap "sounds/combat/weapons/Rifle caliber weapons/DMR/DMR_MAGSLAP.ogg"
 
-// $random weapons/rifle { HVY1 HVY2 HVY3 }
-// HVY1 "sounds/combat/weapons/DMR/HVY1.ogg"
-// HVY2 "sounds/combat/weapons/DMR/HVY2.ogg"
-// HVY3 "sounds/combat/weapons/DMR/HVY3.ogg"
 weapons/rifle/magout "sounds/combat/weapons/DMR/DMR_MAGOUT.ogg"
 weapons/rifle/magin "sounds/combat/weapons/DMR/DMR_MAGIN.ogg"
 weapons/rifle/magchange "sounds/combat/weapons/DMR/DMR_MAG_CHANGE.ogg"
