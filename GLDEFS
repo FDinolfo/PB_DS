@@ -100,14 +100,6 @@ HardwareShader postprocess scene
 }
 
 
-pulselight M1HeatWave
-{
-	color 0.0 0.1 1.0
-	Size 256
-	SecondarySize 400
-	interval 36
-}
-
 pulselight  BlackholeVoid
 {
 	Color 1.0 1.0 1.0

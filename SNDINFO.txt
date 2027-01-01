@@ -588,7 +588,6 @@ PLSC_1 PLSC_1
 PLSC_2 PLSC_2
 PLSC_3 PLSC_3
 PLSC_4 PLSC_4
-PLSDEARG PLSDEARG
 PLSTHRW	PLSTHRW
 PLSPICK PLSPICK
 7LSPICK 7LSPICK //For no auto talk option; Taken from XWeapon: Hellsturm, 7LSPICK is from the Killing Floor IJC Weapon Pack.
@@ -599,7 +598,6 @@ $rolloff weapons/plasmarifle 100 2200
 $volume weapons/plasmarifle 0.9
 PLASMA PLASM
 PLSALTFR PLSALTFR
-PLSFULL PLSFULL
 weapons/plasma/cellout CELLOUT
 weapons/plasma/cellin CELLIN
 weapons/plasma/startup PLSMAST

@@ -8,21 +8,6 @@
 //   If both exist, the game may use the wrong one.
 
 // WEAPONS/Slot 6/PlasmaGun/Cooldown/CooldownAltFire
-Sprite "PLSGJ0", 320, 168
-{
-	Offset -1, -9
-	Patch "PLSGI0", 0, 0
-}
-Sprite "PLSGK0", 320, 168
-{
-	Offset -1, -17
-	Patch "PLSGI0", 0, 0
-}
-Sprite "PLSGL0", 320, 168
-{
-	Offset -1, -25
-	Patch "PLSGI0", 0, 0
-}
 Sprite "PLSGZ0", 320, 168
 {
 	Offset 85, -10
