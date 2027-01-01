@@ -91,13 +91,6 @@ Sprite "AU2MH0", 320, 320
 	Patch "ARMDA0", 0, 0
 }
 
-// WEAPONS/Slot 3/AUTOSHOTTY/DualSelect
-Sprite "AG60A0", 320, 320
-{
-	Offset -1, 152
-	Patch "AG01N0", 0, 0
-}
-
 // WEAPONS/Slot 3/AUTOSHOTTY/Fire/CycleFire
 Sprite "AF02I0", 320, 320
 {

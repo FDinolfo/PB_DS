@@ -68,11 +68,6 @@ Actor FlamerNukeDMR: Inventory
 Inventory.MaxAmount 1
 }
 
-Actor FlamerDMRAkimbo: Inventory
-{
-Inventory.MaxAmount 1
-}
-
 Actor FlamerBlobStream: Inventory
 {
 Inventory.MaxAmount 1
@@ -425,7 +420,7 @@ ACTOR PB_Flamethrower : PB_Weapon
 		TNT1 A 0 A_ClearOverlays(10,11)
 		TNT1 A 0 A_JumpIfInventory("ToggleBlobStream", 1, "ToggleDMRBlobStreamUp")
 		TNT1 A 0 A_JumpIfInventory("ToggleNukageBlob", 1, "ToggleNukageBlobModeUp")
-		TNT1 A 0 A_JumpIfInventory("ToggleNukage", 1, "ToggleNukageModeUp")
+		TNT1 A 0 A_JumpIfInventory("ToggleNukage", 1, "ToggleUpgraded")
 		goto Ready3
 	
 
@@ -444,30 +439,13 @@ ACTOR PB_Flamethrower : PB_Weapon
 				if (CountInv("FlamerBlobStream") != 1) {
 					A_SetInventory("FlamerBlobStream",1);
 					A_Print("Primary fire - nukage stream, alt. fire - nuke blob");
-					return state("Unwield");
+					return state("");
 				}
 				else {
 					A_Print("You've already enabled this fire-mode");
 					return state("");
 				}
 			}
-		Goto Ready3
-		
-	ToggleNukageModeUp:
-		TNT1 A 0 A_JumpIfInventory("FlamerDMRAkimbo", 1, 2)
-		Goto ToggleUpgraded
-		TNT1 A 0
-		FDS2 A 0
-		"####" HGFEDC 1
-		TNT1 A 0 A_SetInventory("FlamerDMRAkimbo",0)
-		FDS1 BA 1	
-		Goto ToggleUpgraded
-	
-	Unwield:
-		FDS2 A 0
-		"####" HGFEDC 1
-		TNT1 A 0 A_SetInventory("FlamerDMRAkimbo",0)
-		FDS1 BA 1	
 		Goto Ready3
 		
 	WeaponSpecial:
@@ -729,7 +707,6 @@ ACTOR PB_Flamethrower : PB_Weapon
 	
 	Unload:
 		ATFG A 0 A_SetInventory("Unloading",0)
-		TNT1 A 0 A_JumpIfInventory("FlamerDMRAkimbo", 1, "Ready3")
 		TNT1 A 0 A_JumpIfInventory("FlamerUpgraded", 1, "Ready3")
 		TNT1 A 0 A_JumpIfInventory("FlamerUnloaded", 1, "Ready3")
 		TNT1 A 0 A_JumpIfInventory("FlamerAmmo", 1, 2)
@@ -801,19 +778,10 @@ ACTOR PB_Flamethrower : PB_Weapon
 			
 		}
 		
-		TNT1 A 0 A_JumpIfInventory("FlamerDMRAkimbo", 1, "DeselectAkimbo")
 		FLT2 DCBA 1 {
 			if(CountInv("FlamerUpgraded") != 1) {A_SetWeaponSprite("FLS1");}
 			}
 		TNT1 AAAAAAAAAAAAAAAAAA 0 A_Lower
-		Wait
-	DeselectAkimbo:
-		TNT1 A 0 A_ClearOverlays(10, 11)
-		FDS2 A 0
-		"####" HGFEDC 1
-		FDS1 BA 1
-		FLT2 DCBA 1
-		TNT1 AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 0 A_Lower
 		Wait
 	Select:
 		TNT1 A 0 PB_HandleCrosshair(91)
