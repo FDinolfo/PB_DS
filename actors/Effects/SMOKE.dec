@@ -1859,27 +1859,3 @@ ACTOR NewFireExplosionEffect
 	Stop
     }
 }
-
-ACTOR GunBarrelSmoke: GunFireSmoke
-{
-	Alpha 0.03
-	//Scale 0.17
-	XScale 0.06
-	YScale 0.20
-	Renderstyle Add
-	Speed 9
-    States
-    {
-    Spawn:
-        SMOK A 0
-	Death:
-		TNT1 A 0 A_SetScale(0.06,0.20)
-		TNT1 A 0 A_Stop
-		TNT1 A 0 ThrustThingz(0,1,0,0)
-		PUF2 EEEEEE 1 {
-			A_SetScale(ScaleX+0.003,ScaleY+0.002);
-			A_FadeOut(0.001);
-		}
-		Stop
-    }
-}

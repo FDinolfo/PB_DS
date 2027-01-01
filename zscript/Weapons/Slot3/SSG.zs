@@ -185,13 +185,6 @@ class PB_SSG : PB_Weapon
 			return A_DoPBWeaponAction(WRF_ALLOWRELOAD,CheckUnloaded("PBSSGHasUnloaded"));
 		}
 		Loop;
-	BarrelSmoke1:
-		TNT1 A 1 {
-			A_FireProjectile("GunBarrelSmoke", 0, 0, -0.8, 0, 0, 0);
-			A_FireProjectile("GunBarrelSmoke", 0, 0, 0.8, 0, 0, 0);
-			A_Takeinventory("SSGBarrelHeat",1);
-		}
-		Stop;
 
 	WeaponSpecial:
 		TNT1 A 0 A_JumpIfInventory ("GrabbedBarrel", 1, "IdleBarrel");
@@ -229,7 +222,6 @@ class PB_SSG : PB_Weapon
 			PB_DynamicTail("sniper", "dbshotgun");
 			A_ZoomFactor(0.95);
 			A_TakeInventory("SSGAmmoCounter", 2);
-			A_Giveinventory("SSGBarrelHeat",120);
 			A_AlertMonsters();
 			}
 		SHO9 B 1 BRIGHT {
