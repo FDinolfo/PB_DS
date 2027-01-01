@@ -4,19 +4,17 @@ extend class PB_WeaponBase
         return CVar.GetCVar("pb_toggle_aim_hold", Player).GetBool();
     }
     
-    uint8 barrelHeat, leftBarrelHeat;
+    uint8 barrelHeat, leftBarrelHeat; // 0-200; would roll over past 255
 	
 	action void PB_IncrementHeat(int flAmount = 1, bool flLeft = false)
 	{
 		if(!flLeft)
 		{
-			if(invoker.barrelHeat < 200)
-				invoker.barrelHeat += flAmount * 10;
+			invoker.barrelHeat = min(invoker.barrelHeat + flAmount * 10, 200);
 		}
 		else	
 		{
-			if(invoker.leftBarrelHeat < 200)
-				invoker.leftBarrelHeat += flAmount * 10;
+			invoker.leftBarrelHeat = min(invoker.leftBarrelHeat + flAmount * 10, 200);
 		}
 	}
 
